@@ -1,0 +1,361 @@
+[
+  {
+    "title": "How Wallrus swaps Three.js wallpapers without interrupting the desktop",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369668",
+    "description": "Wallrus is a Rust live-wallpaper engine for Linux and macOS. This write-up shows how it validates a Three.js scene in a staging WebView before switching the desktop to it.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369668",
+    "date": "Nov 29, 2026 03:43",
+    "published_at": "2026-11-29T03:43:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Trump-backed World Liberty Crypto Token Fell Around 50% Friday Night",
+    "link": "https://news.slashdot.org/story/26/11/29/0313254/trump-backed-world-liberty-crypto-token-fell-around-50-friday-night?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Reuters reports:\n\nThe cryptocurrency token of Trump family-backed World Liberty Financial (WLFI) lost around 50% of its value overnight, highlighting volatility in politically linked crypto assets. The token, which has lost more than 90% of its value since it started trading in September 2025, was valued at around $0.018 on Saturday morning, down from $0.039 a day earlier. \n\nThe selloff late Friday into early Saturday marks one of the sharpest single-day drops for a Trump-linked crypto asset and comes amid heightened scrutiny of the family's growing involvement in digital assets... Reuters reported in June that Trump-linked crypto ventures had generated billions of dollars for the Trump family while many outside investors had suffered steep losses. \n\nSome context from Bloomberg:\n\nUSD1, the venture's multibillion-dollar stablecoin, briefly traded as low as US$0.94 before recovering to near its intended value of US$1, according to tracker CoinGecko.... Justin Sun, the billionaire founder of the Tron blockchain who has said he invested at least US$45 million in WLFI, accused World Liberty insiders in a post on X of using lending arrangements to cash out. He called on crypto exchanges to delist both cryptocurrencies. Sun sued World Liberty in April over the freezing of his token holdings and alleged extortion. World Liberty, which has rejected his allegations, filed its own lawsuit against Sun in May, accusing him of defamation. \n\nEarlier in 2026, World Liberty used its own WLFI tokens as collateral to borrow stablecoins on Dolomite, a lending platform co-founded by the venture's chief technology officer. World Liberty has previously defended the arrangement. In a statement on X, WLFI said it sold a portion of its treasury-owned coins and consolidated its collateral to manage risks... The latest decline in WLFI renewed concerns among traders about the risk of the collateral being liquidated... While steep price swings are commonplace in speculative cryptocurrencies, stability is central to the appeal of USD1. \n\nThe brief departure from its US dollar peg compounds a difficult few months for the stablecoin, whose market capitalisation has shrunk from US$5.4 billion in February to US$2.9 billion, per CoinGecko. \n\nFortune surveys the broader cryptocurrency ecosystem:\n\nThe closely-watched bitcoin and crypto fear and greed index, a measure of trader sentiment, has fallen deep into the \"extreme fear\" zone this month, potentially signalling a further crash to come for bitcoin and the crypto market. \n\nOn November 14th, Slashdot reported that Bitcoin had dropped to $64,108 after a 24.2% drop over 46 days. In the two weeks since it's dropped another 7.6%, to $59,220.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 29, 2026 03:15",
+    "published_at": "2026-11-29T03:15:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "NTFS-3G 2026.11 Released with Security Fixes, FUSE Improvements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369677",
+    "description": "The NTFS-3G filesystem driver receives a new stable release addressing security vulnerabilities, compiler warnings, and FUSE compatibility.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369677",
+    "date": "Nov 29, 2026 01:54",
+    "published_at": "2026-11-29T01:54:20Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds",
+    "link": "https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"An intrepid developer has deleted their Linux OS and coded a tiny assembly language bare-metal bootable alternative to run LLMs,\" reports Tom's Hardware. \n\nWeighing in at just 24KB, \"The result is a super-fast standalone system that starts in milliseconds and runs LLMs up to 54% faster.\"\n\n\n\nMoreover, Alexey Fateev, AKA alesha-pro on GitHub, has shared his Bare-Metal Bootable Qwen3-0.6B OS in 24 KB of Pure Assembly for other enthusiasts to code-tweak and test... Fateev says that his Multiboot OS with modern SMP support was written from scratch without Linux, Windows, C, Rust, or libc... \n\nWhile the OS and its carefully honed UI use only a tiny portion of the computer's resources, the OS loads Qwen3-0.6B Q8_0, which weighs in at 649MB. That's something of a lightweight LLM, as many of you will be aware, but it is roughly 28,000 times bigger than the OS that references it. That's good, as you bought your computer to run applications and games — not for running an OS — didn't you...? \n\nFateev has shared the full MIT source, ISO builder, and a setup guide at github.com/alesha-pro/llm.asm. Also, if bare-metal operation isn't required, you can test out the Linux-hosted version, which delivers the same basic asm-llm inference binary in just 14KB. That's because 10KB can be saved by removing the code required to boot the system, initialize the processor, keyboard, and monitor I/O, etc.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 23:30",
+    "published_at": "2026-11-28T23:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Debian 14 “Forky” Now Runs on the Steam Deck with Most Hardware Working",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369670",
+    "description": "Debian maintainer Aryan Karamtoth reports this week on the progress of getting Debian 14 “Forky” running on the Steam Deck handheld gaming PC, as part of an ongoing effort by Debian’s Gaming Hardware Team.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369670",
+    "date": "Nov 28, 2026 22:19",
+    "published_at": "2026-11-28T22:19:01Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances",
+    "link": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+    "description": "No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code...",
+    "guid": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+    "date": "Nov 28, 2026 21:35",
+    "published_at": "2026-11-28T21:35:02Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "FreeBSD 15.2-RC1 Brings Last Minute Fixes",
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
+    "description": "If all goes well the FreeBSD 15.2 stable release should be out on 8 December while today marks the last planned test release...",
+    "guid": "https://www.phoronix.com/news/FreeBSD-15.2-RC1",
+    "date": "Nov 28, 2026 20:14",
+    "published_at": "2026-11-28T20:14:04Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "X Adds Its First Parental Controls for Teen Users",
+    "link": "https://slashdot.org/story/26/11/28/1917221/x-adds-its-first-parental-controls-for-teen-users?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Mashable reports:\n\nElon Musk's social network X just got a new feature it never had under previous ownership...\nIn a new post from the official Safety account on X, the company announced it has implemented parental controls for users aged 13 to 17. The way it works is that an account run by a parent or guardian establishes a supervisory link to the account run by a teen, which gives the parent or guardian access to a bunch of monitoring and safety features the site didn't have before... As X noted, this only starts when both parties in the equation consent to it, so a teen cannot have their account limited against their will... \n\nThis is interesting because it's an acknowledgment by X that some teenagers do use the platform, but even in the Safety account's post, the company is clear that X is \"not designed for or promoted to children.\"\n \nWhile \"users must be at least 13, or older where required by law, we take extra care with the young people who are here,\" explains the post from X Safety. \"Their accounts default to protected mode, sensitive media is restricted, and targeted advertising is blocked. The new Parental Controls give families additional tools on top of those defaults.\"\n\n\nWith Parental Controls, a parent or guardian can: \n\n- See how much time their teen has spent on X over the past week and set a daily limit \n- Require approval for new followers, which also makes the account private \n- Limit For You recommendations and videos to accounts the teen already follows \n- Filter specific words from their teen's experience and turn off sensitive media content \n- Control who can send direct messages \n- See which accounts their teen has chatted with one-on-one, without seeing the messages themselves\n \nThey stress that \"Every change is recorded and visible to the teen. Parents and guardians cannot read private messages, see searches or viewing history, post as their teen, or access the account.\" \nX's product engineering lead points out in the announcement that \"Supervision on X starts with a handshake and ends automatically when a teen becomes an adult,\" calling the controls \"simple, transparent, and built to grow with families...\" \n\"Parents get guardrails, not a window into their teen's private life.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 19:45",
+    "published_at": "2026-11-28T19:45:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs",
+    "link": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+    "description": "The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...",
+    "guid": "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video",
+    "date": "Nov 28, 2026 19:11",
+    "published_at": "2026-11-28T19:11:01Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Ubuntu to Get a New Desktop Launcher with Optional AI Integration",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369631",
+    "description": "Canonical is developing a new Ubuntu desktop launcher combining application launching, file search, and optional locally processed AI assistance.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369631",
+    "date": "Nov 28, 2026 18:55",
+    "published_at": "2026-11-28T18:55:32Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "MacroMag OS: An Experimental GNU-Free Linux Distro Written in Rust and C with VOS as PID 1",
+    "link": "https://lxer.com/module/newswire/view/369678/index.html",
+    "description": "MacroMag OS is a lightweight, GNU-free Linux distribution written from scratch in Rust and C to combat e-waste on older hardware, featuring VOS (an object-oriented shell acting as PID 1) and the MUR package manager.",
+    "guid": "https://lxer.com/module/newswire/view/369678/index.html",
+    "date": "Nov 28, 2026 17:04",
+    "published_at": "2026-11-28T17:04:18Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Artists Are Quitting Facebook and Instagram Over Fears AI Will Steal Their Work",
+    "link": "https://tech.slashdot.org/story/26/11/28/073256/artists-are-quitting-facebook-and-instagram-over-fears-ai-will-steal-their-work?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CNN reports on \"a wave of AI-generated artwork that's taking business away from the creators themselves,\" adding that it's \"especially prevalent on Meta-owned Instagram and Facebook.\"\n\n\nMatty Burnham, a watercolor artist in the United Kingdom, said he discovered a Pinterest account impersonating his illustration in 2024. The account created AI versions of his watercolors and listed them on fake profiles via Shopify, Facebook and Instagram, he told CNN. Although Burnham tracked the Pinterest account to Ho Chi Min City, Vietnam, he does not know who was behind it... AI-generated art profiles \"monetize Facebook,\" Burnham said. \"They have hundreds of thousands of followers who believe these fake profiles are genuine artists and direct users to various websites with shops and ads.\" \nThe problem has pushed some independent artists to pull back from Instagram, Facebook and other Meta platforms, especially with the tech giant's proposed updates to its terms of service. Some have considered leaving Meta-owned social media platforms entirely, pausing posting or turning to other online creator communities such as Patreon or Substack.... Meta's updated terms would still allow automated software to scrape external websites and extract large amounts of data without permission from business account owners. This includes personal portfolios, online stores, and links to Facebook, Instagram, WhatsApp and Threads business accounts. The terms were originally supposed to go into effect October 30, then got pushed back to November 20. The company announced on November 5 that the updates were delayed indefinitely. [A Meta spokesperson told CNN \"We're pausing the changes as we continue to engage with stakeholders and take our time to get this right...\"] \n\nStill, even with the latest delay, the proposed updates have already caused another wave of artists to leave Meta... Under the updated terms, independent artists' images, style, and property could be scraped without their knowledge to train generative AI models, creators told CNN. Those AI models could then replicate or replace human-made art — and potentially impact artists' businesses on those sites. Megan Wimberley, founder of Cowgirl Artists of America in Tulsa, Oklahoma, is in the process of deleting all of her Meta accounts... \"I actually view Meta as a company trying to lead the way in AI and that their social media platforms are no longer really about social media but more about free licensing to train their AI,\" said Wimberley. \"If you're a mother and you're posting your children, you're potentially licensing Meta to use your children to train their AI...\" \n\nNicole McKay, artists relations director at The Guild of Artists and Artisans, told CNN in a statement that many artists in the United States have begun removing their accounts from Meta platforms in response to the upcoming policy change with AI model training. Many artists have posted \"goodbye\" messages on Instagram and Facebook, citing Meta's politics.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 16:00",
+    "published_at": "2026-11-28T16:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Armbian Now Offering \"Agentic Desktop\" Version With Hyprland",
+    "link": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+    "description": "Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the \"agentic desktop\" space. Armbian Hyprland was announced today as its new agentic desktop variant...",
+    "guid": "https://www.phoronix.com/news/Armbian-Agentic-Desktop",
+    "date": "Nov 28, 2026 15:44",
+    "published_at": "2026-11-28T15:44:06Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Google Will Soon Start Showing App Dev's Phone Number and Address on the Play Store",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369675",
+    "description": "Google now considers app developer as trader and requires them to share their address and phone number which will be listed on Play Store for public.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369675",
+    "date": "Nov 28, 2026 14:02",
+    "published_at": "2026-11-28T14:02:12Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Wine-Staging 11.23 Released With Fix For Steam",
+    "link": "https://www.phoronix.com/news/Wine-Staging-11.23",
+    "description": "Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase...",
+    "guid": "https://www.phoronix.com/news/Wine-Staging-11.23",
+    "date": "Nov 28, 2026 13:20",
+    "published_at": "2026-11-28T13:20:58Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Swiss Developer Built This Open Source App to Help His Wife Schedule Staff With AI",
+    "link": "https://feed.itsfoss.com/link/24361/17542521/klacks-overview",
+    "description": "After seeing his wife's home care service provider being overwhelmed by scheduling, this Swiss developer created a self hosted, open source staff scheduling software that you can interact with in natural language.",
+    "guid": "6b09362682845000011d63c7",
+    "date": "Nov 28, 2026 12:43",
+    "published_at": "2026-11-28T12:43:00Z",
+    "image": "https://itsfoss.com/content/images/2026/11/klacks-banner.png",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "Linux kernel patches could unlock native resolution on 4K and 5K iMacs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369641",
+    "description": "A proposed Linux kernel patch could finally allow owners of 4K and 5K iMacs to use the displays’ full native resolution, rather than capping out 4K UHD. I run Ubuntu on a 2017 21.5-inch iMac. While the distro runs well and looks beautiful, there’s a niggle: it doesn’t run at the native resolution of 4096×2304 (4K), with 3840×2160 (4K UHD) the maximum listed in Settings \u003e Display. 4K is 4K, so is…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369641",
+    "date": "Nov 28, 2026 12:29",
+    "published_at": "2026-11-28T12:29:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Google Will Soon Share Android Developers' Addresses Publicly",
+    "link": "https://yro.slashdot.org/story/26/11/28/0629213/google-will-soon-share-android-developers-addresses-publicly?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Starting on March 1, 2027, Google will display Android developers' phone numbers and addresses with their apps,\" reports Engadget, \"and users everywhere will be able to see them.\"\n\n\nAs The Elec has reported, this decision has been met with criticism, specifically from smaller developers who operate out of their homes... [Google] says they have to classify themselves as a trader if they intend to earn money from their apps in any way on a regular basis, and if they already have a consistent frequency of transactions... Once they classify themselves as a trader, they'll have to submit their business identity, phone number and address, which Google will display to users everywhere... \n\nIf they fail to comply with these requirements, Google could block their updates from rolling out. Ultimately, the company could remove their apps from the Play store, not just in Europe, but in all regions around the world. The Verge notes that Google doesn't accept PO Boxes for an address like Apple does, forcing people to think of ways to protect their identifying information while still earning money from their apps. \n\nGoogle said it takes privacy seriously, but with a spokesperson telling Engadget that in addition \"we comply with applicable laws\" and that Google recognizes \"how important it is for users to have accessible support for the apps they install. \n\n\"Based on what we have heard from the developer community, we are exploring ways to minimize the developer information displayed publicly while making sure users can still easily reach developers for support.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 12:15",
+    "published_at": "2026-11-28T12:15:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
+    "link": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
+    "description": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...",
+    "guid": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
+    "date": "Nov 28, 2026 11:35",
+    "published_at": "2026-11-28T11:35:39Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "AI \u0026 Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
+    "link": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
+    "description": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's Claude Code...",
+    "guid": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
+    "date": "Nov 28, 2026 11:20",
+    "published_at": "2026-11-28T11:20:34Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Real-Time Jamming on Fedora: Low-Latency Electric Bass with SonoBus and PipeWire",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369642",
+    "description": "Thanks to Fedora Linux and its native adoption of the PipeWire architecture, real-time audio production and streaming on Linux have become extremely accessible and rock-solid. By pairing PipeWire with the open-source application SonoBus, you can transform your Fedora workstation into a virtual studio for ultra-low-latency remote rehearsals and jam sessions. Remote music collaboration has always…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369642",
+    "date": "Nov 28, 2026 10:58",
+    "published_at": "2026-11-28T10:58:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
+    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
+    "description": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...",
+    "guid": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
+    "date": "Nov 28, 2026 10:54",
+    "published_at": "2026-11-28T10:54:07Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "LibreOffice Urdu and Pashto localisation hackfest, Peshawar, December 20",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369643",
+    "description": "(Photo: University of Peshawar, Askhokhar66, CC-BY-SA) Around 300 million people around the world speak Urdu and Pashto. The LibreOffice community in Pakistan is organising a localisation hackfest, to translate the suite’s interface and help content into these languages: When: December 20 2026, 10:00 AM to 4:00 PM (Pakistan time) Where:",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369643",
+    "date": "Nov 28, 2026 09:27",
+    "published_at": "2026-11-28T09:27:25Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues",
+    "link": "https://games.slashdot.org/story/26/11/28/0445221/gta-vi-console-shortages-performance-showdowns-1b-more-sales-and-some-tech-issues?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Grand Theft Auto VI \"has caused a worldwide shortage of gaming consoles,\" reports the Washington Post, with the game only playable on the most recent generation of Microsoft's Xbox (Series X or S) or on PlayStation 5:\nIn the United States, Sony's higher-end PlayStation 5 Pro was intermittently sold out even before the release, with major retailers out of stock at its $900 retail price and resellers asking as much as $1,900. In Germany, stores such as MediaMarkt and Saturn are sold out of PS5 models and lower-end Xbox ones... Consoles at Sony-recommended prices are similarly hard to find in other European countries, with third-party resellers offering the device at nearly double the price. In Japan, Sony has gone as far as restricting who is allowed to buy the console to block scalpers. The Sony Store sells it only through a lottery open to buyers with a Japanese account and at least 60 hours of verified PS4 or PS5 playtime. \nWindows Central notes Xbox One consoles can also stream GTA 6 from Xbox Cloud Gaming. And they argue that Sony's \"Plays best on PS5\" tagline for GTA 6 \"is a lie, it turns out,\" citing a comparison from the hardware-reviewing YouTube channel Digital Foundry (which has 1.54 million subscribers):\n\nDigital Foundry's analysis seems to suggest in no uncertain terms that the Xbox Series X version is generally superior to the PS5. Digital Foundry says that the PS5 version suffers from frame rate issues far more frequently than the Xbox Series X... The Xbox Series X version supports VRR, which with a compatible display helps offset frame drops and smooth out performance perception. GTA 6's sandbox is among the most complex in history, so it's an impressive feat that it runs as well as it does in general on both PS5 and Xbox Series X systems... This is without Xbox Series X leveraging FSR 4.1 either, which in theory, could push the visuals on Xbox Series X beyond even that of the extremely expensive PS5 Pro. \nIn the end they also acknowledge that \"the differences are negligible in reality.\" But the site TechPowerUp notes recent estimates by Alinea Analytics that PlayStation 5 accounts for 75.7% share of GTA VI sales, or 40 million sales, vs. just 13 million units on Xbox. That's 53 million sales total, representing \"an estimated total revenue figure of $4.7 billion... \n\"[P]layer statistics show that around 250,000 players have already spent over 100 hours in-game in its first week.\" \n\nMeanwhile, The Times of India reports both PS5 and Xbox owners are experiencing console issues that may be related to overheating:\n\nA Polish console repair technician says his workshop has seen a sharp rise in faulty Xbox consoles since GTA 6 came out earlier this month. Xbox is far less common than PlayStation in Poland. Even so, it now accounts for around two of every 10 consoles the shop receives each day. Before GTA 6 came out, it took in roughly 10 Xbox units a month.Owners report overheating, shutdowns mid-session, boot failures and slowdowns. Some machines refuse to install updates or freeze after one. One Series X ran other titles fine but stopped booting after a few days of GTA 6. It now powers on with no video output, then the fan stops and the machine shuts itself off. No common cause has been found yet. Overheating is the main suspect, but Xbox diagnostic tools are limited, so the shop is building its own to read error codes. \n\nPS5 owners ran into trouble first. One unit that kept switching off mid-session logged 40 Main SoC Access Errors, plus seven APU VRM Power Fail and seven SSD Controller Watchdog errors.\nThe technician says liquid metal shifting between the chip and heatsink, a known weak spot on older PS5 models, is often to blame... \n\n\nA Twitch streamer's PS5 died mid-broadcast while he was riding an ATV through Leonida. The screen froze, artifacts appeared, and the system never booted again, even though there was little dust inside.\nReddit posts tell similar stories. One Series X owner says the console would not power on the morning after a long session, and a dead power supply is suspected. Another managed about 10 minutes of play before a local repair shop blamed the motherboard... \n\nNeither Microsoft nor Sony has confirmed that GTA 6 is behind the failures.\n \n\n\nIn related news, the social media team at Microsoft-owned GitHub \"published and subsequently deleted a bizarrely brazen post on X,\" reports Kotaku. The tweet pointed to the 58,000 stars earned by a new project launched in August — the PlayStation5 emulator AnyPS5, which it said can be used for \"rewriting PS5 executables to run on Windows and Linux. Does changing where games run cross a legal line?\"\n[T]he video that was contained within GitHub's post highlighted that users' efforts to improve the AnyPS5 emulator were primarily driven by the release of GTA 6. \n\nThe article notes GTA VI's publisher Take Two has been \"actively shooting down all of the GitHub repositories attempting to vibe-code a PC port of GTA 6 over the past week.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 08:30",
+    "published_at": "2026-11-28T08:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux Mint 27 Beta Now Available With Ubuntu 26.04 LTS Base",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369646",
+    "description": "Linux Mint 27 “Adrien” Beta is available for download with Cinnamon 6.8, an Ubuntu 26.04 LTS base, and a collection of new native applications.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369646",
+    "date": "Nov 28, 2026 07:55",
+    "published_at": "2026-11-28T07:55:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Woodpecker CI 3.21 Enhances Security and Git Forge Integration",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369654",
+    "description": "Woodpecker CI 3.21 delivers stronger security, improved GitHub, GitLab, and Forgejo integration, and more flexible pipeline configuration.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369654",
+    "date": "Nov 28, 2026 05:01",
+    "published_at": "2026-11-28T05:01:59Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Will AI Bots Ever Catch on for Online Shopping?",
+    "link": "https://tech.slashdot.org/story/26/11/28/024225/will-ai-bots-ever-catch-on-for-online-shopping?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"If you currently use an AI agent that signs in to your account with your credentials, it may no longer be able to connect,\" American Express told its customers today (according to Slashdot reader Smonster). And ahile Walmart's site welcomes AI agents, there's blocks or limitations on them from Amazon, eBay, Kohl's and United Airlines, CNBC reports. And other sites \"have added provisions to their terms of service spelling out that they're not liable if users' AI-driven purchases go wrong...\"\n\nThe hiccups threaten to stunt the growth of shopping agents by creating a clunky and frustrating experience for users who are just starting to experiment with the tools. The question of who takes the blame when a transaction goes wrong also remains unclear. \n\nDespite those challenges, analysts remain bullish about agentic commerce's potential. U.S. revenue from agentic commerce could reach up to $1 trillion by 2030, analysts at McKinsey and ICSC forecast in April. Retailers and tech companies are also positioning agents as a helping hand for holiday shopping. Walmart on Tuesday touted its partnership with Meta, saying consumers could \"put an AI agent to work\" to nab Black Friday deals.... \n\nFor users hoping to turn their online shopping over to AI agents, the experience can be unpredictable. Agents encounter a patchwork of permissions across various websites. Retailers such as Coach and Gap allow AI bots to browse but not check out, while others such as Target sometimes \"block shopping agents by accident,\" according to an audit conducted in August by agent security company Billions Network. Amazon has responded the most aggressively to agents by walling off its site entirely. The company rankled Elon Musk last month after it prevented his Grok Bot from placing orders. In September, the company also blocked Meta's Muse from shopping on its platform, saying it never agreed to participate in the program. And last November, Amazon sued Perplexity, accusing the startup of concealing its Comet agent, which can purchase products on behalf of users. \nAmazon CEO Andy Jassy has said the company expects \"over time, to partner with third-party agents,\" but that any partnerships will require the right \"value exchange\" between agents and retailers... \nFor now, agents remain a niche tool for shopping, with agentic purchases making up just 0.4% of global e-commerce transactions and 0.2% of value, according to Bain \u0026 Co. research published earlier this month... But retailers may not be able to ignore them forever. Roughly a quarter of Muse's 10 million users are shopping online via an AI agent with an average spend of $200 per order, Meta CEO Mark Zuckerberg said in October. \nThe article notes bots often \"get stumped by login requirements at checkout. In some cases, the agents may require human intervention to bypass a Captcha test and continue browsing... \n\n\"A Visa study published earlier this month instructed 22 models from 12 AI labs to carry out a range of shopping tasks, such as buying a TV, a laptop and a hair appliance. The agents failed about 43% of test runs, and in more than half of those failed runs, an agent purchased a product \"that did not meet the customer's identified requirements,\" according to the study...\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 04:45",
+    "published_at": "2026-11-28T04:45:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Planet News Roundup",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369644",
+    "description": "This is a roundup of articles from the openSUSE community listed on planet.opensuse.org. This community blog feed aggregator lists the featured highlights below from Nov. 20 - 26. This week highlights three Tumbleweed snapshots for week 47 headlined by KDE Plasma 6.8.3, Linux Kernel 7.3.4, Mozilla Firefox 159.0.1 and systemd…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369644",
+    "date": "Nov 28, 2026 02:15",
+    "published_at": "2026-11-28T02:15:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Reminder: Black Friday Deal \u0026 The Unfortunate Ad Network Situation This Year",
+    "link": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+    "description": "To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing \"Black Friday\" special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news...",
+    "guid": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+    "date": "Nov 28, 2026 02:00",
+    "published_at": "2026-11-28T02:00:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
+    "link": "https://www.phoronix.com/news/Wine-11.23-Released",
+    "description": "We are getting close to the Wine 12.0 release candidate phase but out today is Wine 11.23 as the latest bi-weekly development release continuing to land new features into Wine...",
+    "guid": "https://www.phoronix.com/news/Wine-11.23-Released",
+    "date": "Nov 28, 2026 01:31",
+    "published_at": "2026-11-28T01:31:43Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Best Clipboard Managers for Linux in 2026 (X11 and Wayland)",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369656",
+    "description": "Copied over something important? These 10 Linux clipboard managers bring it back. Compare CopyQ, Klipper, GPaste, cliphist and more on X11 and Wayland.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369656",
+    "date": "Nov 28, 2026 01:00",
+    "published_at": "2026-11-28T01:00:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips",
+    "link": "https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Friday Nvidia's stock showed a 30.95% drop over the last month, and a 37% drop from its October 2nd high of $239.24. But it managed a 4.83% gain for the week — after some bad news hit Friday morning... \n\nA Chinese data center with ties to Alice Huang (the suspected Chinese spy-agency asset) \"has installed hardware with Nvidia's powerful Blackwell AI chips,\" writes Gizmodo, citing a Friday morning report from Bloomberg. Those chips are \"among Nvidia's most powerful products,\" writes Bloomberg, and their presence was confirmed by \"a serial number specified in documents submitted to Chinese regulators in November,\" (offering the hardware as collateral for a $14 million loan, according to bank filings seen by Bloomberg News). \nA second Chinese company (this one controlled by a Tokyo-based parent company) also described a server with Nvidia's advanced Blackwell chips in documents for a similar loan in late 2025 from, Bloomberg reports:\n\nThe submissions reveal for the first time that Nvidia's Blackwell processors found their way into a Chinese data center that has ties to Alice Huang and Megaspeed. [Alice Huang has ties to \"a number of companies\" that invested in the second company, and its president is her husband Kang Wei.] \n\nThese processors were until recently Nvidia's most powerful data center products, and they've always been illegal to ship to China without a US license. President Donald Trump has explicitly said he doesn't want these chips — which OpenAI and Anthropic PBC use to train their most cutting-edge models — going to the Asian country, at least for now. Nvidia Chief Executive Officer Jensen Huang, meanwhile, once claimed they were too big to smuggle: a standard two-meter-tall GB300 NVL72 server rack, which contains 72 Blackwell Ultra chips and 36 Grace processors, can weigh more than 1,500 kilograms (3,300 pounds) and is about the size of a gigantic fridge... \n\nShanghai Shuoyao — the company that procured the GB300 rack and offered it as collateral — is active at the data center linked to Alice Huang and also has significant overlap with Singapore-based Megaspeed, which is under US investigation over concerns that it smuggled Nvidia chips to China, Bloomberg has reported. Shanghai Shuoyao, which hasn't responded to Bloomberg queries over the past year, confirmed this month in a rare public statement that it is one of Megaspeed's service providers, describing the partnership as \"limited to ordinary commercial cooperation.\" \n\nMegaspeed, meanwhile, used a rendering of the Yangtze River Delta Project in 2024 to describe its largest data center to investors, dubbing the site a \"specific area\" facility in an unnamed country... The parameters they've outlined in construction plans reviewed by Bloomberg — specifically, the total processing power as compared to the energy input — would be extremely difficult to satisfy with chips from Chinese companies such as Huawei Technologies Co.\n \nBloomberg says Nvidia \"has not answered repeated queries,\" though they add that Nvida \"for years insisted that there was no black market for its products.\" \n\nThe article also notes that Megaspeed (where Alice Huang worked) \"won a coveted stamp of approval from Nvidia within four days of its creation\" in 2023, and went on to become Nvidia's largest customer in Southeast Asia.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 28, 2026 00:25",
+    "published_at": "2026-11-28T00:25:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Peppermint OS Void Debuts as ‘Loaded,’ Based-on …well, Void Linux",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369657",
+    "description": "Peppermint OS Void arrives as a Loaded 4GB ISO. The slimmer Flagship build will ship later.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369657",
+    "date": "Nov 27, 2026 23:54",
+    "published_at": "2026-11-27T23:54:59Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Open 3D Engine 26.10 Migrates to Qt 6, Adds Initial Wayland Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369662",
+    "description": "O3DE 26.10 updates its editor to Qt 6, introduces Wayland support for the Linux game launcher, and improves physics and rendering.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369662",
+    "date": "Nov 27, 2026 22:41",
+    "published_at": "2026-11-27T22:41:02Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC",
+    "link": "https://www.phoronix.com/review/gmktec-evo-x2",
+    "description": "For those in the market for an AMD Ryzen AI Max+ mini PC but not able to procure the likes of the Ryzen AI Halo or Framework Desktop in your region or with elevated pricing, another Strix Halo option that's been available is the GMKtec EVO-X2. I recently received a review sample of the GMKtec EVO-X2 and put it through a variety of benchmarks in seeing how the performance stacks up against the flagship Ryzen AI Halo and Framework Desktop offerings as well as the BOSGAME VTA-439 powered by the AMD Ryzen AI 9 HX 470 for reference plus also the Dell Pro Max GB10 powered by the NVIDIA GB10 SoC.",
+    "guid": "https://www.phoronix.com/review/gmktec-evo-x2",
+    "date": "Nov 27, 2026 21:33",
+    "published_at": "2026-11-27T21:33:54Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  }
+]
