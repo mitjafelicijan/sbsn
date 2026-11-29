@@ -1,5 +1,151 @@
 [
   {
+    "title": "Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop",
+    "link": "https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "In 1996 John Carmack developed QuakeC, a compiled language for programming Quake. \n\n30 years later Arlo (Slashdot reader #1,223) stopped by with an early Christmas present:\n\nI've been building QuakeC Studio, a free, open-source IDE for QuakeC. It runs on macOS, Windows and Linux. \n\n\nThe main idea is a fast edit-and-play loop. You edit your QC, press Play, and the change shows up in the running game in about a second. You don't need to restart or reload a map. \n\nWhat's in it: \n\n- Its own QuakeC compiler, checked against id's qcc and FTEQCC on the re-release source and on public mods. You don't need an outside toolchain. \n\n- Go-to-definition, find references, rename and diagnostics, also available as a language server for other editors. \n\n- A debugger on the built-in engine. \n\n- A map editor with its own bsp, vis and light compilers, including coloured light, checked against id's tools and ericw-tools. \n\n- An optional built-in AI agent that can edit, compile and test your mod. It's off unless you configure a model provider. \n\nYou need your own copy of Quake. No game data is included. \n\nTo be upfront: I've built most of this with AI coding agents, and every part is tested against id's original code and tools to make sure it behaves like the real thing. I've tested on macOS. The Windows and Linux builds haven't had much hands-on use yet. It's still rough in places, and I'd really like feedback from people who actually write mods and maps, especially bug reports where it disagrees with the tools you already use. \n\n\nDownload and docs: https://www.quakecstudio.com/ \nSource: https://github.com/quakecstudio/editor (GPL)\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 29, 2026 18:15",
+    "published_at": "2026-11-29T18:15:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals",
+    "link": "https://www.phoronix.com/news/NVDRIVER-0.1",
+    "description": "In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER is reverse engineered with the help of AI and Rust-based while promising great performance -- in some cases even better than the official NVIDIA driver -- and drop-in compatibility with NVIDIA user-space libraries and also supporting the very latest GPUs all the way back through pre-GSP NVIDIA graphics processors...",
+    "guid": "https://www.phoronix.com/news/NVDRIVER-0.1",
+    "date": "Nov 29, 2026 17:58",
+    "published_at": "2026-11-29T17:58:10Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime",
+    "link": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+    "description": "With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...",
+    "guid": "https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime",
+    "date": "Nov 29, 2026 16:30",
+    "published_at": "2026-11-29T16:30:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code",
+    "link": "https://www.phoronix.com/news/AMD-GAIA-0.27",
+    "description": "AMD released GAIA 0.27 this weekend as the newest version of their \"Generative AI is Awesome\" project for building AI agents on your PC whether it's Windows, Linux, or macOS...",
+    "guid": "https://www.phoronix.com/news/AMD-GAIA-0.27",
+    "date": "Nov 29, 2026 14:51",
+    "published_at": "2026-11-29T14:51:22Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings",
+    "link": "https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Scott Aaronson is a theoretical computer scientist at the University of Texas at Austin, cited in numerous Slashdot stories over the years. \n\n\nWednesday Aaronson posted on his blog:\n\n\nIt's now obvious that we'll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we'd previously only glimpsed through fog... All through last night, as OpenAI and Anthropic uploaded more files to their GitHub repositories — because that's what they're doing now, they don't even bother to issue press releases anymore, they just upload papers — my guests and I sat at the dinner table with phones out and a laptop, wondering which shoe was going to drop next... I now feel in my bones, for the first time ever, that a proof of P not equal to NP is not far. [Aaronson says later that \"with the determination of the matrix multiplication exponent and all the other breakthroughs of the past couple days...I do now think that AI is climbing the mountain that leads to P not equal to NP.\"] For all I care, despise the AI companies for bulldozing our garden. Or love them for opening a new vista, or anything in between. Just please don't deny what's happening. \n\nAaronson said \"I also, crucially, don't want the cryptography part of the story to overshadow the intellectual enormity of what's happening.\" \n\nBut he did reluctantly add in his blog post that \"Because people have been hounding me about it: yes, I'm virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells\" (in the area of cryptosystems). \"However, until I either see details or hear directly from someone at a lab, I feel much, much less confident about the specific nature of those bombshells. \n\nAaronson was interviewed today for a new article today from The Guardian:\n\nScott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were \"well-attested rumours\" that powerful artificial intelligence models had broken ground on decades-old maths problems related to how the world encodes secret information... Aaronson's and others' concerns come from a series of mathematical advances that frontier AI companies have announced in the past weeks. Most of these are abstract breakthroughs. But to experts in the field, they indicate that AI is powerful enough to crack problems that most of them thought would be unsolved for the foreseeable future... \"The people who thought AI couldn't do any interesting maths are definitely wrong at this stage, and so it's no longer clear where the limit is,\" said Steven Murdoch, a professor of computer science at University College London. \n\n\nSpeaking to BBC Radio 4's Today programme on Friday, the mathematician Marcus du Sautoy said \"we don't know\" what the broader ramifications of many of these discoveries were, and what this meant for encryption. But, he added, \"no one has been talking about the problem which is at the heart of protecting all our electronic secrets. Why is nobody talking about that problem? Some of us are thinking: maybe they've already solved it, and of course, it would have such massive implications that everyone has just kept it quiet....\" [Murdoch], Aaronson and others think there may be sudden advances in what the world understands about cryptography, and these could come soon. \n\nWhat these revelations could be is less certain. What Aaronson and others think could have happened is that either AI has come up with a new way to break encryption or, conversely, it has proved that such a shortcut does not exist. This would come from AI models picking apart the maths that underlies encryption, and that up until this point has not been fully understood. If AI has done this, it could find a way to decrypt, and therefore expose, massive amounts of secret data. It could also prove this information is more secure than previously thought... No concrete announcements have come from AI companies regarding revelations about encryption, said Aaronson, but \"anyone informed is assuming\" that they are there. \n\n\nAlan Woodward, a professor of computer science at the University of Surrey, said a mathematical breakthrough related to cryptography would not necessarily mean widespread chaos tomorrow. What has changed is the speed at which AI is solving problems that have been shrouded in mystery for decades — with potentially serious consequences. \"What [Aaronson] is basically saying is that people need to be ready for something to suddenly spring out, because there's definitely a sort of a trend....\" Woodward said it was unlikely that any discoveries would \"undo encryption by the end of the week\". Even if such a finding exists, there are hurdles to its widespread deployment. But big banks and governments that rely on encryption \"need to be agile\", said Woodward. \"The ones that are agile and can change quickly will be safe. The ones that are the laggards could get caught out.\" \n\nThanks to long-time Slashdot reader BlackSwan for sharing the article.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 29, 2026 14:30",
+    "published_at": "2026-11-29T14:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "20 Classic and Retro-Themed Games You Can Play on Linux",
+    "link": "https://feed.itsfoss.com/link/24361/17543091/retro-games-linux",
+    "description": "Most of them can be found on Steam, and three of them are open source.",
+    "guid": "6b00195d070f2400012429ee",
+    "date": "Nov 29, 2026 13:20",
+    "published_at": "2026-11-29T13:20:00Z",
+    "image": "https://itsfoss.com/content/images/2026/11/retro-games-on-linux.png",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "AI Fueled Fork Of Haiku OS Working On Vulkan Support",
+    "link": "https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan",
+    "description": "RenkuOS was forked from the BeOS-inspired Haiku operating system in September. Renku is leveraging AI for speeding up development of this operating system and expanding the range of hardware supported, etc. It's now working on improved Vulkan support among other activities...",
+    "guid": "https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan",
+    "date": "Nov 29, 2026 11:31",
+    "published_at": "2026-11-29T11:31:19Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git",
+    "link": "https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware",
+    "description": "Upstreamed today to linux-firmware.git is the initial USB4 router firmware for the Qualcomm Snapdragon X2 Elite \"Glymur\" USB4 router firmware...",
+    "guid": "https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware",
+    "date": "Nov 29, 2026 11:18",
+    "published_at": "2026-11-29T11:18:30Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "digiKam 9.2 Released With Natural Language Search",
+    "link": "https://www.phoronix.com/news/digiKam-9.2-Released",
+    "description": "For those using the KDE/Qt-aligned digiKam photo manager/editor, digiKam 9.2 is out today as the project's latest feature release...",
+    "guid": "https://www.phoronix.com/news/digiKam-9.2-Released",
+    "date": "Nov 29, 2026 11:08",
+    "published_at": "2026-11-29T11:08:58Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "KDE Plasma 6.9 to Improve Bluetooth and Multi-Monitor Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369684",
+    "description": "The upcoming KDE Plasma 6.9 desktop will offer individual Bluetooth battery readings, improved multi-monitor configuration, and configurable touchpad delays.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369684",
+    "date": "Nov 29, 2026 10:57",
+    "published_at": "2026-11-29T10:57:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Six Drones 'Swarmed' a US Army Base In the UK On November 13",
+    "link": "https://news.slashdot.org/story/26/11/29/0418237/six-drones-swarmed-a-us-army-base-in-the-uk-on-november-13?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The Washington Post reports:\n\nThe U.S. military repelled drones that approached a British air base used by U.S. fighter jets earlier this month, part of a wave of threats at military installations, U.S. officials said Saturday. The drones were deflected by U.S. electronic jamming mechanisms and other defenses at RAF Lakenheath in eastern England, officials said. The drones were not recovered, however, complicating efforts to determine who was responsible for the incursion and whether they posed any danger to U.S. personnel and equipment... \n\nThe Royal Air Force recently ordered many of its planes to be moved into hangars at night in response to broad threat warnings of potential drone attacks. \n\nHalf a dozen drones were involved in the November 13th swarm, according to Reuters (citing a report from the Financial Times). A spokesperson for the UK's Ministry of Defence told Reuters that \"the situation was quickly resolved.\" \n\nThe Guardian describes the scene:\n\n\nPersonnel at RAF Lakenheath were told to take cover on 13 November after \"suspected unauthorised drone activity\". The US air force confirmed the so-called Charlie alert at the time, the second-highest threat level, but released few details. Sirens could be heard at the base. Iran is suspected of being involved.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 29, 2026 10:45",
+    "published_at": "2026-11-29T10:45:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Upgrade Linux Skills for Less: Black Friday and Cyber Monday Offers for Learners",
+    "link": "https://feed.itsfoss.com/link/24361/17542930/black-friday-linux-learners-2026",
+    "description": "There is still some time left to get cloud and devops courses, labs, certification exams, and ebook deals for Linux learners. The clock is ticking.",
+    "guid": "6b06852b82845000011c9b2d",
+    "date": "Nov 29, 2026 08:33",
+    "published_at": "2026-11-29T08:33:48Z",
+    "image": "https://itsfoss.com/content/images/2026/11/linux-learners-offer.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "More Cyberattacks. But Will They Force Us To Better Secure Our Systems?",
+    "link": "https://it.slashdot.org/story/26/11/28/2321253/more-cyberattacks-but-will-they-force-us-to-better-secure-our-systems?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Several high-profile institutions, including federal U.S. government agencies, have been hit by cyberattacks in recent weeks,\" reports CBS News:\n\n\nSources reported Friday that the U.S. Air Force had a data breach on its flagship cloud computing platform. The CIA, the FBI, the U.S. Department of Agriculture and the National Security Agency also reported a series of breaches and outages this month. It is not yet clear how these breaches were organized, but some U.S. officials pointed to the growing role of AI in uncovering critical security vulnerabilities. \n\nThe UK's pension and benefit systems has also been forced offline by a cyberattack, reports the BBC. \n\n\nEnterprise software giant SAP \"detected suspicious activity and implemented measures to protect customers and secure its services,\" writes SecurityWeek. \n\nAnd now CBS News reports...\n\nStudent registration and financial aid tools managed by the College Board, a not-for-profit organization managing the SATs, ACT, APs and financial aid for millions of students, were hit by a cyberattack during the final weeks of college application season.\n\"Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" the company said in a statement Friday. \n\nSlashdot reader BrianFagioli also notes attacks on the U.S. Department of the Treasury's Financial Crimes Enforcement Network and the recent breach of internal systems at 1Password exposing names and email addresses. \n\nBut he wonders if all these cyberattacks are exactly what we need:\n\nSecurity by obscurity is a farce, and exposing vulnerabilities is preferable to maintaining a false sense of security. AI could make things considerably worse in the short term by uncovering vulnerabilities faster than organizations can fix them. Over the long term, however, AI-powered vulnerability discovery could result in more secure software and infrastructure. \n\nRather than fearing the discovery of security flaws, perhaps we should welcome it. After all, those vulnerabilities were always there. \n\nHe writes at Nerds.xyz that \"We cannot fix problems we do not know exist, and we certainly cannot fix problems we refuse to acknowledge.\"\n\n\nRelying on people not discovering flaws in your software or infrastructure is a terrible security strategy... AI models are becoming increasingly capable of analyzing software and discovering vulnerabilities that have gone unnoticed by humans for years. That is understandably terrifying to governments and corporations, but I would argue it could ultimately be one of the best things to happen to cybersecurity... [I]magine how much more secure our computer systems could become if developers routinely use AI to uncover vulnerabilities before software is even released. Imagine governments continuously testing their own infrastructure rather than waiting for a foreign adversary to expose its weaknesses... \n\nI would much rather endure a difficult few years of aggressive vulnerability discovery and remediation than spend the next several decades living under a false sense of security.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Nov 29, 2026 07:00",
+    "published_at": "2026-11-29T07:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "NixOS 26.11 “Zokor” Released with GNOME 51, KDE Plasma 6.8, and Linux 7.3",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369679",
+    "description": "NixOS 26.11 independent distribution is now available for download with Linux 6.18 LTS and Linux 7.3 kernels, GNOME 51 and KDE Plasma 6.8 desktops, and other changes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369679",
+    "date": "Nov 29, 2026 05:27",
+    "published_at": "2026-11-29T05:27:47Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "How Wallrus swaps Three.js wallpapers without interrupting the desktop",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=369668",
     "description": "Wallrus is a Rust live-wallpaper engine for Linux and macOS. This write-up shows how it validates a Three.js scene in a staging WebView before switching the desktop to it.",
@@ -19,6 +165,16 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Reminder: Black Friday Deal \u0026 The Unfortunate Ad Network Situation This Year",
+    "link": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+    "description": "To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing \"Black Friday\" special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news...",
+    "guid": "https://www.phoronix.com/news/Black-Friday-Week-2026",
+    "date": "Nov 29, 2026 02:00",
+    "published_at": "2026-11-29T02:00:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
   },
   {
     "title": "NTFS-3G 2026.11 Released with Security Fixes, FUSE Improvements",
@@ -134,6 +290,16 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
+    "title": "AI \u0026 Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369672",
+    "description": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's Claude Code…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369672",
+    "date": "Nov 28, 2026 15:32",
+    "published_at": "2026-11-28T15:32:54Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Google Will Soon Start Showing App Dev's Phone Number and Address on the Play Store",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=369675",
     "description": "Google now considers app developer as trader and requires them to share their address and phone number which will be listed on Play Store for public.",
@@ -184,178 +350,5 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg",
-    "link": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
-    "description": "Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...",
-    "guid": "https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution",
-    "date": "Nov 28, 2026 11:35",
-    "published_at": "2026-11-28T11:35:39Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "AI \u0026 Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS",
-    "link": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
-    "description": "While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's Claude Code...",
-    "guid": "https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026",
-    "date": "Nov 28, 2026 11:20",
-    "published_at": "2026-11-28T11:20:34Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Real-Time Jamming on Fedora: Low-Latency Electric Bass with SonoBus and PipeWire",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369642",
-    "description": "Thanks to Fedora Linux and its native adoption of the PipeWire architecture, real-time audio production and streaming on Linux have become extremely accessible and rock-solid. By pairing PipeWire with the open-source application SonoBus, you can transform your Fedora workstation into a virtual studio for ultra-low-latency remote rehearsals and jam sessions. Remote music collaboration has always…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369642",
-    "date": "Nov 28, 2026 10:58",
-    "published_at": "2026-11-28T10:58:08Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays",
-    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
-    "description": "Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...",
-    "guid": "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November",
-    "date": "Nov 28, 2026 10:54",
-    "published_at": "2026-11-28T10:54:07Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "LibreOffice Urdu and Pashto localisation hackfest, Peshawar, December 20",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369643",
-    "description": "(Photo: University of Peshawar, Askhokhar66, CC-BY-SA) Around 300 million people around the world speak Urdu and Pashto. The LibreOffice community in Pakistan is organising a localisation hackfest, to translate the suite’s interface and help content into these languages: When: December 20 2026, 10:00 AM to 4:00 PM (Pakistan time) Where:",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369643",
-    "date": "Nov 28, 2026 09:27",
-    "published_at": "2026-11-28T09:27:25Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues",
-    "link": "https://games.slashdot.org/story/26/11/28/0445221/gta-vi-console-shortages-performance-showdowns-1b-more-sales-and-some-tech-issues?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Grand Theft Auto VI \"has caused a worldwide shortage of gaming consoles,\" reports the Washington Post, with the game only playable on the most recent generation of Microsoft's Xbox (Series X or S) or on PlayStation 5:\nIn the United States, Sony's higher-end PlayStation 5 Pro was intermittently sold out even before the release, with major retailers out of stock at its $900 retail price and resellers asking as much as $1,900. In Germany, stores such as MediaMarkt and Saturn are sold out of PS5 models and lower-end Xbox ones... Consoles at Sony-recommended prices are similarly hard to find in other European countries, with third-party resellers offering the device at nearly double the price. In Japan, Sony has gone as far as restricting who is allowed to buy the console to block scalpers. The Sony Store sells it only through a lottery open to buyers with a Japanese account and at least 60 hours of verified PS4 or PS5 playtime. \nWindows Central notes Xbox One consoles can also stream GTA 6 from Xbox Cloud Gaming. And they argue that Sony's \"Plays best on PS5\" tagline for GTA 6 \"is a lie, it turns out,\" citing a comparison from the hardware-reviewing YouTube channel Digital Foundry (which has 1.54 million subscribers):\n\nDigital Foundry's analysis seems to suggest in no uncertain terms that the Xbox Series X version is generally superior to the PS5. Digital Foundry says that the PS5 version suffers from frame rate issues far more frequently than the Xbox Series X... The Xbox Series X version supports VRR, which with a compatible display helps offset frame drops and smooth out performance perception. GTA 6's sandbox is among the most complex in history, so it's an impressive feat that it runs as well as it does in general on both PS5 and Xbox Series X systems... This is without Xbox Series X leveraging FSR 4.1 either, which in theory, could push the visuals on Xbox Series X beyond even that of the extremely expensive PS5 Pro. \nIn the end they also acknowledge that \"the differences are negligible in reality.\" But the site TechPowerUp notes recent estimates by Alinea Analytics that PlayStation 5 accounts for 75.7% share of GTA VI sales, or 40 million sales, vs. just 13 million units on Xbox. That's 53 million sales total, representing \"an estimated total revenue figure of $4.7 billion... \n\"[P]layer statistics show that around 250,000 players have already spent over 100 hours in-game in its first week.\" \n\nMeanwhile, The Times of India reports both PS5 and Xbox owners are experiencing console issues that may be related to overheating:\n\nA Polish console repair technician says his workshop has seen a sharp rise in faulty Xbox consoles since GTA 6 came out earlier this month. Xbox is far less common than PlayStation in Poland. Even so, it now accounts for around two of every 10 consoles the shop receives each day. Before GTA 6 came out, it took in roughly 10 Xbox units a month.Owners report overheating, shutdowns mid-session, boot failures and slowdowns. Some machines refuse to install updates or freeze after one. One Series X ran other titles fine but stopped booting after a few days of GTA 6. It now powers on with no video output, then the fan stops and the machine shuts itself off. No common cause has been found yet. Overheating is the main suspect, but Xbox diagnostic tools are limited, so the shop is building its own to read error codes. \n\nPS5 owners ran into trouble first. One unit that kept switching off mid-session logged 40 Main SoC Access Errors, plus seven APU VRM Power Fail and seven SSD Controller Watchdog errors.\nThe technician says liquid metal shifting between the chip and heatsink, a known weak spot on older PS5 models, is often to blame... \n\n\nA Twitch streamer's PS5 died mid-broadcast while he was riding an ATV through Leonida. The screen froze, artifacts appeared, and the system never booted again, even though there was little dust inside.\nReddit posts tell similar stories. One Series X owner says the console would not power on the morning after a long session, and a dead power supply is suspected. Another managed about 10 minutes of play before a local repair shop blamed the motherboard... \n\nNeither Microsoft nor Sony has confirmed that GTA 6 is behind the failures.\n \n\n\nIn related news, the social media team at Microsoft-owned GitHub \"published and subsequently deleted a bizarrely brazen post on X,\" reports Kotaku. The tweet pointed to the 58,000 stars earned by a new project launched in August — the PlayStation5 emulator AnyPS5, which it said can be used for \"rewriting PS5 executables to run on Windows and Linux. Does changing where games run cross a legal line?\"\n[T]he video that was contained within GitHub's post highlighted that users' efforts to improve the AnyPS5 emulator were primarily driven by the release of GTA 6. \n\nThe article notes GTA VI's publisher Take Two has been \"actively shooting down all of the GitHub repositories attempting to vibe-code a PC port of GTA 6 over the past week.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Nov 28, 2026 08:30",
-    "published_at": "2026-11-28T08:30:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Linux Mint 27 Beta Now Available With Ubuntu 26.04 LTS Base",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369646",
-    "description": "Linux Mint 27 “Adrien” Beta is available for download with Cinnamon 6.8, an Ubuntu 26.04 LTS base, and a collection of new native applications.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369646",
-    "date": "Nov 28, 2026 07:55",
-    "published_at": "2026-11-28T07:55:37Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Woodpecker CI 3.21 Enhances Security and Git Forge Integration",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369654",
-    "description": "Woodpecker CI 3.21 delivers stronger security, improved GitHub, GitLab, and Forgejo integration, and more flexible pipeline configuration.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369654",
-    "date": "Nov 28, 2026 05:01",
-    "published_at": "2026-11-28T05:01:59Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Will AI Bots Ever Catch on for Online Shopping?",
-    "link": "https://tech.slashdot.org/story/26/11/28/024225/will-ai-bots-ever-catch-on-for-online-shopping?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"If you currently use an AI agent that signs in to your account with your credentials, it may no longer be able to connect,\" American Express told its customers today (according to Slashdot reader Smonster). And ahile Walmart's site welcomes AI agents, there's blocks or limitations on them from Amazon, eBay, Kohl's and United Airlines, CNBC reports. And other sites \"have added provisions to their terms of service spelling out that they're not liable if users' AI-driven purchases go wrong...\"\n\nThe hiccups threaten to stunt the growth of shopping agents by creating a clunky and frustrating experience for users who are just starting to experiment with the tools. The question of who takes the blame when a transaction goes wrong also remains unclear. \n\nDespite those challenges, analysts remain bullish about agentic commerce's potential. U.S. revenue from agentic commerce could reach up to $1 trillion by 2030, analysts at McKinsey and ICSC forecast in April. Retailers and tech companies are also positioning agents as a helping hand for holiday shopping. Walmart on Tuesday touted its partnership with Meta, saying consumers could \"put an AI agent to work\" to nab Black Friday deals.... \n\nFor users hoping to turn their online shopping over to AI agents, the experience can be unpredictable. Agents encounter a patchwork of permissions across various websites. Retailers such as Coach and Gap allow AI bots to browse but not check out, while others such as Target sometimes \"block shopping agents by accident,\" according to an audit conducted in August by agent security company Billions Network. Amazon has responded the most aggressively to agents by walling off its site entirely. The company rankled Elon Musk last month after it prevented his Grok Bot from placing orders. In September, the company also blocked Meta's Muse from shopping on its platform, saying it never agreed to participate in the program. And last November, Amazon sued Perplexity, accusing the startup of concealing its Comet agent, which can purchase products on behalf of users. \nAmazon CEO Andy Jassy has said the company expects \"over time, to partner with third-party agents,\" but that any partnerships will require the right \"value exchange\" between agents and retailers... \nFor now, agents remain a niche tool for shopping, with agentic purchases making up just 0.4% of global e-commerce transactions and 0.2% of value, according to Bain \u0026 Co. research published earlier this month... But retailers may not be able to ignore them forever. Roughly a quarter of Muse's 10 million users are shopping online via an AI agent with an average spend of $200 per order, Meta CEO Mark Zuckerberg said in October. \nThe article notes bots often \"get stumped by login requirements at checkout. In some cases, the agents may require human intervention to bypass a Captcha test and continue browsing... \n\n\"A Visa study published earlier this month instructed 22 models from 12 AI labs to carry out a range of shopping tasks, such as buying a TV, a laptop and a hair appliance. The agents failed about 43% of test runs, and in more than half of those failed runs, an agent purchased a product \"that did not meet the customer's identified requirements,\" according to the study...\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Nov 28, 2026 04:45",
-    "published_at": "2026-11-28T04:45:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Planet News Roundup",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369644",
-    "description": "This is a roundup of articles from the openSUSE community listed on planet.opensuse.org. This community blog feed aggregator lists the featured highlights below from Nov. 20 - 26. This week highlights three Tumbleweed snapshots for week 47 headlined by KDE Plasma 6.8.3, Linux Kernel 7.3.4, Mozilla Firefox 159.0.1 and systemd…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369644",
-    "date": "Nov 28, 2026 02:15",
-    "published_at": "2026-11-28T02:15:08Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Reminder: Black Friday Deal \u0026 The Unfortunate Ad Network Situation This Year",
-    "link": "https://www.phoronix.com/news/Black-Friday-Week-2026",
-    "description": "To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing \"Black Friday\" special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news...",
-    "guid": "https://www.phoronix.com/news/Black-Friday-Week-2026",
-    "date": "Nov 28, 2026 02:00",
-    "published_at": "2026-11-28T02:00:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Wine 11.23 Released With Support For ARM64 macOS, AVX In 32-bit Emulation On ARM64",
-    "link": "https://www.phoronix.com/news/Wine-11.23-Released",
-    "description": "We are getting close to the Wine 12.0 release candidate phase but out today is Wine 11.23 as the latest bi-weekly development release continuing to land new features into Wine...",
-    "guid": "https://www.phoronix.com/news/Wine-11.23-Released",
-    "date": "Nov 28, 2026 01:31",
-    "published_at": "2026-11-28T01:31:43Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Best Clipboard Managers for Linux in 2026 (X11 and Wayland)",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369656",
-    "description": "Copied over something important? These 10 Linux clipboard managers bring it back. Compare CopyQ, Klipper, GPaste, cliphist and more on X11 and Wayland.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369656",
-    "date": "Nov 28, 2026 01:00",
-    "published_at": "2026-11-28T01:00:52Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips",
-    "link": "https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Friday Nvidia's stock showed a 30.95% drop over the last month, and a 37% drop from its October 2nd high of $239.24. But it managed a 4.83% gain for the week — after some bad news hit Friday morning... \n\nA Chinese data center with ties to Alice Huang (the suspected Chinese spy-agency asset) \"has installed hardware with Nvidia's powerful Blackwell AI chips,\" writes Gizmodo, citing a Friday morning report from Bloomberg. Those chips are \"among Nvidia's most powerful products,\" writes Bloomberg, and their presence was confirmed by \"a serial number specified in documents submitted to Chinese regulators in November,\" (offering the hardware as collateral for a $14 million loan, according to bank filings seen by Bloomberg News). \nA second Chinese company (this one controlled by a Tokyo-based parent company) also described a server with Nvidia's advanced Blackwell chips in documents for a similar loan in late 2025 from, Bloomberg reports:\n\nThe submissions reveal for the first time that Nvidia's Blackwell processors found their way into a Chinese data center that has ties to Alice Huang and Megaspeed. [Alice Huang has ties to \"a number of companies\" that invested in the second company, and its president is her husband Kang Wei.] \n\nThese processors were until recently Nvidia's most powerful data center products, and they've always been illegal to ship to China without a US license. President Donald Trump has explicitly said he doesn't want these chips — which OpenAI and Anthropic PBC use to train their most cutting-edge models — going to the Asian country, at least for now. Nvidia Chief Executive Officer Jensen Huang, meanwhile, once claimed they were too big to smuggle: a standard two-meter-tall GB300 NVL72 server rack, which contains 72 Blackwell Ultra chips and 36 Grace processors, can weigh more than 1,500 kilograms (3,300 pounds) and is about the size of a gigantic fridge... \n\nShanghai Shuoyao — the company that procured the GB300 rack and offered it as collateral — is active at the data center linked to Alice Huang and also has significant overlap with Singapore-based Megaspeed, which is under US investigation over concerns that it smuggled Nvidia chips to China, Bloomberg has reported. Shanghai Shuoyao, which hasn't responded to Bloomberg queries over the past year, confirmed this month in a rare public statement that it is one of Megaspeed's service providers, describing the partnership as \"limited to ordinary commercial cooperation.\" \n\nMegaspeed, meanwhile, used a rendering of the Yangtze River Delta Project in 2024 to describe its largest data center to investors, dubbing the site a \"specific area\" facility in an unnamed country... The parameters they've outlined in construction plans reviewed by Bloomberg — specifically, the total processing power as compared to the energy input — would be extremely difficult to satisfy with chips from Chinese companies such as Huawei Technologies Co.\n \nBloomberg says Nvidia \"has not answered repeated queries,\" though they add that Nvida \"for years insisted that there was no black market for its products.\" \n\nThe article also notes that Megaspeed (where Alice Huang worked) \"won a coveted stamp of approval from Nvidia within four days of its creation\" in 2023, and went on to become Nvidia's largest customer in Southeast Asia.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Nov 28, 2026 00:25",
-    "published_at": "2026-11-28T00:25:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Peppermint OS Void Debuts as ‘Loaded,’ Based-on …well, Void Linux",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369657",
-    "description": "Peppermint OS Void arrives as a Loaded 4GB ISO. The slimmer Flagship build will ship later.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369657",
-    "date": "Nov 27, 2026 23:54",
-    "published_at": "2026-11-27T23:54:59Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Open 3D Engine 26.10 Migrates to Qt 6, Adds Initial Wayland Support",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369662",
-    "description": "O3DE 26.10 updates its editor to Qt 6, introduces Wayland support for the Linux game launcher, and improves physics and rendering.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369662",
-    "date": "Nov 27, 2026 22:41",
-    "published_at": "2026-11-27T22:41:02Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "GMKtec EVO-X2 AMD Ryzen AI Max+ Strix Halo Mini PC",
-    "link": "https://www.phoronix.com/review/gmktec-evo-x2",
-    "description": "For those in the market for an AMD Ryzen AI Max+ mini PC but not able to procure the likes of the Ryzen AI Halo or Framework Desktop in your region or with elevated pricing, another Strix Halo option that's been available is the GMKtec EVO-X2. I recently received a review sample of the GMKtec EVO-X2 and put it through a variety of benchmarks in seeing how the performance stacks up against the flagship Ryzen AI Halo and Framework Desktop offerings as well as the BOSGAME VTA-439 powered by the AMD Ryzen AI 9 HX 470 for reference plus also the Dell Pro Max GB10 powered by the NVIDIA GB10 SoC.",
-    "guid": "https://www.phoronix.com/review/gmktec-evo-x2",
-    "date": "Nov 27, 2026 21:33",
-    "published_at": "2026-11-27T21:33:54Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
   }
 ]
