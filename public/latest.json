@@ -1,5 +1,140 @@
 [
   {
+    "title": "Arch-Based Omarchy 4.6 Adds Secure Boot, Fortnite, and Local AI Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369953",
+    "description": "Arch-based Omarchy 4.6 adds Fortnite support, switches to systemd-boot, and makes Google Chrome the default browser for new installations.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369953",
+    "date": "Dec 06, 2026 04:38",
+    "published_at": "2026-12-06T04:38:58Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Blacklisted Chinese AI Firm Trained Models Using Company Reliant On Nvidia Chips, Researchers Say",
+    "link": "https://slashdot.org/story/26/12/05/2227234/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CNN reports:\n\nA Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips, according to new research shared exclusively with CNN. The findings raise further questions about Nvidia's export-control practices following a torrid week on Capitol Hill for the company's CEO Jensen Huang. \n\nThe blacklisted firm, Zhipu, has played a key role in China's AI boom but is also increasingly under scrutiny from US officials for allegedly contributing to China's hacking capabilities. An investigation published last month by a China-focused committee in the US House of Representatives found that personnel associated with the Chinese military hacking unit have visited Zhipu's Beijing headquarters on multiple occasions. Zhipu's AI model is one of multiple models that are part of a hacking tool that, US officials suspect, has been used in spate of recent cyberattacks on federal agencies, including the CIA. \n\nThe new research, from intelligence firm Tesari, drew on Chinese business records to identify an extensive relationship between Zhipu and a Chinese cloud computing firm... In the prospectus for its initial public offering in Hong Kong in December 2025, Zhipu said it has not bought any Nvidia chips that are subject to US export controls since August 2023... Zhipu is also one of several Chinese AI firms that US federal agencies accused in September of committing \"industrial-scale\" theft of American AI firms' trade secrets. Anthropic has accused Zhipu of ripping off its Claude model. \"I don't see a legal pathway for someone like Zhipu to either use or hold American technology like the [Nvidia chips] that we're talking about,\" Brian Andersen, Tesari's chief intelligence officer, told CNN... \n\nThe research \"underscores why Congress must urgently pass export controls to protect our national security and extend our lead over China in the AI race,\" Rep. John Moolenaar, a Michigan Republican who chairs the China committee, told CNN. \"The CCP [Chinese Communist Party] should never be able to acquire our nation's best technologies and use them against us.\"\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 03:34",
+    "published_at": "2026-12-06T03:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories \u0026 Other Fixes",
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+    "description": "FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December. But last minute security advisories and other fixes have now pushed back that release with FreeBSD 15.2-RC2 being issued today for another week worth of testing...",
+    "guid": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+    "date": "Dec 06, 2026 01:52",
+    "published_at": "2026-12-06T01:52:49Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Code.org: \"Learning To Code Was Never the End Goal\"",
+    "link": "https://news.slashdot.org/story/26/12/06/0144233/codeorg-learning-to-code-was-never-the-end-goal?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Maybe it's a sign of our times. Now operating using the registered trade name CodeAI, tech-backed nonprofit Code.org declares that \"Learning to code was never the end goal; preparing students for the digital world was.\" \n\nIn a new The State of Digital Fluency report, Code.org — sorry, CodeAI — reframes its 2012 assertion that \"Our goal is to expose all students to computer programming\". \n\nLong-time Slashdot theodp writes:\n\n\nCodeAI now argues: \"this foundation must now grow to keep pace... [T]his year's report reflects updated course definitions and criteria for student learning and academic rigor. It also outlines the goals and rationale for CodeAI's updated 10 Policies. Together, these changes illustrate a vision of education that prepares students not only to use emerging digital technologies, but to understand, direct, question, and create with them.\" \n\nCodeAI will be publicly grading each U.S. State on their progress in meeting the tech-backed nonprofit's policy goals. Each state will be assigned a Digital Fluency Index Score, \"a single number from 0 to 100 that measures each state's commitment to making the Digital Sciences (AI Science, Computer Science, and Data Science) foundational to K-12 education.\" Government officials (Governors, Legislators, or Dept. of Education officials), CodeAI notes, can boost their state's scores over others by 4 points by issuing a \"CSedWeek proclamation [CodeAI-provided sample] mentioning AI or Hour of AI\". The Hour of AI is CodeAI's flagship event. It kicks off Monday with OpenAI as \"Lead Partner\" and Microsoft and Northrop Grumman as \"Supporters.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 01:46",
+    "published_at": "2026-12-06T01:46:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "D7VK 2.5 Adds Glide Compatibility Mode To Fake A \"3dfx Voodoo 4 4500\" For Old Games",
+    "link": "https://www.phoronix.com/news/D7VK-2.5-Released",
+    "description": "D7VK, the open-source project forked from DXVK for providing Direct3D 7 / 6 /5 / 3 APIs implemented atop the Vulkan API continues to find new ways of enhancing old game support under Linux. D7VK back in its v2.3 release reported reaching maturity for its old graphics APIs atop Vulkan but continues to find new ways of enhancing the code...",
+    "guid": "https://www.phoronix.com/news/D7VK-2.5-Released",
+    "date": "Dec 06, 2026 01:36",
+    "published_at": "2026-12-06T01:36:18Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369940",
+    "description": "GPS Watch company Una says people want to build their own software, and have put the watch's kernel, SDK, and hardware files on GitHub.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369940",
+    "date": "Dec 06, 2026 00:39",
+    "published_at": "2026-12-06T00:39:02Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Wireshark 5.0 connects packets to the processes behind them",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369935",
+    "description": "For nearly 30 years, the open source Wireshark application (originally known as Ethereal) has been the go-to tool for network packet analysis. Packet analysis shows network engineers what crossed the wire. Identifying the program that sent or received a given packet has typically been a separate job. With the Wireshark 5.0 update, the technology goes deeper than just the packets, connecting to the processes that drive them.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369935",
+    "date": "Dec 05, 2026 23:33",
+    "published_at": "2026-12-05T23:33:56Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Space Mirror Startup Faces Criticism Before Next Year's Launch, Including Fears It Could End Astronomy",
+    "link": "https://science.slashdot.org/story/26/12/05/2310255/space-mirror-startup-faces-criticism-before-next-years-launch-including-fears-it-could-end-astronomy?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CNN revisits a startup's ongoing plans for an experimental satellite will be equipped with a large mirror \"roughly the size of a tennis court.\" The satellite (named Eärendil-1 ) is \"designed to catch the sun's light and beam it back toward our planet in a concentrated pillar.\"\n\nAfter sunset, Eärendil-1 could illuminate a 3.1-mile-wide (5-kilometer-wide) patch of Earth with ambient light as bright as four full moons, according to a peer-reviewed paper. The satellite is expected to launch in 2027 — despite safety and environmental concerns that are fueling a groundswell of resistance. Reflect Orbital, the California-based startup behind Eärendil-1, has said that if the technology works, it could pave the way for the company to launch tens of thousands of orbiting mirrors. The constellation of satellites could lend economic and social benefits, the company said, such as boosting power production on solar farms or providing illumination for nighttime events or search and rescue missions... \n\nBut backlash to the space mirror idea has been swift: A trove of more than 1,800 public comments — which dwarfs the number of responses a typical satellite application receives — raises questions about how such technologies could threaten life on Earth. Researchers interviewed by CNN also said that Reflect Orbital's space mirrors could cause flash blindness for airline pilots traveling through the beam, potentially damage the retinas of people who view the reflective satellites as they whisk by overhead, and decimate ground-based astronomy research that includes efforts to scour the sky for dangerous asteroids.... \n\nNo federal regulatory body has explicit authority to stop a satellite from operating based on potential risks to public health, safety or scientific research. That's one reason [Taylor Jordan, director of the US Office of Space Commerce], said ideas such as the space mirror haunt him... Reflect Orbital's space mirror proposal is perhaps the poster child for a new genre of experimentation in Earth orbit that could escalate rapidly, highlighting what critics say is a glaring regulatory gap... The test satellite on its own would not be bright enough to boost energy production at a solar farm. Even hundreds of satellites likely would not have a meaningful impact. That's why the company said it eventually intends to deploy a constellation of mirrored spacecraft, perhaps numbering around 50,000. Each satellite would also be equipped with a 54-by-54-meter mirror, which is roughly nine times the surface area of Eärendil-1's. \n\nThe article points out there's financial and technological hurdles to such a constellation. \n\nBut one astronomer told CNN that Reflect Orbital's plans would mean \"game over\" for Earth-based astronomy. \"There's no way to coexist with this.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 05, 2026 23:13",
+    "published_at": "2026-12-05T23:13:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "KDE Plasma 6.9 Makes System Tray Icons Rearrangeable",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369946",
+    "description": "KDE Plasma 6.9 adds rearrangeable system tray icons, custom sticky note colors, and improved Wayland session restoration.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369946",
+    "date": "Dec 05, 2026 22:19",
+    "published_at": "2026-12-05T22:19:47Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Security-Focused Parrot OS 7.5 Released With New Hyprland Spin",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369948",
+    "description": "Parrot OS 7.5 debuts an official Hyprland spin, powered by Linux kernel 7.2.11, with updated security tools and broader hardware support.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369948",
+    "date": "Dec 05, 2026 21:01",
+    "published_at": "2026-12-05T21:01:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed",
+    "link": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The blog Political Wire spotted what may be the key moment in Jensen Huang's testimony Thursday:\nStephen Witt, author of one of the best books on Nvidia, writes in the New York Times: \"I learned that Mr. Huang is not easy to rattle. But there was a moment in the hearing when I saw his facade break — a moment when his face had a look I've never seen before. That was when Senator Chris Van Hollen of Maryland asked Mr. Huang about the specific timing of his affair with Alice Huang, the former executive of Megaspeed whom U.S. officials believe was a Chinese intelligence asset. When asked this question, Mr. Huang appeared surprised by his own behavior. It was as if his operating system froze. \n\"Then he revealed something stunning: His affair with Ms. Huang had lasted into 2026. This means the relationship went on after her passport had been seized by Singaporean authorities, after her company had been placed on Nvidia's no-sell list, and after Mr. Huang had been informed of a Commerce Department investigation into Megaspeed.... [W]hat is shocking is how that affair continued long after it was obvious to anyone with a brain that Megaspeed was potentially diverting the most advanced A.I. chips into China.\" \n\nIt's almost like he wasn't seriously trying to stop Nvidia's chips from reaching China, one Senator seemed to suggest, questioning Jensen Huang's assertion that he just didn't know Megaspeed was on Nvidia's no-sell list \"until some time later\". Arizona Senator Ruben Gallego pointed out Nvidia blacklisted Alice Huang's company in mid-2025 — while Nvidia's CEO still continued his affair for about six months more. \"At no point did you, I don't know, roll over and say, like, 'Hey, we just banned your company from buying chips. What's going on there?'\" \n\nAnd \"After their affair was over, Jensen Huang said Alice Huang pitched herself for a job at Nvidia,\" the BBC reports:\n\nDuring his closed-door testimony, Tim Teter, Ndivia's top lawyer, said, according to Rep Meeks, that Alice Huang had sought a job doing government relations with China on Nvidia's behalf. Teter said he advised Huang not to hire her. \n\nAlice's interest in a job (just seven months ago) was discussed again this week. Besides Thursday's public questioning of Nvidia's Jensen Huang there was Tuesday's 12-hour closed-door hearing with two House committees. Friday their 253-page transcript was finally released, reports CNBC. In the new transcript Jensen Huang describes meeting Alice Huang in China after President Trump invited him to fly with him to Beijing on Air Force One in May. (This was a few months after Jensen's affair had ended earlier this year, after it began in the second half of 2024):\n\nHe testified that Alice Huang had recently returned to China and was \"considering new opportunities,\" and she asked Nvidia sales staff if she could see him in Beijing. His team brought her to visit him at the Mandarin Oriental hotel. \"We had a short celebration, if you will,\" Huang said, for \"a new phase of her life as she thought about new opportunities.\" One thing they discussed, he said, was how Nvidia promotes itself in China. There were \"ideas related to how Nvidia could do a better job presenting our company to the overall Chinese market,\" he said... \n\n[Earlier in his testimony] Huang was pushed to pin down exactly how many times he had sex with Alice Huang, but failed to give a concrete number, saying he recalled \"three or four\" instances. He said one instance occurred in Beijing and another in Shanghai, and that he believed their last physical encounter was in 2025. [A Congressman pointed out all of China's major hotels are controlled by China's civilian intelligence and security service and its law enforcement agency.] Huang said his correspondence with Alice Huang would be \"weeks apart\" — primarily via text or phone — and that he doesn't communicate with her at all today. \n\nAnother surreal moment in Thursday's hearing was when North Dakota Senator Kevin Cramer discussed Jensen's affair with Alice Huang, saying he'd give them \"the benefit of a doubt that the two of you were crazy in love\". Jensen interrupted to say \"We were not in love, sir.\" (In Tuesday's closed-door hearing, Jensen was asked specifically how it started. \"Was it at a later point she began — you know, things evolved from a business relationship to something else?\" And Jensen remembered that, \"I made the first move.\") \n\nBut if questions touched on Nvidia's possible laxity on export controls, Jensen Huang's answers veered toward a possibly more legally defensible statement, \"I don't recall.\" \n\n\"During his testimony on Tuesday, Huang told the House lawmakers 'I do not recall' nearly 140 times, and 'I don't know,' more than 120 times,\" reports CNBC. (At one point a frustrated Congressman sarcastically asked Jensen Huang \"Do you have a memory disorder?!\") But whether or not he truly doesn't \"recall\" is being challenged by at least one Nvidia insider, reports CNN:\n\nHouse Foreign Affairs Chairman Brian Mast and House China Select Committee Chairman John Moolenaar emerged from Wednesday's interview with Teter, which lasted more than nine hours, saying that his answers \"absolutely\" contradicted Huang's claims not to have knowledge of certain events. \"There are a number of places where I think it's very clear the answer of 'I don't know' or 'I don't recall' should not have been the answer for the CEO of the company,\" Mast said... \n\n[Massachusetts Senator Elizabeth] Warren reached a darker conclusion, telling CBS News on Thursday: \"I think he's lying because he thinks that's how he and Nvidia are going to wiggle off the hook.\" \n\nCNN reported Friday that Jensen Huang's position \"might already be untenable on national security grounds alone.\"\n\n CNN reported after the hearing that Huang had held a highly restricted US national security clearance, which allows access to highly classified information about the US nuclear program, from 2019 until earlier this year. This puts his affair with an alleged Chinese Ministry of State Security asset into a whole new light. \n\nIf Trump didn't create the Nvidia mess, he made it worse. Had the president not strong-armed the CEO back into his job — partly, in his own words to boost stock markets, which he sees as a barometer of his success — Thursday's damage might have been contained. But now, every evasive comment by Huang and each revelation that portrays him as a glaring national security risk will reflect back on the commander in chief's blasé insistence that he was irreplaceable and there was no national security problem.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 05, 2026 21:00",
+    "published_at": "2026-12-05T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
+    "link": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+    "description": "Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino driver is now back up albeit with some code redacted while attempting to challenge Synaptics claims over patent infringement...",
+    "guid": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+    "date": "Dec 05, 2026 20:36",
+    "published_at": "2026-12-05T20:36:28Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "America May Need Years to Regain Measles Elimination, Says CDC Director",
+    "link": "https://science.slashdot.org/story/26/12/05/0350207/america-may-need-years-to-regain-measles-elimination-says-cdc-director?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Restoring America's measles-elimination status, \"will be costly and is likely to take years,\" writes the Washington Post, citing remarks from the head of America's Centers for Disease Control and Prevent:\n\n[CDC Director Erica Schwartz] said that she plans to publicly outline a strategy by early January for restoring the country's measles-elimination status... The United States formally lost its status last month as a country that had eliminated domestic transmission of the highly contagious virus, a reversal of a landmark public health achievement secured 26 years ago that reflects the widening outbreaks among unvaccinated communities and growing gaps in childhood immunization.... Schwartz said the five-part plan would emphasize earlier case detection, deeper engagement with high-risk communities, strengthening the public health workforce, increasing immunity through vaccination and working with global partners to curb imported cases. \n\n\n\nShe said the United States was unlikely to regain the designation in 2027 and that 2028 would also be difficult. Other countries that have lost elimination status have typically taken three to seven years to regain it, she said, although the United States has stronger public health infrastructure than many of them. \"We're going to try to do it as quickly as we can,\" Schwartz said. \nShe said states, local health departments, tribes and territories would be central to the effort... \"The community engagement is going to be very critical because we need to be able to go to trusted members of the community, to have conversations with these closely knit communities to say, 'Here is why the vaccine is so critically important to protect you, your families, your community.'\" These high-risk communities are also very fertile, Schwartz said. \"They are growing in leaps and bounds, and they're not immunizing themselves or their children. So we need to be working with these trusted agents to talk to these community members.\" \n\nReuters reports that the CDC director \"said it was unlikely the US would regain its status next year, adding that restoring it by 2028 would be a 'stretch'...\"\n\n\"I've been clear to my leadership team that it is an all-out effort to ensure to the American public that we are going to receive our measles elimination status,\" Schwartz said at an event with the Center for Strategic and International Studies, a Washington-based think tank. \"It's not a matter of if, it's just a matter of when....\" \nWhile noting that it typically takes other countries three to seven years to regain a measles elimination designation, Schwartz said the US has resources and infrastructure to meet the goal on a faster timeline.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 05, 2026 20:00",
+    "published_at": "2026-12-05T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
     "title": "Opinion: Why So Many Open-Source Projects Burn Out",
     "link": "https://www.phoronix.com/news/Open-Source-Burn-Out",
     "description": "The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects...",
@@ -12,7 +147,7 @@
   {
     "title": "China May Have Tested a New Space Weapon in Orbit, Continuing Militarization of Space",
     "link": "https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"China in recent weeks tested a space weapon in Earth's orbit that alarmed US officials,\" reports Reuters, citing four people familiar with the matter. \n\n\"The test adds to long-standing concerns among military leaders about the militarization of space as the US, China and Russia develop weapons capable of disabling or destroying satellites...\"\n\nThe test, which has not been previously reported, took place in late October in low-Earth orbit, a few hundred kilometers above the planet, the people said. One of the people said the capability was part of a kinetic weapon system capable of attacking another satellite with a missile or physical projectile. China launched the weapon into orbit several months ago, two of the people said, without providing a specific date. The October test did not create a debris field that would endanger other spacecraft, according to two of the people... \n\nA Pentagon official confirmed the department was aware of China's space weapon test. \"This event demonstrates that space is broadly recognized and treated as a warfighting domain and emphasizes that China is actively developing weapons capabilities that threaten U.S. national security interests,\" the official said, adding that the US also has weapons in space... China's test is the latest in a series of military maneuvers in space that have alarmed Western governments. Beijing has deployed space planes capable of releasing objects in orbit and spacecraft that have latched onto other Chinese satellites and moved them into different orbits. \n\nIn September, US Air Force Secretary Troy Meink disclosed for the first time that the US operates weapons in space, acknowledging \"on-orbit space control weapons capable of defending the Joint Force against hostile adversary action.\" Russia's moves have also raised US and NATO officials' concerns. In October, a Russian military satellite approached a commercial satellite operated by ICEYE US in a maneuver that analysts said could have been a rehearsal for an attack. Russia's defense ministry did not respond to a request for comment after that incident. \n\nLast week, NATO officials raised alarms over German media reports that Russia was preparing to launch a nuclear-armed satellite, a weapon US officials have previously said could threaten entire satellite networks such as SpaceX's Starlink. Russia has not commented on those reports.\n\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "description": "âoeChina used a space-based weapon to intercept a missile launched from the surface,\" reports the New York Times, \"in what was Beijingâ(TM)s first use of such a munition, a top U.S. military officer said on Saturday.â \n\nReuters also reported \"China in recent weeks tested a space weapon in Earth's orbit that alarmed US officials,\" citing four people familiar with the matter. \n\n\"The test adds to long-standing concerns among military leaders about the militarization of space as the US, China and Russia develop weapons capable of disabling or destroying satellites...\"\n\nThe test, which has not been previously reported, took place in late October in low-Earth orbit, a few hundred kilometers above the planet, the people said. One of the people said the capability was part of a kinetic weapon system capable of attacking another satellite with a missile or physical projectile. China launched the weapon into orbit several months ago, two of the people said, without providing a specific date. The October test did not create a debris field that would endanger other spacecraft, according to two of the people... \n\nA Pentagon official confirmed the department was aware of China's space weapon test. \"This event demonstrates that space is broadly recognized and treated as a warfighting domain and emphasizes that China is actively developing weapons capabilities that threaten U.S. national security interests,\" the official said, adding that the US also has weapons in space... China's test is the latest in a series of military maneuvers in space that have alarmed Western governments. Beijing has deployed space planes capable of releasing objects in orbit and spacecraft that have latched onto other Chinese satellites and moved them into different orbits. \n\nIn September, US Air Force Secretary Troy Meink disclosed for the first time that the US operates weapons in space, acknowledging \"on-orbit space control weapons capable of defending the Joint Force against hostile adversary action.\" Russia's moves have also raised US and NATO officials' concerns. In October, a Russian military satellite approached a commercial satellite operated by ICEYE US in a maneuver that analysts said could have been a rehearsal for an attack. Russia's defense ministry did not respond to a request for comment after that incident. \n\nLast week, NATO officials raised alarms over German media reports that Russia was preparing to launch a nuclear-armed satellite, a weapon US officials have previously said could threaten entire satellite networks such as SpaceX's Starlink. Russia has not commented on those reports.\n\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
     "guid": "",
     "date": "Dec 05, 2026 19:00",
     "published_at": "2026-12-05T19:00:00Z",
@@ -169,17 +304,6 @@
     "source_url": "https://www.gamingonlinux.com/"
   },
   {
-    "title": "This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders",
-    "link": "https://feed.itsfoss.com/link/24361/17557784/una-gps-watch-builders",
-    "description": "GPS Watch company Una says people want to build their own software, and have put the watch's kernel, SDK, and hardware files on GitHub.",
-    "guid": "6b1289ff75d50d00016c5f9b",
-    "date": "Dec 05, 2026 07:24",
-    "published_at": "2026-12-05T07:24:49Z",
-    "image": "https://itsfoss.com/content/images/2026/12/una-kernel-featured.webp",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
     "title": "GameStop's Game Informer Vault Auction Hits eBay's $100 Million Limit",
     "link": "https://games.slashdot.org/story/26/12/05/0525246/gamestops-game-informer-vault-auction-hits-ebays-100-million-limit?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "eBay has pulled the plug on GameStop's auction of more than 14,000 video games and collectibles amassed over Game Informer's 33-year run after bidding reached the platform's $100 million limit. \"We have been vetting the listing and bidders, and have determined to take the listing down due to [a] policy violation,\" a spokesperson for eBay told Bloomberg. Kotaku reports: The company reportedly reached out to GameStop once the bidding had hit a certain dollar threshold to move the collection over to a different process reserved for higher-value auctions, but the meme-stock gaming retailer refused. The Game Informer Vault had reached the highest value of any auction on eBay, and it's not immediately clear what policy was violated. Some observers have suggested that phony bids were submitted in order to drive up the price. The listing, with over 14,000 items included in the collection, was also made using a public Google spreadsheet with limited details or descriptions. The feud between GameStop and eBay dates back to the spring, when eBay rejected GameStop CEO Ryan Cohen's acquisition bid. Caught in the middle is the Game Informer Vault, a collection of thousands of vintage games, marketing materials, and rare artifacts spanning roughly 30 years of video game history that GameStop retained after shuttering the magazine in 2024.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -283,272 +407,5 @@
     "published_at": "2026-12-04T21:43:55Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "ESP32-P4 debuts in M5Stack CoreP4X with Ethernet and audio interfaces",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369914",
-    "description": "Built around the ESP32-P4 RISC-V microcontroller, M5Stack’s new CoreP4X is a compact IoT development platform with a 2.64-inch touchscreen, wired Ethernet, and integrated audio hardware. The device targets smart home control panels, voice interaction terminals, and industrial human-machine interfaces. The CoreP4X uses M5Stack’s Stamp-P4X module, based on Espressif’s ESP32-P4NRW32X. Processing…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369914",
-    "date": "Dec 04, 2026 21:03",
-    "published_at": "2026-12-04T21:03:59Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Only US Teens Can Opt Out of the Instagram Algorithm",
-    "link": "https://tech.slashdot.org/story/26/12/04/1849226/only-us-teens-can-opt-out-of-the-instagram-algorithm?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Meta is allowing Instagram users aged 13 to 17 in \"most\" U.S. states to opt out of algorithmically recommended content and instead set their default Home and Reels feeds to display posts from accounts they follow in reverse chronological order. The change, part of Meta's multibillion-dollar settlement with state attorneys general over teen safety, will not be available to adults despite longstanding requests for the feature. Engadget reports: With the change, teens can opt \"to see a Home and/or Reels feed with content only from accounts you follow, with the newest content first,\" Meta explains. Parents that supervise a teen on Instagram can also choose to set their child's default feed to \"following.\" The algorithmic \"for you\" feeds will still be available to teens to browse, according to the company. Meta introduced similar changes for US teens on Facebook as well.\n \n[...] Recommendation-free feeds will only be available to teens between 13 and 17 in the US who have teen accounts, though Meta notes in its help center that it may opt in users it believes to be teens even if they have listed an adult birthday on their profile. [...] The company also agreed to implement several other changes for teens on its platform, including an overnight blackout and tighter limits on screentime. The settlement also included an unusual provision in which Meta will further tighten some of these limits if TikTok, YouTube and Snap agree to do the same. So far, they haven't.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 21:00",
-    "published_at": "2026-12-04T21:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Developer of AI Uncensoring Tool 'Heretic' Found Dead",
-    "link": "https://slashdot.org/story/26/12/04/1838200/developer-of-ai-uncensoring-tool-heretic-found-dead?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"The author of the first and most popular tool for removing intentional refusals from large language models, 'Heretic,' is reported to have have been found dead in his room in Bhopal, India,\" writes Slashdot reader ffkom. Heise reports: German mathematician and software developer Philipp Emanuel Weidmann was found dead in his home in Bhopal, India, on the evening of Nov. 29. He was known as the creator and lead developer of Heretic, open-source software that uses abliteration to bypass content restrictions in language models. [Weidmann released the first version of Heretic last November. The software automates the mathematically complex process of abliteration: It changes language models' weights to weaken the mechanisms that cause models to refuse to answer. Heretic seeks to affect the model's other capabilities as little as possible.]\n \nThe exact circumstances of his death remain unclear. According to Indian newspapers Indian Express and Times of India, citing police, his wife was unable to reach the 41-year-old for hours and eventually alerted police. Officers broke down the door to a room locked from the inside and found Weidmann dead. Police suspect suicide; the investigation is ongoing. Weidmann studied mathematics and philosophy at Heidelberg University and made a name for himself in the Linux community in 2013 with his terminal emulator, Final Term. According to the report, he had lived with his wife in Bhopal, India, since 2015, working as a software developer and conducting independent AI research.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 20:00",
-    "published_at": "2026-12-04T20:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
-    "link": "https://www.phoronix.com/news/systemd-263-rc2",
-    "description": "Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...",
-    "guid": "https://www.phoronix.com/news/systemd-263-rc2",
-    "date": "Dec 04, 2026 19:55",
-    "published_at": "2026-12-04T19:55:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Ventoy 1.1.19 Multiboot USB Tool Fixes Linux Boot Issues",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369910",
-    "description": "Ventoy 1.1.19 is out with Linux boot compatibility fixes, improved Ubuntu Server storage detection, and fixes for GRUB2 mode.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369910",
-    "date": "Dec 04, 2026 19:52",
-    "published_at": "2026-12-04T19:52:18Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
-    "link": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
-    "description": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
-    "guid": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
-    "date": "Dec 04, 2026 19:03",
-    "published_at": "2026-12-04T19:03:06Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "DoorDash Says 'Automated AI Tools' Were Used to Hack Customers",
-    "link": "https://it.slashdot.org/story/26/12/04/1829229/doordash-says-automated-ai-tools-were-used-to-hack-customers?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "BrianFagioli writes: DoorDash says attackers used automated AI tools to access user information, including names, email addresses, phone numbers, and delivery addresses or drop-off locations. For a small subset of Dashers, the exposed data may also have included delivery counts, first delivery dates, and referral bonus amounts. DoorDash says the attackers did not access passwords, payment card information, or full bank account details. DoorDash says it discovered the breach in November, cut off access, and patched the affected systems. The company was already using AI to find vulnerabilities, but its disclosure leaves open a technical question. Did AI help the attackers discover the flaw, or did it help them take advantage of one they already knew about?\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 19:00",
-    "published_at": "2026-12-04T19:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Claude Skills for Kubernetes: Automating Cluster Ops Safely",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369890",
-    "description": "Handing an unrestricted LLM a shell with cluster-admin kubeconfig access is an invitation for hallucinated kubectl delete commands, accidental namespace wipes, or silent RBAC drift.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369890",
-    "date": "Dec 04, 2026 18:38",
-    "published_at": "2026-12-04T18:38:48Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Google Chrome To Stop Trusting Certain HTTPS Certificates In March 2027",
-    "link": "https://tech.slashdot.org/story/26/12/04/1814215/google-chrome-to-stop-trusting-certain-https-certificates-in-march-2027?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Starting March 15, 2027, Google Chrome will stop trusting HTTPS certificate chains that rely on certificate authority (CA) keys using ECDSA P-256 as it transitions toward post-quantum cryptography. Websites that fail to replace affected certificates will trigger full-page security warnings. From Windows Report: Google says it has already contacted affected certificate authorities. Website operators should check their certificate chains and contact their CA or hosting provider for replacements. The company also recommends moving server keys away from ECDSA P-256. It encourages adopting hybrid ML-KEM key agreement, specifically X25519MLKEM768, to strengthen protection against emerging attacks. That being said, Google's broader plan goes beyond replacing existing certificates. Chrome is preparing support for Merkle Tree Certificates (MTCs), which enable post-quantum authentication. Google expects availability early next year, with interoperability testing already underway. Mozilla also plans to turn its back on P-256, but it's taking a more measured approach that doesn't impose a hard deadline. While both companies favor hybrid post-quantum encryption for TLS key exchange, Mozilla is still weighing whether to invest in stronger classical algorithms as an interim measure or transition directly to post-quantum alternatives.\n \n\"The nature of the discoveries has not been disclosed to Mozilla, but we understand there has been a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem,\" said Dennis Jackson and John Schanck, two of Mozilla's cryptography engineers. \"A joint statement from NSA and other US agencies notes that the cryptanalytic advances do not present an immediate and widespread threat. While we do not want to speculate on the exact form of the threat, Mozilla's cryptography engineering team assumes at least one widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors. Such a capability would present an 'immediate but narrow threat' to high-value targets.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 18:15",
-    "published_at": "2026-12-04T18:15:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Fortnite on Linux With Easy Anti-Cheat Linux v2",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369893",
-    "description": "You can now play Fortnite on a Linux desktop or laptop, in beta. It runs the Windows version through Proton and installs from the Epic Games Launcher.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369893",
-    "date": "Dec 04, 2026 17:20",
-    "published_at": "2026-12-04T17:20:42Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Amazon Removes AI Toys and Tightens Rules",
-    "link": "https://slashdot.org/story/26/12/04/172233/amazon-removes-ai-toys-and-tightens-rules?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Amazon has removed most AI-enabled toys from its marketplace and is requiring sellers to obtain advance approval before listing such products after investigations by NBC News and independent researchers uncovered disturbing and inappropriate responses. Ars Technica reports: Amazon's Seller Central page on children's toys now notes that sellers of AI-enabled products in the category must first provide \"evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child's data.\" The new policy applies to products that are intended for children under 14 years of age and which \"use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures,\" Amazon writes. That includes toys that \"require a companion app with AI functionality\" but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.\n \nThe additional restrictions group AI-enabled toys with other products that Amazon subjects to additional safety-related listing requirements, including fire extinguishers, over-the-counter medication, water heaters, electric cutting tools, and flotation devices. \"Brands selling AI-enabled toys in our store must be pre-approved and meet additional safety and privacy requirements,\" an Amazon spokesperson told NBC News this week. \"We support efforts across the industry to put appropriate guardrails in place as this technology develops.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 17:05",
-    "published_at": "2026-12-04T17:05:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company",
-    "link": "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel",
-    "description": "Intel graphics driver engineer Jani Nikula sent out patches yesterday noting he was stepping down as the i915 DRM kernel driver maintainer and of the Intel display driver code used by both the i915 and Xe drivers. Today he elaborated that he's also leaving Intel...",
-    "guid": "https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel",
-    "date": "Dec 04, 2026 16:55",
-    "published_at": "2026-12-04T16:55:40Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "AI Agents Need an Operating System Designed Around Them",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369898",
-    "description": "openEuler is positioning itself as an 'agentic OS', an OS built around how agents execute, reuse context, and recover from mistakes, rather than around how traditional applications run.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369898",
-    "date": "Dec 04, 2026 16:13",
-    "published_at": "2026-12-04T16:13:19Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Bald: A New Linker With A New Claim To \"The World's Fastest Linker\"",
-    "link": "https://www.phoronix.com/news/Bald-Linker",
-    "description": "In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being \"the world's fastest linker\" and that is Bald...",
-    "guid": "https://www.phoronix.com/news/Bald-Linker",
-    "date": "Dec 04, 2026 16:09",
-    "published_at": "2026-12-04T16:09:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
-    "link": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
-    "description": "VKD3D-Proton, Proton's Direct3D 12 implementation for running Windows games on SteamOS / Linux, has a fancy new release available.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
-    "date": "Dec 04, 2026 15:26",
-    "published_at": "2026-12-04T15:26:45Z",
-    "image": "https://www.gamingonlinux.com/uploads/tagline_gallery/proton%20logo%20official.jpg",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games \"Just Work\"",
-    "link": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
-    "description": "VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton)...",
-    "guid": "https://www.phoronix.com/news/VKD3D-Proton-3.2",
-    "date": "Dec 04, 2026 15:18",
-    "published_at": "2026-12-04T15:18:07Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Planet News Roundup",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369899",
-    "description": "This is a roundup of articles from the openSUSE community listed on planet.opensuse.org. This community blog feed aggregator lists the featured highlights below from Nov. 27 - Dec. 3. This week highlights openSUSE’s move to SUSEID single sign-on, the 2026 openSUSE Board election results, and a Hack Week project that…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369899",
-    "date": "Dec 04, 2026 15:10",
-    "published_at": "2026-12-04T15:10:55Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "[$] A step toward scatterlist removal",
-    "link": "https://lwn.net/Articles/1111121/",
-    "description": "In order to obtain reasonable performance, devices on a system must be able\nto perform I/O directly to and from system\nmemory, without involving the CPU.  Controlling these DMA transfers\nrequires a fair amount of infrastructure within the kernel.  One of the\noldest pieces of this infrastructure is the \"scatterlist\", which describes\nan I/O transfer in the address spaces seen by\nboth the CPU and the device in question.  Scatterlists have been showing\ntheir age for some time, and various parts of the kernel have been moving\naway from them.  This\npatch series from Alistair Popple is an attempt to move the dma-buf\nsubsystem away from scatterlists, but it is meant to have wider\napplicability.",
-    "guid": "https://lwn.net/Articles/1111121/",
-    "date": "Dec 04, 2026 14:51",
-    "published_at": "2026-12-04T14:51:46Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver",
-    "link": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
-    "description": "AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...",
-    "guid": "https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver",
-    "date": "Dec 04, 2026 14:49",
-    "published_at": "2026-12-04T14:49:01Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Ubuntu Working To Unify Its Desktop \u0026 Server OS Documentation",
-    "link": "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation",
-    "description": "Technical authors at Canonical have been experimenting with unifying the Ubuntu Desktop and Ubuntu Server documentation as a single resource for users...",
-    "guid": "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation",
-    "date": "Dec 04, 2026 14:20",
-    "published_at": "2026-12-04T14:20:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Security updates for Friday",
-    "link": "https://lwn.net/Articles/1111598/",
-    "description": "Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, libnetpbm-devel, nova, open-vm-tools, perl-CGI, perl-Email-Sender, perl-HTTP-Body, perl-Net-IDN-Encode, perl-SQL-Abstract, pluto, polaris, python-Django, and xrdp), and Ubuntu (aodh, cimg, gdm3, gegl, gstreamer1.0, hplip, ipsec-tools, kamailio, kedpm, libbson-xs-perl, libexif, libfile-find-rule-perl, libgd-perl, libgphoto2, libhtml-parser-perl, libjdom1-java, libjson-xs-perl, libmaxminddb, libpgjava, libxml-parser-perl, lynis, mapserver, modules, mongo-c-driver, mujs, nasm, nbd, openh264, opensaml, optipng, orthanc, perl, php-horde-crypt, php-horde-data, php-horde-form, php-horde-image, php-horde-imp, pymatgen, python-reportlab, rsyslog, ruby-oj, samba, scrollz, shibboleth-sp, smb4k, sqlite3, starlette, tcpdf, tiff, twitter-bootstrap3, w3m, and yubikey-val).",
-    "guid": "https://lwn.net/Articles/1111598/",
-    "date": "Dec 04, 2026 14:15",
-    "published_at": "2026-12-04T14:15:12Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Meet the UI designer for Raspberry Pi OS",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369900",
-    "description": "Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369900",
-    "date": "Dec 04, 2026 13:59",
-    "published_at": "2026-12-04T13:59:26Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5",
-    "link": "https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5",
-    "description": "Following Linux 7.3 treating Nova Lake S graphics as stable along with the U, H, and HX variants in being enabled by default and no longer hidden behind the \"force_probe\" module parameter, the upcoming Linux 7.5 kernel will be providing similar treatment for Nova Lake P hardware...",
-    "guid": "https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5",
-    "date": "Dec 04, 2026 13:26",
-    "published_at": "2026-12-04T13:26:26Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Vulkan 1.4.370 Debuts With Some Useful New Extensions",
-    "link": "https://www.phoronix.com/news/Vulkan-1.4.370",
-    "description": "Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...",
-    "guid": "https://www.phoronix.com/news/Vulkan-1.4.370",
-    "date": "Dec 04, 2026 13:07",
-    "published_at": "2026-12-04T13:07:11Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369907",
-    "description": "Due to ongoing concerns around advances in AI potentially breaking modern cryptography standards and affecting cryptographic security at large, WireGuard lead developer Jason Donenfeld confirmed this week that WireGuard v2 is in development…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369907",
-    "date": "Dec 04, 2026 12:45",
-    "published_at": "2026-12-04T12:45:19Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Logitech Won’t Bring G HUB to Linux, So I Chose This Open Source Alternative",
-    "link": "https://feed.itsfoss.com/link/24361/17556232/openmouse",
-    "description": "This free, open source tool got my Logitech G502 Hero configureable on Fedora. All it took was a web browser and a helper app. OpenMouse rocks!",
-    "guid": "6b10fe23a56cc40001cd65bd",
-    "date": "Dec 04, 2026 12:08",
-    "published_at": "2026-12-04T12:08:00Z",
-    "image": "https://itsfoss.com/content/images/2026/12/openmouse-banner.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
   }
 ]
