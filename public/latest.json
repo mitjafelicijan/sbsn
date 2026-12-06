@@ -1,5 +1,223 @@
 [
   {
+    "title": "PeaZip 11.5 File Archiver Adds More Encryption Options, Security Improvements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369941",
+    "description": "PeaZip 11.5 expands encryption and key derivation options, improves archive extraction security, updates compression backends, and enhances file management.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369941",
+    "date": "Dec 06, 2026 19:23",
+    "published_at": "2026-12-06T19:23:51Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Agama Unattended deployments of Tumbleweed's KVM Guests via dedicated Python Multi-Threaded Web Server",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369960",
+    "description": "An advantage of using a dedicated Python Multi-Threaded Web Server on a Local Area Network (LAN) for unattended openSUSE Tumbleweed VM deployments is the elimination of network-induced installation timeouts through localized, concurrent delivery of large repository payloads. During automated or unattended installations, multiple virtual machines frequently request package repositories, installation images (iso), or custom configuration XML files at the exact same moment. This post an immediate follow up for Agama Unattended installation openSUSE Tumbleweed hosts via multi-threaded agama-proxyV2.py on top of F45 Server",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369960",
+    "date": "Dec 06, 2026 17:54",
+    "published_at": "2026-12-06T17:54:05Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military",
+    "link": "https://hardware.slashdot.org/story/26/12/05/2118251/nvidia-core-partner-is-part-owned-by-china-has-links-to-its-military?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CBS News reports:\n\n\nOne of Nvidia's self-described \"core strategic partners\" in Southeast Asia is partly owned by the Chinese government, has links to the Chinese military and works with four blacklisted Chinese entities, a CBS News investigation reveals. \n\nThe Hong Kong-headquartered VSTECS, a wholesale tech distributor and cloud computing firm, has 10 subsidiaries in China and owns four computer chip distributors that are partners of Nvidia in Singapore, Thailand, Indonesia and the Philippines. Public filings show the company has worked closely with Chinese firms blacklisted by the U.S. government for their links to the nation's military, and the dangers they pose to American national security. Nvidia would have needed a license from the Commerce Department to sell its most sophisticated chips, like Blackwells, to VSTECS or any company headquartered in China — and applications are reviewed with a \"presumption of denial,\" trade policy experts told CBS News. \n\nVSTECS' Philippines subsidiary advertised Blackwell chips in May in a post on its LinkedIn page. The connections could offer more evidence that highly sensitive Nvidia chips, crucial to the development of artificial intelligence, were finding their way to Chinese companies despite export controls meant to prevent that from happening.... \n\nWhat is becoming clear is the company that set off this scandal, Megaspeed, the Singapore-based firm formerly run by Huang's paramour Alice Huang, is not the only one involved in chip sales to Chinese-linked companies.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 17:34",
+    "published_at": "2026-12-06T17:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert",
+    "link": "https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader shares a news report from Thursday about a September incident in Colorado:\n\n\nA Gunnison police officer followed a mother and two teenagers through town after a false Flock license plate camera alert, kept following when dispatch found no record of a stolen car, and stopped them with his gun drawn, according to a police report and body camera video obtained by 9NEWS... \n\nKimberly Yadon was driving her 15-year-old daughter, Ayana Yadon-Smith, and her daughter's friend, a 15-year-old boy, home from a homecoming night bonfire. Gunnison Officer Chester Morris wrote in his incident report that a Flock camera alerted his work phone to a stolen vehicle. The plate on the alert differed from Yadon's by one character, according to the report. Morris wrote that the image was blurry because it was dark and that the third character looked like a K to him, which matched the car he saw. Morris wrote that he asked dispatch to run the plate. It came back with no record of a stolen car. He asked dispatch to try again with the letter O in place of a zero. Dispatch again found no record of a stolen car. \n\nBut Morris kept following the car east on U.S. 50, with two sheriff's deputies behind him, and decided to conduct a felony traffic stop. Yadon pulled off into a ditch, terrified. \n\nSoon the officer realized he'd made a mistake and apologized, according to the article. (And as the car drove away, \"dispatch advised him that the stolen plate came back to a trailer\" rather than to a car.) But one of the 15-year-olds says \"I'm terrified every time I see a cop now.\" And the pulled-over driver says \"I don't think they should have been so reliant on Flock cameras...\" \n\nJust weeks earlier police in Wisconsin gad pulled over an innocent woman in Chicago twice due to a mistaken Flock alert, according to local news reports, and the second time put her and her daughter in handcuffs. \n\n\nIronically, the Colorado incident happened after County Commissioners had already approved ending the city's contract with Flock 15 days earlier, according to the article. And three days after the stop, the police and sheriffs \"stopped responding to Flock alerts, according to a City of Gunnison news release.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 16:34",
+    "published_at": "2026-12-06T16:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "OpenSSH Adopts New Cryptographic Defaults",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369961",
+    "description": "OpenSSH updates its cryptographic defaults, replacing Ed25519 with ECDSA P-384 for key generation and prioritizing post-quantum signatures.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369961",
+    "date": "Dec 06, 2026 16:30",
+    "published_at": "2026-12-06T16:30:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "First Linux Patch Appears For Intel Wildcat Lake R",
+    "link": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "description": "The first patch surfaced on the Linux kernel mailing list this week for \"Wildcat Lake R\". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while \"Panther Lake R\" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...",
+    "guid": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "date": "Dec 06, 2026 16:15",
+    "published_at": "2026-12-06T16:15:16Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Bitcoin Drops 26% For the Week. Was Warren Buffet Right?",
+    "link": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Bitcoin dropped over 26% in the last five days (as of midnight Saturday) — though for the previous 24 hours it's since risen over 8%. The swings left investors wonder what's going to happen next. \n\n\n\n\"Four bitcoin wallets that had been inactive since the network's first year each moved 50 BTC to newer, more secure address formats on Thursday,\" reports CoinDesk, \"just hours after a U.S. government warning reignited fears over quantum computing threats to older crypto wallets.\" Bloomberg adds that from Thursday through Saturday morning, \"more than 1,200 wallets that hadn't been active for at least seven years shifted nearly 28,000 Bitcoin, according to data Kairos Research compiled for Bloomberg News. At current prices, that represents about $1.2 billion worth of the original cryptocurrency, which encountered a fresh selloff on Saturday.\" \n\n\nSaturday saw another $1.14B in liquidations according to CoinGlass, on top of over $3 billion more liquidations Friday. \n\nSo what happens next? On the one hand, it was Warren Buffett who referred to Bitcoin as \"probably rat poison squared\" back in 2018 while advising against investing in it, writes The Street. And his words were remembered Saturday by legendary \"Big Short\" investor Michael Burry, sharing his own thoughts on Bitcoin's recent dive.\n\nBurry is best known for shorting subprime mortgages during the U.S. housing market in 2008 that led to the global financial crisis... Well-known for his skepticism of Bitcoin, Burry today echoed the words of late billionaire investor Warren Buffett — who died earlier this week — on the cryptocurrency amid the price plunge. \"Bitcoin, that rat poison, is maybe being panic-sold on quantum computing threats, but it remains at a laughable valuation,\" Burry posted on X... \n\nNotably, Burry had warned of the same risks posed by AI and quantum computing to crypto in a blog [post] written in September this year... Burry has frequently criticized Bitcoin over the years. In 2021, he described it as a \"speculative bubble\" that posed \"more risk than opportunity.\" In a podcast aired December last year, he called Bitcoin \"the tulip bulb of our time....\" \n\nHowever, he said in February this year he almost bought Bitcoin after meeting a friend in 2013 but \"slept on it and did not\" purchase it. \n\nBut on the other hand, the Motley Fool points out that historically Bitcoin's worst years \"have often set up its best ones.\"\nBitcoin has moved in roughly four-year cycles since 2011. The pattern loosely tracks the halving, which cuts the new supply of Bitcoin in half roughly every four years. The last bear market bottomed in November 2022. Add four years, and you get November 2026. Right on cue, Bitcoin sank to $55,081 on Nov. 21, its lowest price in more than two years, though it has fallen more since then. \nWhat came next in past cycles is the exciting part. In the year after each of the last three bottoms, Bitcoin gained 35% (2015), 92% (2019), and 155% (2023). \n\nThis downturn also looks milder. Previous bear markets erased at least 77% from the peak. Bitcoin in now down about 58% from it high. Optimists see a maturing asset. Skeptics think the sell-off isn't finished.... \n\nIt's almost impossible to make 12-month forecasts for an emerging asset like this, and the price could fall further. Investors must treat Bitcoin as a five- to 10-year holding, with a position small enough to sit through slumps like this one.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 15:24",
+    "published_at": "2026-12-06T15:24:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Five more stable kernel updates",
+    "link": "https://lwn.net/Articles/1111654/",
+    "description": "The\n7.3.8,\n6.18.67,\n6.12.121,\n6.6.164, and\n6.1.194\nstable kernel updates have been released; each contains another large set\nof important fixes.",
+    "guid": "https://lwn.net/Articles/1111654/",
+    "date": "Dec 06, 2026 15:09",
+    "published_at": "2026-12-06T15:09:49Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover",
+    "link": "https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review",
+    "description": "A bigger screen, dual SSD slots and an easier build make Elecrow PiTower Gen 2 a nicer case for your Raspberry Pi 5.",
+    "guid": "6b154f813f4160000123407e",
+    "date": "Dec 06, 2026 13:52",
+    "published_at": "2026-12-06T13:52:01Z",
+    "image": "https://itsfoss.com/content/images/2026/12/pitower-gen-2-front-lit.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "PeaZip 11.5 Open-Source Archive Manager Adds Customizable Navigation Sidebar",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369942",
+    "description": "PeaZip 11.5 open-source archive manager is now available for download with a customizable navigation sidebar, improved handling of passwords, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369942",
+    "date": "Dec 06, 2026 13:29",
+    "published_at": "2026-12-06T13:29:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Ashy Terminal: SSH, SFTP and a File Manager in One Terminal",
+    "link": "https://feed.itsfoss.com/link/24361/17559171/ashy-terminal",
+    "description": "If you remember or use MobaXterm, here is a free and open source alternative terminal for Linux users.",
+    "guid": "6b123f0e75d50d00016c5bbf",
+    "date": "Dec 06, 2026 13:11",
+    "published_at": "2026-12-06T13:11:14Z",
+    "image": "https://itsfoss.com/content/images/2026/12/ashy-terminal.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+    "description": "The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3. Zlib 1.1.3 debuted back in July of 1998. Finally for Linux 7.5 that in-kernel Zlib code is being updated against the latest upstream Zlib code...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+    "date": "Dec 06, 2026 12:37",
+    "published_at": "2026-12-06T12:37:16Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
+    "link": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+    "description": "A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...",
+    "guid": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+    "date": "Dec 06, 2026 11:44",
+    "published_at": "2026-12-06T11:44:41Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "The Last Human Release of SQLite",
+    "link": "https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"SQLite version 3.54.1, which is the last public release, was 100% human written,\" D. Richard Hipp tells HackerNoon. But \"That will be the last release like that.\"\nThe bug reports come in all day now. They come in constantly, he says, and they keep coming while a man in his sixties sits in Charlotte, North Carolina, reading them one by one. Some days there are ten, some days twenty. On a couple of days this autumn there were more than forty. On the morning I talk to him, December 3, 2026, thirteen had already come in. \n\nMost of them weren't written by a person. \n\n\"Something happened in the middle of October, and I don't know what,\" D. Richard Hipp tells me over a video call. \"Suddenly we just got this huge onslaught.\" Most of the reports are \"trivial little things that a human would never hit.\" Many aren't bugs at all; the machine has misread the documentation. \"But regardless of whether they're true or false, they still have to be analyzed and classified and dealt with, and it takes time.\" His team used to handle three or four bugs a day. He hasn't been away from the screen much since. \"I feel like the past few months I've been at battle,\" he says. \"... Bugs are coming in constantly, and the orc hordes are at the gate; I have to hold the line.\" \nIt's a beautiful 5,000-word profile written by systems engineer Bruce Li. \"Look at Hipp's tools and you start to see the shape of the man. His parser generator: he wrote it. His bug tracker: he wrote it. His web server, which serves sqlite.org: he wrote it. His version control system, Fossil: he wrote it, because he found Git 'a perfectly atrocious version control system for working for SQLite'...\" \n\nBut the profile also conveys the responsibility of maintaining SQLite, the most widely deployed database engine in the world, running in every iPhone and Android phone, in Chrome, Firefox and Safari, and in the flight software of the Airbus A350.\nIn the ballad, John Henry beats the steam drill and dies with his hammer in his hand. Hipp has made a different choice. He has started using the machine himself. The tests can tell him whether a fix is safe. They can't write the fix. To keep up, Hipp and his team now hand bug reports to AI agents. \"I say, 'Hey, look at this bug report. Tell me what you think.' And it'll propose a patch and some test cases. But then I'll push back. I say, 'Well, is that the right way to do it? What about this other way?' And 'Oh, I didn't think of that.'\" He usually goes back and forth several times before it's right. A typical patch is one or two lines of code, with thirty or forty lines of new tests, and the agents, he says, \"are very good at writing that test code....\" \nAnd the public-domain promise, guarded for twenty-five years with signed affidavits in a fire-safe, now has a new chapter. \"We are operating under the assumption that agentic code is public domain,\" Hipp says. \"That's untested legal ground; that's what we're going with.\" His standard for the code itself is strict: \"You cannot tell which part is written by us and which part is written by the agents. If you can tell, then we have not done it right....\" \n\n\nIn the mornings he searches Twitter for \"SQLite,\" just to get a sense of what people are saying. He has told [his wife] Ginger that the current pace is unsustainable. But the reports are slowing, and they're getting stranger, which he takes as a good sign. \"Knock on wood,\" he says. Later in our conversation, he sounds more confident: \"Lately I'm beginning to think the lines will hold, and that we will be able to prevail against the onslaught. That's not completely settled, but it's looking hopeful.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 11:34",
+    "published_at": "2026-12-06T11:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+    "description": "The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market...",
+    "guid": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+    "date": "Dec 06, 2026 11:28",
+    "published_at": "2026-12-06T11:28:10Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
+    "link": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "description": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
+    "guid": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "date": "Dec 06, 2026 11:05",
+    "published_at": "2026-12-06T11:05:53Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Ultramarine 45 Is Out Based on Fedora Linux 45, Linux 7.3, and KDE Plasma 6.8",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369943",
+    "description": "Ultramarine 45 Linux distribution is now available for download based on Fedora Linux 45 and Linux kernel 7.3, and featuring the latest KDE Plasma 6.8 desktop environment.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369943",
+    "date": "Dec 06, 2026 10:29",
+    "published_at": "2026-12-06T10:29:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "TSMC 1.4nm A14 Node \u0026 AI Design Kit: Architecture and Timeline",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369938",
+    "description": "The announcement confirms that autonomous AI agents are entering the electronic design automation (EDA) loop directly. This shift targets a 33% reduction in design cycles for complex ASICs and modern AI accelerators.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369938",
+    "date": "Dec 06, 2026 09:06",
+    "published_at": "2026-12-06T09:06:34Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Five Die At Russian Nuclear Weapons Research Facility in a Gunpowder Explosion",
+    "link": "https://hardware.slashdot.org/story/26/12/06/0620204/five-die-at-russian-nuclear-weapons-research-facility-in-a-gunpowder-explosion?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "USA Today reports:\n\nAn explosion that killed five people at a nuclear weapons facility in Russia has been contained and does not appear to pose a risk to the general public or involve a radiation leak, the county's government and nuclear safety experts said on Dec. 4. The blast occurred at the All-Russian Scientific Research Institute of Experimental Physics in the town of Sarov in Russia's Nizhny Novgorod region. Five of the institute's employees at the facility died as a result of the Dec. 3 explosion, according to Russia's Ministry of Emergency Situations. \"Information regarding other potential casualties is being clarified,\" the ministry said in a statement. \"According to laboratory monitoring data, radiation levels are within the normal range and consistent with natural environmental levels.\" \n\nThe institute wrote in a post on social media that an \"abnormal situation\" had occurred after an \"accidental detonation of a gunpowder charge.\" Firefighters responded to the scene and promptly extinguished the blaze, which impacted a nonnuclear part of the facility, according to the post. Sarov has a population of just under 100,000, and the facility serves as Russia's main nuclear research and development site... The institute, which was founded in 1947, served as the site for the development of the Soviet Union's first atomic bomb, and has remained at the forefront of Russia's nuclear weapons research efforts... [Edwin Lyman, director of nuclear power safety at the Union of Concerned Scientists] said that the center is \"one of the premier, if not the premier, nuclear weapons development laboratories in Russia... It's comparable to Los Alamos in the United States.\" \n\n\"Andrei Sakharov once worked in the secret city,\" notes the Associated Press:\n\nThe Vienna-based IAEA told AP that according to information from its Russian counterpart, the incident occurred during \"experimental work involving nonnuclear explosives,\" and that the affected area was immediately isolated and \"the resulting fire was promptly contained and extinguished.\" The U.N. nuclear watchdog said Russia also said the \"event pertains to industrial safety and is entirely unrelated to any external influence or impact.\" \n\nBut the incident \"immediately triggered memories of previous disasters, accusations of a cover-up, and the question of whether the public is ever told the whole truth,\" writes Germany's international broadcaster DW.\n\n The Russian authorities were quick to give the all-clear. They announced that a powder charge had spontaneously detonated during planned works in a conventional ammunition manufacturing facility inside Russia's largest nuclear research center.... \n\nSarov maintains its status of what is known as a closed city. Access is heavily restricted, not only for foreigners. Even Russian citizens need special authorization to enter the city. This is why the accident has caused unease: It's impossible to know exactly what happened behind the fences of this high-security installation.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 08:34",
+    "published_at": "2026-12-06T08:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369951",
+    "description": "Parrot OS 7.5 security-oriented distribution is now available for download with Limux kernel 7.2, new Hyprland edition, as well as new and updated tools.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369951",
+    "date": "Dec 06, 2026 07:39",
+    "published_at": "2026-12-06T07:39:27Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+    "link": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\" \n\nSlashdot reader prisoninmate shares this article about the last Linux 5.x kernels reaching EOL — Linux kernel 5.10 and 5.15 — and looks back on their original release:\n\n\nThe Linux 5.10 LTS kernel branch was released six years ago with support for the ARMv8.5 memory tagging extension, the SM2 digital-signature algorithm, the ISO 15765-2:2016 CAN transport protocol, the IGMPv3/MLDv2 multicast protocol, and the Amazon Nitro enclaves. On the other hand, Linux kernel 5.15 LTS was released a little over five years ago with a new NTFS file system implementation from Paragon Software, an in-kernel SMB3 server called ksmbd, year 2038 fixes in the XFS file system, and the ability to migrate memory pages to persistent memory. \n\nBoth Linux 5.10 and Linux 5.15 kernel series were supported until December 2026, and, as of December 1st, 2026, they've been marked as EOL (End of Life) on the kernel.org website. Their last maintenance releases, Linux 5.10.276 and Linux 5.15.227, were also published December 1st... \n\nWith this, there are no more Linux 5.x kernels actively maintained at the moment of writing, and there are only four long-term supported (LTS) kernel branches, all in the 6.x series, including Linux 6.1 LTS, Linux 6.6 LTS, Linux 6.12 LTS, and Linux 6.18 LTS. \n\nThe article adds that hopefully, this means we're closer to the first LTS kernel in the Linux 7.x series...\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 05:34",
+    "published_at": "2026-12-06T05:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
     "title": "Arch-Based Omarchy 4.6 Adds Secure Boot, Fortnite, and Local AI Support",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=369953",
     "description": "Arch-based Omarchy 4.6 adds Fortnite support, switches to systemd-boot, and makes Google Chrome the default browser for new installations.",
@@ -89,16 +307,6 @@
     "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369946",
     "date": "Dec 05, 2026 22:19",
     "published_at": "2026-12-05T22:19:47Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Security-Focused Parrot OS 7.5 Released With New Hyprland Spin",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369948",
-    "description": "Parrot OS 7.5 debuts an official Hyprland spin, powered by Linux kernel 7.2.11, with updated security tools and broader hardware support.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369948",
-    "date": "Dec 05, 2026 21:01",
-    "published_at": "2026-12-05T21:01:26Z",
     "source": "lxer.com",
     "source_url": "https://lxer.com/"
   },
@@ -220,192 +428,12 @@
   },
   {
     "title": "Mozilla Releases Updated Llamafile After Three Month Hiatus",
-    "link": "https://www.phoronix.com/news/Llamafile-0.10.7",
-    "description": "One of Mozilla's AI open-source software initiatives has been Llamafile as a means of distributing and running LLMs as a single file that works nicely across hardware and software platforms. It's convenient in making LLMs more accessible to end users, especially new users in an easy execution process, and also for developers. Llamafile releases have become more sporadic over the past year or two, but out this week is now Llamafile 0.10.7...",
-    "guid": "https://www.phoronix.com/news/Llamafile-0.10.7",
-    "date": "Dec 05, 2026 11:29",
-    "published_at": "2026-12-05T11:29:42Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux",
-    "link": "https://www.phoronix.com/news/FEX-2612-Released",
-    "description": "FEX 2612 released on Friday as the newest monthly feature release for this open-source emulator software used by the Steam Frame and elsewhere for running x86_64 games and applications in AArch64 (ARM64) Linux environments...",
-    "guid": "https://www.phoronix.com/news/FEX-2612-Released",
-    "date": "Dec 05, 2026 11:09",
-    "published_at": "2026-12-05T11:09:11Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "KDE Plasma 6.9 Will Finally Let You Re-Arrange System Tray Icons",
-    "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
-    "description": "It's been another busy week in the KDE Plasma development world in working toward the official Plasma 6.9 desktop release in late February...",
-    "guid": "https://www.phoronix.com/news/KDE-Plasma-6.9-System-Tray",
-    "date": "Dec 05, 2026 11:00",
-    "published_at": "2026-12-05T11:00:29Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Bitcoin Fell 65% and Nobody Hacked It",
-    "link": "https://it.slashdot.org/story/26/12/05/0514221/bitcoin-fell-65-and-nobody-hacked-it?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Longtime Slashdot reader Ammalgam writes: Nothing was stolen and no exchange failed, yet Bitcoin fell to $41,666 on Friday, roughly 65% below its October 2025 peak, with $3.62 billion in positions liquidated in 24 hours. One analysis argues that the market is not pricing a hack, it is pricing a patch deadline. The trigger was not about Bitcoin at all. On Nov. 30, Anthropic published four papers describing a theoretical quantum attack, found by an unreleased Claude model, on the lattice math underneath the post-quantum standards ML-KEM and ML-DSA. Two days later the NSA, CISA and the White House cyber office issued a joint statement saying AI companies had privately disclosed discoveries affecting \"some cryptography currently in use,\" while judging the threat not immediate. The NSA told operators of national security systems to accelerate their post-quantum migration immediately. Eight companies, including Google, Microsoft, Apple, Cloudflare and OpenAI, co-signed. Nobody has said publicly what was found.\n\nCybersecurity stocks closed at record highs. Bitcoin lost more than 11% in a day. \"Investors sorted the world into two piles: things that can simply install an update, and things that must first convince millions of strangers to agree,\" reports TrustSswap. \"Bitcoin is in the second pile. A bank's encryption is one layer of protection among many. Bitcoin was designed to have no human who can step in. The lock is the whole product.\" The fix is not close. Nine core contributors, including Pieter Wuille and Matt Corallo, named post-quantum signatures their top priority on Thursday and set the end of January 2027 for draft proposals. The existing draft, BIP-360, adds no post-quantum signature scheme. And the efficient candidates for a replacement come from the same lattice family the Anthropic papers just dented, while the hash-based alternatives are bulky on a chain that fights over every byte. \nEven after a soft fork activates, every holder has to move coins to new outputs, and coins whose keys are lost or whose owners are dead never will. How long does a network with no maintainer-in-chief need to agree on new math, when the deadline is set by findings its developers are not allowed to read?\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 11:00",
-    "published_at": "2026-12-05T11:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Heroic Games Launcher 3.0 Beta 2 is another feature-filled update",
-    "link": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update/",
-    "description": "Ready for some more testing? The popular store and game manager Heroic Games Launcher 3.0 has Beta 2 now available.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update/",
-    "date": "Dec 05, 2026 09:56",
-    "published_at": "2026-12-05T09:56:44Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/2135004161id30347gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Epic Games Launcher Preview for Linux adds in GE-Proton 11-14",
-    "link": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14/",
-    "description": "Epic Games continue gradually improving the new Epic Games Launcher Preview for Linux, with more bug fixes and a nice version bump for GE-Proton.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14/",
-    "date": "Dec 05, 2026 09:13",
-    "published_at": "2026-12-05T09:13:10Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/3513599id30346gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
-    "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more/",
-    "description": "For December 4th, Valve released another upgrade for Proton Experimental to bring more playable Windows games to SteamOS / Linux.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more/",
-    "date": "Dec 05, 2026 08:55",
-    "published_at": "2026-12-05T08:55:47Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1459568001id30345gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "We're on the road to Wine 12.0 with a first release candidate",
-    "link": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate/",
-    "description": "The Wine feature freeze has arrived, as work towards Wine 12.0 ramps up with a first release candidate available for testing.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate/",
-    "date": "Dec 05, 2026 08:50",
-    "published_at": "2026-12-05T08:50:14Z",
-    "image": "https://www.gamingonlinux.com/uploads/tagline_gallery/wine-generic.jpg",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "GameStop's Game Informer Vault Auction Hits eBay's $100 Million Limit",
-    "link": "https://games.slashdot.org/story/26/12/05/0525246/gamestops-game-informer-vault-auction-hits-ebays-100-million-limit?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "eBay has pulled the plug on GameStop's auction of more than 14,000 video games and collectibles amassed over Game Informer's 33-year run after bidding reached the platform's $100 million limit. \"We have been vetting the listing and bidders, and have determined to take the listing down due to [a] policy violation,\" a spokesperson for eBay told Bloomberg. Kotaku reports: The company reportedly reached out to GameStop once the bidding had hit a certain dollar threshold to move the collection over to a different process reserved for higher-value auctions, but the meme-stock gaming retailer refused. The Game Informer Vault had reached the highest value of any auction on eBay, and it's not immediately clear what policy was violated. Some observers have suggested that phony bids were submitted in order to drive up the price. The listing, with over 14,000 items included in the collection, was also made using a public Google spreadsheet with limited details or descriptions. The feud between GameStop and eBay dates back to the spring, when eBay rejected GameStop CEO Ryan Cohen's acquisition bid. Caught in the middle is the Game Informer Vault, a collection of thousands of vintage games, marketing materials, and rare artifacts spanning roughly 30 years of video game history that GameStop retained after shuttering the magazine in 2024.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 07:00",
-    "published_at": "2026-12-05T07:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "California To Chatbot-Weary Customers: Starting In 2027, You Can Demand a Human Agent",
-    "link": "https://yro.slashdot.org/story/26/12/04/2340251/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from Ars Technica: Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day. The new law, which only applies to large companies -- defined as those that take in at least $500 million in annual revenue -- allows residents of the Golden State to bypass AI-only chatbots. Additionally, the law says businesses operating in California may not \"represent that a customer service chatbot is a human,\" and chatbots must provide \"a clear and conspicuous disclosure that the customer service chatbot is artificially generated.\" [...] The Right to Human Customer Service Act, formally known as Assembly Bill 1609, also authorizes local prosecutors to enforce the law by imposing a penalty of up to $5,000 for an initial violation and $10,000 more for each subsequent violation. The bill was signed into law in late September by outgoing Gov. Gavin Newsom and authored by Assemblymember Rick Chavez Zbur. \"I gotta tell you, this is probably the most popular bill that I had last cycle!\" said Zbur. \"All you have to do is talk about customer service platforms, any workplace, any party -- and everyone will have complaints about the inability to have simple needs resolved through customer service platforms.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 03:30",
-    "published_at": "2026-12-05T03:30:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities",
-    "link": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
-    "description": "While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities...",
-    "guid": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
-    "date": "Dec 05, 2026 01:38",
-    "published_at": "2026-12-05T01:38:50Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "SparkyOS onUSB 2026.12 Portable Linux Distro Adds New Config Tool",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369924",
-    "description": "SparkyOS onUSB 2026.12 ships with Linux kernel 7.3.6, updated Arch Linux packages, a new configuration tool, and separate UEFI and BIOS images.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369924",
-    "date": "Dec 05, 2026 00:37",
-    "published_at": "2026-12-05T00:37:22Z",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369947",
+    "description": "One of Mozilla's AI open-source software initiatives has been Llamafile as a means of distributing and running LLMs as a single file that works nicely across hardware and software platforms. It's convenient in making LLMs more accessible to end users, especially new users in an easy execution process, and also for developers. Llamafile releases have become more sporadic over the past year or two…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369947",
+    "date": "Dec 05, 2026 12:16",
+    "published_at": "2026-12-05T12:16:28Z",
     "source": "lxer.com",
     "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Nvidia Delays Quarterly Earnings Filing, Investigates Ex-Sales Chief For Relationship With Customer",
-    "link": "https://news.slashdot.org/story/26/12/04/2328221/nvidia-delays-quarterly-earnings-filing-investigates-ex-sales-chief-for-relationship-with-customer?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Nvidia is delaying its quarterly 10-Q filing for the first time in 20 years as its board investigates CEO Jensen Huang's personal relationships, potential export control violations and former sales chief Ajay Puri's relationship with former Super Micro executive Cenly Chen, whom he married in March. The chipmaker also identified \"material weaknesses\" in its financial reporting controls, acknowledging that it \"failed to set an appropriate tone at the top.\" The filing is expected to be submitted by next Wednesday. CNBC reports: It's the first time Nvidia has failed to submit its quarterly filing on time since September 2006, when the board's audit committee and outside counsel were reviewing Nvidia's stock-option rules. The company later restated financial results, but not before getting a warning about a potential Nasdaq delisting. Nvidia indicated the quarterly filing should be submitted by Wednesday.\n \nNvidia reported results for its fiscal third quarter on Nov. 17, but hasn't released its 10-Q filing for the period, which will contain additional details. The company typically issues the filing on the same day as its earnings report. [...] Nvidia said it's reevaluating disclosures after this week's Congressional hearings and shipments of products in Taiwan. The company said it found material weaknesses in its control over financial reporting, and that the company \"failed to set an appropriate tone at the top.\" The filing said the board's independent members \"have retained outside counsel to conduct the investigation under their oversight.\" Nvidia was \"well into completing our 10-Q,\" said Colette Kress, Nvidia's finance chief and the interim CEO during Huang's absence, said at a UBS conference on Tuesday. \"It's an important fact to understand that as much as we have normally tried to get our 10-Q available on the day of earnings, we needed to work through a little bit more of our risks, given all of the different things that were happening at that same time. We just needed to follow through with more diligence that we needed to disclose. And we've pretty much almost completed that and got that ready.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 00:00",
-    "published_at": "2026-12-05T00:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "TUXEDO Launches InfinityBook Pro 14 Gen11 AMD-Only Linux Laptop with 3K Display",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369918",
-    "description": "TUXEDO InfinityBook Pro 14 Gen11 Linux laptop is now available for pre-order with an AMD Ryzen AI 9 processor, a large 80 Wh battery, and a 3K display.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369918",
-    "date": "Dec 04, 2026 23:20",
-    "published_at": "2026-12-04T23:20:02Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
-    "link": "https://tech.slashdot.org/story/26/12/04/229201/trumps-ai-rebrand-has-created-a-new-domain-name-gold-rush?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "President Trump's decision to rebrand \"artificial intelligence\" (AI) as \"super intelligence\" (SI) has sparked a domain-name gold rush, with registrations of Slovenia's .si domains surging from roughly 200,000 to more than 500,000 since September. In the 50 days following Trump's announcement, more than 500 .si domains changed hands for nearly $2.1 million, including Lambda.si for $100,000. Bloomberg reports: Earlier this year, some so-called domainers began buying .si web addresses from Slovenia, which controls their issuance, chasing the same boom that Anguilla's .ai web domains have seen in recent years. One web address, truenorth.si, sold in October for $10,000, a 9,990% return from its $100 June purchase price. On X, an account called @sidomains took credit for the sale. \"It's not every day your president pumps your bags, so enjoy every moment,\" the account posted on X.\n \nMarisa Mancino, director at registrar 101domain.com, said her business registered 827 .si web addresses between Sept. 22 and Oct. 19, roughly 90 times its previous pace. \"The .ai boom built over more than a year,\" she says. \".Si did something similar in about four weeks.\" [...] In the 50 days following Trump's UN speech, industry tracker NameBio recorded more than 500 sales of .si domains totaling almost $2.1 million, compared to just four such sales between May and July. The largest so far, Lambda.si, sold for $100,000 on Nov. 2. Prior to September, Slovenia had registered about 200,000 .si web addresses. There are now more than half a million.\n \n\"I've never seen anything like it, nor has anyone else in the business,\" says John Kenney, an American domain-name investor. \"It has spread like absolute wildfire.\" [...] The market for .si domains \"has slowed down from the peak period right after Trump's announcement,\" says Kenney. But it was \"hard for it not to -- that was an insane level of activity.\" [...] \"There seems to be some sort of view that if .si doesn't completely trounce everything else and dominate the universe at the level of intensity of those early days, that it is a flop,\" Kenney says. \"That's unrealistic thinking.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 23:00",
-    "published_at": "2026-12-04T23:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Collabora Office for Web’s Latest: Slide Sync, Lower Memory Use, SBOMs, and More",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369915",
-    "description": "The web release also brings a new Review Mode to Writer, self-hostable language tools, and a fresh approach to keeping presentation slides in sync across teams.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369915",
-    "date": "Dec 04, 2026 22:10",
-    "published_at": "2026-12-04T22:10:00Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies",
-    "link": "https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "U.S. officials believe China-linked hackers used an advanced AI-powered hacking tool called Artex to breach several federal agencies (source may be paywalled; alternative source), including the CIA, FBI and Department of Agriculture. The extent of the intrusions remains unclear. The New York Times reports: Artex was released this summer by a Chinese engineer and was originally designed to aid organizations with cyberdefense, but it has been adapted by hackers to carry out attacks, according to U.S. officials and security experts. Over the past few months it has increasingly provoked alarm for how easily it can be deployed to launch widespread hacking operations. Warnings have piled up about Artex and other A.I. tools like it that can automate attacks against hundreds of potential victims either simultaneously or in quick succession.\n \n[...] SpyCloud, a Texas-based cybersecurity company, shared research with The Times about the use of the hacking tool in late October and November on a server the hackers appeared to be renting. SpyCloud was able to see data indicating who was being targeted by examining that server, and concluded with high confidence the victims included the Agriculture Department and the major telecommunications company Charter Communications. Trevor Hilligoss, the chief intelligence officer at SpyCloud, said that multiple clues pointed to a state actor in China being responsible for those breaches, including hours of activity aligning with working hours in China and the networks that were targeted. \"China obviously has interest in U.S. agriculture,\" Mr. Hilligoss said. \"They have for a long time.\"\n \nIt was not clear whether the hackers were able to pilfer any data from Charter. The company declined to comment. Current and former U.S. officials said that China is constantly trying to infiltrate U.S. government agencies and businesses, and it was not clear what prompted the apparent recent successes or if the activity was increasing. Instead, the officials said, it was more likely that A.I. had allowed the hackers to pull off several intrusions in rapid succession.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 04, 2026 22:00",
-    "published_at": "2026-12-04T22:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Wine 12.0-rc1 Released Following Last Minute Changes",
-    "link": "https://www.phoronix.com/news/Wine-12.0-rc1-Released",
-    "description": "Like usual for early December, the Wine project is kicking off the feature freeze and release candidate process in working toward their next annual stable release. The release dance is now on toward the Wine 12.0 release that should occur in January...",
-    "guid": "https://www.phoronix.com/news/Wine-12.0-rc1-Released",
-    "date": "Dec 04, 2026 21:43",
-    "published_at": "2026-12-04T21:43:55Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
   }
 ]
