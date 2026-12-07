@@ -1,0 +1,448 @@
+[
+  {
+    "title": "Best Icon Sets for Linux in 2026: 10 Packs Worth Installing",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369975",
+    "description": "The default icons are fine. These 10 icon sets are better. Compare the best icon sets for Linux, see what each distro ships, and switch in minutes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369975",
+    "date": "Dec 07, 2026 05:12",
+    "published_at": "2026-12-07T05:12:05Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Purism’s next Linux phone gets a major CPU upgrade",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369969",
+    "description": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor. That’s changed. Purism now say the Librem 5 V2 will be powered by the SpacemiT K3. The K3 is a big upgrade over the K1, featuring a newer CPU architecture and full support for…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369969",
+    "date": "Dec 07, 2026 02:49",
+    "published_at": "2026-12-07T02:49:58Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+    "link": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "America's National Security Agency \"is weighing sweeping restrictions on AI-powered cryptography research by AI companies,\" reports Reuters, citing two people \"familiar with the matter\".\n\nThe potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity. As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said... \nIf the US government does attempt to require security clearances for AI-backed code-breaking work, it would represent the most stringent US restriction on cryptographic technology since the 1990s, when the American government tried and ultimately failed to impose controls on the use and export of many advanced encryption programs... Independent cybersecurity expert Christopher Soghoian said the NSA's effort is doomed to failure because foreign AI companies would freely carry out the research Americans could not... \"There is no way to maintain a monopoly over math....\" \n\nThe NSA's proposal under which AI cryptographic research advances would be routed through the agency also has caused disquiet, the sources said. Although the NSA plays an important role in protecting American networks, its espionage focus has historically led to worries that the agency would use its knowledge of cryptographic weaknesses to spy on others rather than fix or replace unsafe algorithms. \"The problem with the NSA is you never know whether it is the sword or the shield calling the shots,\" Soghoian said. \n\nThe article notes that Google, OpenAI, and Anthropic \"already have paused AI-powered cryptography research at the request of the NSA, the sources said.\"\n\n Google effectively brought its cryptography research to a standstill in November, the sources said. Anthropic has been in a holding pattern on such work since October, according to one of the sources. The NSA has shared its proposed rules with AI companies, the sources said... The pause has cost nearly two months at Anthropic, one of the sources said, noting that some estimates put the power and abilities of China's AI models at only 90 days behind their American counterparts... OpenAI and Anthropic issued a statement on Saturday that provided a hint of the tensions playing out behind the scenes. They noted that while they have put restrictions on both their internal and public-facing models to prevent them from finding new weaknesses in cryptography, that would not prevent other nations from racing ahead.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 07, 2026 02:23",
+    "published_at": "2026-12-07T02:23:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Solus Releases eopkg 6.0 Package Manager With Parallel Installation Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369970",
+    "description": "Solus’ native package manager, eopkg 6.0, gains parallel package processing, a redesigned CLI, and significant performance improvements.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369970",
+    "date": "Dec 07, 2026 01:19",
+    "published_at": "2026-12-07T01:19:39Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "How Will We Understand AI-Generated Math Proofs?",
+    "link": "https://science.slashdot.org/story/26/12/07/011201/how-will-we-understand-ai-generated-math-proofs?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "What happens now that the Riemann hypothesis has allegedly been proven by Claude and Anthropic mathematics researcher Levent Alpöge? Two academics writing in the Boston Review note that Alpöge's proof — or \"Claude's proof\"? — \"does not adopt any of the professional conventions of mathematical research papers.\"\n\nOn the contrary, it is written in a mathematical formalization language called Lean; it contains no narrative pointers to guide the reader through its strategy; it makes no references to the works of other mathematicians on which it depends; and it is massively bloated, running to seventeen million lines of code. Mathematicians have been warning, with increasing urgency, that AI will produce lengthy \"proofs\" of important results that not only generate no insight but that no human can even understand... [Mathematicians have called it everything from \"the defeat of human understanding\" to \"frankly completely outrageous.\"] \n\n[T]he mathematical content of the Alpöge/Claude proof is turning out to be less inaccessible to human understanding than might have been imagined. In the days since Alpöge's announcement, two efforts to break down the proof have been operating in parallel. Mathematicians, for their part, have worked to gain understanding of the proof's logic. (Mostly they are not reading and interpreting the Lean code directly — there's simply too much of it for that — but using AI agents to assist in parsing its meaning.) Its main strategy appears to hark back to ideas developed by Russian mathematician Pafnuty Chebyshev in the mid-nineteenth century, together with techniques used in OpenAI's October findings around a weaker claim known as the Quasi-Riemann Hypothesis... [T]he more that the proof is understood, the less it appears to represent \"alien math\" or a brand-new mathematical paradigm. Rather, it is beginning to resemble a virtuosic synthesis of different approaches that no human had ever managed to combine. \n\nMeanwhile, formal analysis of the Lean code has attempted to simplify and shorten the proof. An incipient community effort was swiftly superseded by Anthropic itself, one of whose researchers has released a paper bringing the proof down to 300,000 lines — still long, but on the same order of magnitude as formalizations of other theorems in number theory. \nThey note that Alpöge \"tried coaxing Claude into writing a human-readable paper but was too embarrassed by the 250,000-page result to publish it (though he later claimed, during an online diatribe, that this was \"a joke guys!\").\" \n\nSo \"On what basis, then, is Alpöge the proof's author...?\"\n\n [G]etting this result required a great degree of human ingenuity, as well as deep subject knowledge. As models improve, however, the ingenuity and learning required to coax the machine into generating remarkable outputs will decline dramatically... If mathematicians insist on giving prompters like Alpöge authorship, then, the only solid logic would seem to turn on responsibility: he is the one who bears blame if the proof should turn out to be false, and he is the one who owes the mathematical community, in its eïorts to digest the proof, an account of how it was created. This attitude is visible, for example, in the London Mathematical Society's rule that \"generative AI tools cannot be listed as an author as they are unable to be accountable for all aspects of the work.\" Authorship, here, risks being reduced to mere liability. \n\nBut they ultimately ask a provokative question. If our idea of \"authorship\" now \"has been shattered, why try to piece it back together? Why not just let it go?\"\n\n What if an era of proof abundance, in which bloated and messy proofs come cheap, were finally to lead to a revaluing of all the work that is left undone when an AI agent produces seventeen million lines of code — or for that matter, any major proof? The work, that is, of comprehending and articulating the pith and meaning of a mathematical argument within a community of human experts? No doubt, it will be difficult to justify such a community — the time, eïort, and resources needed to sustain it — to today's governments, university administrations, and publics, who generally disdain any form of knowledge not directly applicable to narrowly defined technical problems. But even if Masullo's [human-authored Riemann] work yields a complete proof, the old bundle that constituted mathematical authorship appears to be in its dying days. What faces us now is the opportunity to shape the post-authorship future — and not only in mathematics. \nWill we preserve and build, and society support, communities dedicated to human understanding?\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 07, 2026 01:03",
+    "published_at": "2026-12-07T01:03:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Kernel prepatch 7.4-rc6",
+    "link": "https://lwn.net/Articles/1111669/",
+    "description": "The 7.4-rc6 kernel prepatch is out for\ntesting.  Linus said that things are beginning to settle, and is\nencouraging maintainers to get their 7.5 pull requests ready early:\n\n\n\tPut another way: the next merge window will be a very leisurely one\n\tand I expect to drag my feet because I have family around and other\n\tthings to do. But that does *not* mean that pull requests could\n\tthen be late.\n\n\tQuite the reverse: I would want everybody else to get their pull\n\trequests lined up early, so that all the other maintainers can also\n\tgo into holiday food coma hibernation mode.\n\n\tLet's make the holiday season quiet and calm for everybody. Line\n\teverything up *before* xmas. Send me your pull request for 7.5, and\n\tthen just close up shop.\n",
+    "guid": "https://lwn.net/Articles/1111669/",
+    "date": "Dec 07, 2026 00:22",
+    "published_at": "2026-12-07T00:22:57Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Bombardier Business Jet Breaks the Sound Barrier, Earns Two Guinness Records",
+    "link": "https://tech.slashdot.org/story/26/12/06/2338245/bombardier-business-jet-breaks-the-sound-barrier-earns-two-guinness-records?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Long-time Slashdot reader schwit1 shared this article from Motor Biscuit:\n\nBusiness jets are typically built to cruise just shy of the speed of sound. Bombardier's Global 8000 went further. During certification flights, it pushed past Mach 1, and Guinness World Records has now recognized the feat.\n That recognition came as a pair of titles. Bombardier's announcement says the jet earned the titles of Fastest Civilian Aircraft and Fastest Civilian Aircraft Test Flight. The certificates were presented on December 3 at the company's US headquarters in Wichita, Kansas, in front of employees.\n\n The first title rests on the jet's top speed of Mach 0.95. That makes it the quickest business jet flying and the fastest civilian aircraft since Concorde. The speed comes with a range of 8,000 nautical miles, enough to link far-apart city pairs without a stop. According to autoevolution, two GE Passport engines power the jet.... The second record came from flight testing. During certification, a test aircraft flew alongside a NASA FA-18 chase plane and cleared Mach 1.02 on several occasions, with its highest reading at Mach 1.031.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 23:41",
+    "published_at": "2026-12-06T23:41:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6",
+    "description": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the holidays...",
+    "guid": "https://www.phoronix.com/news/Linux-7.4-rc6",
+    "date": "Dec 06, 2026 23:19",
+    "published_at": "2026-12-06T23:19:44Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "9to5Linux Weekly Roundup: December 6th, 2026",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369972",
+    "description": "The 321st installment of the 9to5Linux Weekly Roundup is here for the week ending December 6th, 2026, keeping you updated on the most important developments in the Linux world.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369972",
+    "date": "Dec 06, 2026 22:21",
+    "published_at": "2026-12-06T22:21:57Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "America's Solar Power, Wind, and Renewables Beat Growth in Nuclear, Coal and Natural Gas Plants By 10X",
+    "link": "https://hardware.slashdot.org/story/26/12/06/2140257/americas-solar-power-wind-and-renewables-beat-growth-in-nuclear-coal-and-natural-gas-plants-by-10x?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "U.S. power generation from gas, nuclear, and coal combined \"expanded by just 9,561 GWh, roughly one-tenth of renewables',\" reports Electrek:\n\nUS electricity generation from renewables grew by nearly 11% in the first nine months of 2026 compared to the same period in 2025, bringing renewables' share of total US electricity generation to 27.6%, according to new US Energy Information Administration (EIA) data reviewed by the SUN DAY Campaign... [R]enewables and battery storage added more than 62.3 gigawatts (GW) of new generating capacity, over 20 times the net growth reported for fossil fuels and nuclear power.... The growth was led by utility-scale solar [\u003e1 megawatt (MW)] (up 19.5%), small-scale solar [\n\nElectricity produced by US coal facilities fell by 6.7%. \n\nTaken together, generation from all energy sources increased by 3.1%. Thus, the rate of growth in renewables was more than triple the national average. During the first three quarters of 2026, the combination of wind and solar, including small-scale solar, provided almost 21.0% of domestic electricity production, with solar accounting for nearly 10.5% and wind over 10.3%. Through the end of September, wind and solar combined produced 41.2% more electricity than US coal plants and 24.0% more than US nuclear reactors. During the first nine months of this year, the mix of all renewables, including biomass, accounted for 27.6% of total US electrical generation — up from 25.7% a year earlier... \n\nThe rapid growth of renewables over the past year is projected to accelerate in the coming year... Meanwhile, EIA projects no new nuclear generating capacity and a net decline of 1,980.5 MW in fossil fuel capacity.\n \n\nMeanwhile, a new three-year forecast from America's Federal Energy Regulatory Commission projects net new renewable energy capacity \"would be more than 10 times greater than that expected for fossil fuels and nuclear power,\" Electrek reports:\n\"In terms of both capacity additions and electrical generation, solar, wind, other renewables, and battery storage dominated energy growth in the first three quarters of 2026,\" noted the SUN DAY Campaign's executive director, Ken Bossong. \"That trend is not only expected to continue in the coming year and the two following years but to accelerate as the shares provided by fossil fuels and nuclear power decline.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 21:43",
+    "published_at": "2026-12-06T21:43:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Eight-channel coherent SDR receiver with 25MHz to 1.75GHz tuning range",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369973",
+    "description": "With eight independently tunable receiver channels and a frequency range of 25MHz to 1.75GHz, the Dragon Labs CR-8 is a software-defined radio designed for coherent RF processing. Now crowdfunding on Crowd Supply, the device provides 8MHz of bandwidth per channel, 12-bit sampling, and compatibility with Linux, Windows, and macOS. Originally developed as part of a…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369973",
+    "date": "Dec 06, 2026 20:53",
+    "published_at": "2026-12-06T20:53:54Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+    "link": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+    "description": "Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems. For Linux 7.5, they are preparing to introduce a new coupling feature to USB4STREAM to help with setups where more than two systems are connected via USB4...",
+    "guid": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+    "date": "Dec 06, 2026 20:32",
+    "published_at": "2026-12-06T20:32:27Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Slop Snaps?  One Publisher Uploaded Over 100 Titles to Canonical's Snap Store in One Month",
+    "link": "https://news.slashdot.org/story/26/12/06/205218/slop-snaps-one-publisher-uploaded-over-100-titles-to-canonicals-snap-store-in-one-month?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Last month over 400 new titles from one account appeared in Canonical's Snap Store, the blog OMG Ubuntu reported:\n\nIn a typical month, the snap store sees between 15-30 new app uploads (not updates) a day, based on a quick eyeball and fudged calculation of figures from the 'new' graph on Alan Pope's SnapUpdates site. But since the 13 November, the figure has crept into the hundreds, driven by uploads from just 4 publisher accounts... Nothing appears malicious about these apps or games. They span everything from PDF editors and network packet inspection tools to remakes of arcade games like Pac-Man. I installed a few to check them out, and they do do what they claim to do (and no; a silent background crypto-miner didn't appear). \n\nThe apps were delisted a week after that article ran. But now over 100 of them are creeping back under a bunch of generic-sounding publisher names.\"\n\nThey share the same template UI and name-dropping store descriptions, and most include a prominent donation banner that links to the same account as November's batch... Now uploaded across eight publisher accounts whose names read with the whispered echo of \"...but make them sound plausible, yeah\" being asked of an AI chatbot. [\"Pinecrest Digital, Harborline Apps, Clearwater Systems, Bluecreek Forge....\"] \n\n[T]hese are real, working apps that, from the ones I've tested, are functional (if not especially elegant — not all humans are good at UX design, never mind AI tools)... But one developer dominating the search results with so much samey-software makes real apps harder to find and, crucially, makes the store look short on options. Canonical has to care about that because the store's reputation is already middling (whether deserved or not is besides the point as it's not held in high regard). \n\nCanonical has published a total of just 235 snaps...\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 20:07",
+    "published_at": "2026-12-06T20:07:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "PeaZip 11.5 File Archiver Adds More Encryption Options, Security Improvements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369941",
+    "description": "PeaZip 11.5 expands encryption and key derivation options, improves archive extraction security, updates compression backends, and enhances file management.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369941",
+    "date": "Dec 06, 2026 19:23",
+    "published_at": "2026-12-06T19:23:51Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Agama Unattended deployments of Tumbleweed's KVM Guests via dedicated Python Multi-Threaded Web Server",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369960",
+    "description": "An advantage of using a dedicated Python Multi-Threaded Web Server on a Local Area Network (LAN) for unattended openSUSE Tumbleweed VM deployments is the elimination of network-induced installation timeouts through localized, concurrent delivery of large repository payloads. During automated or unattended installations, multiple virtual machines frequently request package repositories, installation images (iso), or custom configuration XML files at the exact same moment. This post an immediate follow up for Agama Unattended installation openSUSE Tumbleweed hosts via multi-threaded agama-proxyV2.py on top of F45 Server",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369960",
+    "date": "Dec 06, 2026 17:54",
+    "published_at": "2026-12-06T17:54:05Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military",
+    "link": "https://hardware.slashdot.org/story/26/12/05/2118251/nvidia-core-partner-is-part-owned-by-china-has-links-to-its-military?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CBS News reports:\n\n\nOne of Nvidia's self-described \"core strategic partners\" in Southeast Asia is partly owned by the Chinese government, has links to the Chinese military and works with four blacklisted Chinese entities, a CBS News investigation reveals. \n\nThe Hong Kong-headquartered VSTECS, a wholesale tech distributor and cloud computing firm, has 10 subsidiaries in China and owns four computer chip distributors that are partners of Nvidia in Singapore, Thailand, Indonesia and the Philippines. Public filings show the company has worked closely with Chinese firms blacklisted by the U.S. government for their links to the nation's military, and the dangers they pose to American national security. Nvidia would have needed a license from the Commerce Department to sell its most sophisticated chips, like Blackwells, to VSTECS or any company headquartered in China — and applications are reviewed with a \"presumption of denial,\" trade policy experts told CBS News. \n\nVSTECS' Philippines subsidiary advertised Blackwell chips in May in a post on its LinkedIn page. The connections could offer more evidence that highly sensitive Nvidia chips, crucial to the development of artificial intelligence, were finding their way to Chinese companies despite export controls meant to prevent that from happening.... \n\nWhat is becoming clear is the company that set off this scandal, Megaspeed, the Singapore-based firm formerly run by Huang's paramour Alice Huang, is not the only one involved in chip sales to Chinese-linked companies.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 17:34",
+    "published_at": "2026-12-06T17:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert",
+    "link": "https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader shares a news report from Thursday about a September incident in Colorado:\n\n\nA Gunnison police officer followed a mother and two teenagers through town after a false Flock license plate camera alert, kept following when dispatch found no record of a stolen car, and stopped them with his gun drawn, according to a police report and body camera video obtained by 9NEWS... \n\nKimberly Yadon was driving her 15-year-old daughter, Ayana Yadon-Smith, and her daughter's friend, a 15-year-old boy, home from a homecoming night bonfire. Gunnison Officer Chester Morris wrote in his incident report that a Flock camera alerted his work phone to a stolen vehicle. The plate on the alert differed from Yadon's by one character, according to the report. Morris wrote that the image was blurry because it was dark and that the third character looked like a K to him, which matched the car he saw. Morris wrote that he asked dispatch to run the plate. It came back with no record of a stolen car. He asked dispatch to try again with the letter O in place of a zero. Dispatch again found no record of a stolen car. \n\nBut Morris kept following the car east on U.S. 50, with two sheriff's deputies behind him, and decided to conduct a felony traffic stop. Yadon pulled off into a ditch, terrified. \n\nSoon the officer realized he'd made a mistake and apologized, according to the article. (And as the car drove away, \"dispatch advised him that the stolen plate came back to a trailer\" rather than to a car.) But one of the 15-year-olds says \"I'm terrified every time I see a cop now.\" And the pulled-over driver says \"I don't think they should have been so reliant on Flock cameras...\" \n\nJust weeks earlier police in Wisconsin gad pulled over an innocent woman in Milwaukee twice due to a mistaken Flock alert, according to local news reports, and the second time put her and her daughter in handcuffs. \n\n\nIronically, the Colorado incident happened after County Commissioners had already approved ending the city's contract with Flock 15 days earlier, according to the article. And three days after the stop, the police and sheriffs \"stopped responding to Flock alerts, according to a City of Gunnison news release.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 16:34",
+    "published_at": "2026-12-06T16:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "OpenSSH Adopts New Cryptographic Defaults",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369961",
+    "description": "OpenSSH updates its cryptographic defaults, replacing Ed25519 with ECDSA P-384 for key generation and prioritizing post-quantum signatures.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369961",
+    "date": "Dec 06, 2026 16:30",
+    "published_at": "2026-12-06T16:30:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "First Linux Patch Appears For Intel Wildcat Lake R",
+    "link": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "description": "The first patch surfaced on the Linux kernel mailing list this week for \"Wildcat Lake R\". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while \"Panther Lake R\" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...",
+    "guid": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "date": "Dec 06, 2026 16:15",
+    "published_at": "2026-12-06T16:15:16Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Bitcoin Drops 26% For the Week. Was Warren Buffet Right?",
+    "link": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Bitcoin dropped over 26% in the last five days (as of midnight Saturday) — though for the previous 24 hours it's since risen over 8%. The swings left investors wonder what's going to happen next. \n\n\n\n\"Four bitcoin wallets that had been inactive since the network's first year each moved 50 BTC to newer, more secure address formats on Thursday,\" reports CoinDesk, \"just hours after a U.S. government warning reignited fears over quantum computing threats to older crypto wallets.\" Bloomberg adds that from Thursday through Saturday morning, \"more than 1,200 wallets that hadn't been active for at least seven years shifted nearly 28,000 Bitcoin, according to data Kairos Research compiled for Bloomberg News. At current prices, that represents about $1.2 billion worth of the original cryptocurrency, which encountered a fresh selloff on Saturday.\" \n\n\nSaturday saw another $1.14B in liquidations according to CoinGlass, on top of over $3 billion more liquidations Friday. \n\nSo what happens next? On the one hand, it was Warren Buffett who referred to Bitcoin as \"probably rat poison squared\" back in 2018 while advising against investing in it, writes The Street. And his words were remembered Saturday by legendary \"Big Short\" investor Michael Burry, sharing his own thoughts on Bitcoin's recent dive.\n\nBurry is best known for shorting subprime mortgages during the U.S. housing market in 2008 that led to the global financial crisis... Well-known for his skepticism of Bitcoin, Burry today echoed the words of late billionaire investor Warren Buffett — who died earlier this week — on the cryptocurrency amid the price plunge. \"Bitcoin, that rat poison, is maybe being panic-sold on quantum computing threats, but it remains at a laughable valuation,\" Burry posted on X... \n\nNotably, Burry had warned of the same risks posed by AI and quantum computing to crypto in a blog [post] written in September this year... Burry has frequently criticized Bitcoin over the years. In 2021, he described it as a \"speculative bubble\" that posed \"more risk than opportunity.\" In a podcast aired December last year, he called Bitcoin \"the tulip bulb of our time....\" \n\nHowever, he said in February this year he almost bought Bitcoin after meeting a friend in 2013 but \"slept on it and did not\" purchase it. \n\nBut on the other hand, the Motley Fool points out that historically Bitcoin's worst years \"have often set up its best ones.\"\nBitcoin has moved in roughly four-year cycles since 2011. The pattern loosely tracks the halving, which cuts the new supply of Bitcoin in half roughly every four years. The last bear market bottomed in November 2022. Add four years, and you get November 2026. Right on cue, Bitcoin sank to $55,081 on Nov. 21, its lowest price in more than two years, though it has fallen more since then. \nWhat came next in past cycles is the exciting part. In the year after each of the last three bottoms, Bitcoin gained 35% (2015), 92% (2019), and 155% (2023). \n\nThis downturn also looks milder. Previous bear markets erased at least 77% from the peak. Bitcoin in now down about 58% from it high. Optimists see a maturing asset. Skeptics think the sell-off isn't finished.... \n\nIt's almost impossible to make 12-month forecasts for an emerging asset like this, and the price could fall further. Investors must treat Bitcoin as a five- to 10-year holding, with a position small enough to sit through slumps like this one.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 15:24",
+    "published_at": "2026-12-06T15:24:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Five more stable kernel updates",
+    "link": "https://lwn.net/Articles/1111654/",
+    "description": "The\n7.3.8,\n6.18.67,\n6.12.121,\n6.6.164, and\n6.1.194\nstable kernel updates have been released; each contains another large set\nof important fixes.",
+    "guid": "https://lwn.net/Articles/1111654/",
+    "date": "Dec 06, 2026 15:09",
+    "published_at": "2026-12-06T15:09:49Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Opinion: Why So Many Open-Source Projects Burn Out",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369955",
+    "description": "The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369955",
+    "date": "Dec 06, 2026 14:54",
+    "published_at": "2026-12-06T14:54:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover",
+    "link": "https://feed.itsfoss.com/link/24361/17559170/elecrow-pitower-gen-2-review",
+    "description": "A bigger screen, dual SSD slots and an easier build make Elecrow PiTower Gen 2 a nicer case for your Raspberry Pi 5.",
+    "guid": "6b154f813f4160000123407e",
+    "date": "Dec 06, 2026 13:52",
+    "published_at": "2026-12-06T13:52:01Z",
+    "image": "https://itsfoss.com/content/images/2026/12/pitower-gen-2-front-lit.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "PeaZip 11.5 Open-Source Archive Manager Adds Customizable Navigation Sidebar",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369942",
+    "description": "PeaZip 11.5 open-source archive manager is now available for download with a customizable navigation sidebar, improved handling of passwords, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369942",
+    "date": "Dec 06, 2026 13:29",
+    "published_at": "2026-12-06T13:29:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Ashy Terminal: SSH, SFTP and a File Manager in One Terminal",
+    "link": "https://feed.itsfoss.com/link/24361/17559171/ashy-terminal",
+    "description": "If you remember or use MobaXterm, here is a free and open source alternative terminal for Linux users.",
+    "guid": "6b123f0e75d50d00016c5bbf",
+    "date": "Dec 06, 2026 13:11",
+    "published_at": "2026-12-06T13:11:14Z",
+    "image": "https://itsfoss.com/content/images/2026/12/ashy-terminal.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+    "description": "The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3. Zlib 1.1.3 debuted back in July of 1998. Finally for Linux 7.5 that in-kernel Zlib code is being updated against the latest upstream Zlib code...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Zlib-Update",
+    "date": "Dec 06, 2026 12:37",
+    "published_at": "2026-12-06T12:37:16Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Android NDK Finally Supporting ARM64 Linux Hosts",
+    "link": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+    "description": "A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...",
+    "guid": "https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host",
+    "date": "Dec 06, 2026 11:44",
+    "published_at": "2026-12-06T11:44:41Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "The Last Human Release of SQLite",
+    "link": "https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"SQLite version 3.54.1, which is the last public release, was 100% human written,\" D. Richard Hipp tells HackerNoon. But \"That will be the last release like that.\"\nThe bug reports come in all day now. They come in constantly, he says, and they keep coming while a man in his sixties sits in Charlotte, North Carolina, reading them one by one. Some days there are ten, some days twenty. On a couple of days this autumn there were more than forty. On the morning I talk to him, December 3, 2026, thirteen had already come in. \n\nMost of them weren't written by a person. \n\n\"Something happened in the middle of October, and I don't know what,\" D. Richard Hipp tells me over a video call. \"Suddenly we just got this huge onslaught.\" Most of the reports are \"trivial little things that a human would never hit.\" Many aren't bugs at all; the machine has misread the documentation. \"But regardless of whether they're true or false, they still have to be analyzed and classified and dealt with, and it takes time.\" His team used to handle three or four bugs a day. He hasn't been away from the screen much since. \"I feel like the past few months I've been at battle,\" he says. \"... Bugs are coming in constantly, and the orc hordes are at the gate; I have to hold the line.\" \nIt's a beautiful 5,000-word profile written by systems engineer Bruce Li. \"Look at Hipp's tools and you start to see the shape of the man. His parser generator: he wrote it. His bug tracker: he wrote it. His web server, which serves sqlite.org: he wrote it. His version control system, Fossil: he wrote it, because he found Git 'a perfectly atrocious version control system for working for SQLite'...\" \n\nBut the profile also conveys the responsibility of maintaining SQLite, the most widely deployed database engine in the world, running in every iPhone and Android phone, in Chrome, Firefox and Safari, and in the flight software of the Airbus A350.\nIn the ballad, John Henry beats the steam drill and dies with his hammer in his hand. Hipp has made a different choice. He has started using the machine himself. The tests can tell him whether a fix is safe. They can't write the fix. To keep up, Hipp and his team now hand bug reports to AI agents. \"I say, 'Hey, look at this bug report. Tell me what you think.' And it'll propose a patch and some test cases. But then I'll push back. I say, 'Well, is that the right way to do it? What about this other way?' And 'Oh, I didn't think of that.'\" He usually goes back and forth several times before it's right. A typical patch is one or two lines of code, with thirty or forty lines of new tests, and the agents, he says, \"are very good at writing that test code....\" \nAnd the public-domain promise, guarded for twenty-five years with signed affidavits in a fire-safe, now has a new chapter. \"We are operating under the assumption that agentic code is public domain,\" Hipp says. \"That's untested legal ground; that's what we're going with.\" His standard for the code itself is strict: \"You cannot tell which part is written by us and which part is written by the agents. If you can tell, then we have not done it right....\" \n\n\nIn the mornings he searches Twitter for \"SQLite,\" just to get a sense of what people are saying. He has told [his wife] Ginger that the current pace is unsustainable. But the reports are slowing, and they're getting stranger, which he takes as a good sign. \"Knock on wood,\" he says. Later in our conversation, he sounds more confident: \"Lately I'm beginning to think the lines will hold, and that we will be able to prevail against the onslaught. That's not completely settled, but it's looking hopeful.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 11:34",
+    "published_at": "2026-12-06T11:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+    "description": "The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market...",
+    "guid": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+    "date": "Dec 06, 2026 11:28",
+    "published_at": "2026-12-06T11:28:10Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
+    "link": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "description": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
+    "guid": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "date": "Dec 06, 2026 11:05",
+    "published_at": "2026-12-06T11:05:53Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Ultramarine 45 Is Out Based on Fedora Linux 45, Linux 7.3, and KDE Plasma 6.8",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369943",
+    "description": "Ultramarine 45 Linux distribution is now available for download based on Fedora Linux 45 and Linux kernel 7.3, and featuring the latest KDE Plasma 6.8 desktop environment.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369943",
+    "date": "Dec 06, 2026 10:29",
+    "published_at": "2026-12-06T10:29:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "TSMC 1.4nm A14 Node \u0026 AI Design Kit: Architecture and Timeline",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369938",
+    "description": "The announcement confirms that autonomous AI agents are entering the electronic design automation (EDA) loop directly. This shift targets a 33% reduction in design cycles for complex ASICs and modern AI accelerators.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369938",
+    "date": "Dec 06, 2026 09:06",
+    "published_at": "2026-12-06T09:06:34Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Five Die At Russian Nuclear Weapons Research Facility in a Gunpowder Explosion",
+    "link": "https://hardware.slashdot.org/story/26/12/06/0620204/five-die-at-russian-nuclear-weapons-research-facility-in-a-gunpowder-explosion?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "USA Today reports:\n\nAn explosion that killed five people at a nuclear weapons facility in Russia has been contained and does not appear to pose a risk to the general public or involve a radiation leak, the county's government and nuclear safety experts said on Dec. 4. The blast occurred at the All-Russian Scientific Research Institute of Experimental Physics in the town of Sarov in Russia's Nizhny Novgorod region. Five of the institute's employees at the facility died as a result of the Dec. 3 explosion, according to Russia's Ministry of Emergency Situations. \"Information regarding other potential casualties is being clarified,\" the ministry said in a statement. \"According to laboratory monitoring data, radiation levels are within the normal range and consistent with natural environmental levels.\" \n\nThe institute wrote in a post on social media that an \"abnormal situation\" had occurred after an \"accidental detonation of a gunpowder charge.\" Firefighters responded to the scene and promptly extinguished the blaze, which impacted a nonnuclear part of the facility, according to the post. Sarov has a population of just under 100,000, and the facility serves as Russia's main nuclear research and development site... The institute, which was founded in 1947, served as the site for the development of the Soviet Union's first atomic bomb, and has remained at the forefront of Russia's nuclear weapons research efforts... [Edwin Lyman, director of nuclear power safety at the Union of Concerned Scientists] said that the center is \"one of the premier, if not the premier, nuclear weapons development laboratories in Russia... It's comparable to Los Alamos in the United States.\" \n\n\"Andrei Sakharov once worked in the secret city,\" notes the Associated Press:\n\nThe Vienna-based IAEA told AP that according to information from its Russian counterpart, the incident occurred during \"experimental work involving nonnuclear explosives,\" and that the affected area was immediately isolated and \"the resulting fire was promptly contained and extinguished.\" The U.N. nuclear watchdog said Russia also said the \"event pertains to industrial safety and is entirely unrelated to any external influence or impact.\" \n\nBut the incident \"immediately triggered memories of previous disasters, accusations of a cover-up, and the question of whether the public is ever told the whole truth,\" writes Germany's international broadcaster DW.\n\n The Russian authorities were quick to give the all-clear. They announced that a powder charge had spontaneously detonated during planned works in a conventional ammunition manufacturing facility inside Russia's largest nuclear research center.... \n\nSarov maintains its status of what is known as a closed city. Access is heavily restricted, not only for foreigners. Even Russian citizens need special authorization to enter the city. This is why the accident has caused unease: It's impossible to know exactly what happened behind the fences of this high-security installation.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 08:34",
+    "published_at": "2026-12-06T08:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Parrot OS 7.5 Security-Focused Distro Released with Hyprland Edition",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369951",
+    "description": "Parrot OS 7.5 security-oriented distribution is now available for download with Limux kernel 7.2, new Hyprland edition, as well as new and updated tools.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369951",
+    "date": "Dec 06, 2026 07:39",
+    "published_at": "2026-12-06T07:39:27Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369956",
+    "description": "Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369956",
+    "date": "Dec 06, 2026 06:10",
+    "published_at": "2026-12-06T06:10:06Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+    "link": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\" \n\nSlashdot reader prisoninmate shares this article about the last Linux 5.x kernels reaching EOL — Linux kernel 5.10 and 5.15 — and looks back on their original release:\n\n\nThe Linux 5.10 LTS kernel branch was released six years ago with support for the ARMv8.5 memory tagging extension, the SM2 digital-signature algorithm, the ISO 15765-2:2016 CAN transport protocol, the IGMPv3/MLDv2 multicast protocol, and the Amazon Nitro enclaves. On the other hand, Linux kernel 5.15 LTS was released a little over five years ago with a new NTFS file system implementation from Paragon Software, an in-kernel SMB3 server called ksmbd, year 2038 fixes in the XFS file system, and the ability to migrate memory pages to persistent memory. \n\nBoth Linux 5.10 and Linux 5.15 kernel series were supported until December 2026, and, as of December 1st, 2026, they've been marked as EOL (End of Life) on the kernel.org website. Their last maintenance releases, Linux 5.10.276 and Linux 5.15.227, were also published December 1st... \n\nWith this, there are no more Linux 5.x kernels actively maintained at the moment of writing, and there are only four long-term supported (LTS) kernel branches, all in the 6.x series, including Linux 6.1 LTS, Linux 6.6 LTS, Linux 6.12 LTS, and Linux 6.18 LTS. \n\nThe article adds that hopefully, this means we're closer to the first LTS kernel in the Linux 7.x series...\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 05:34",
+    "published_at": "2026-12-06T05:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Arch-Based Omarchy 4.6 Adds Secure Boot, Fortnite, and Local AI Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369953",
+    "description": "Arch-based Omarchy 4.6 adds Fortnite support, switches to systemd-boot, and makes Google Chrome the default browser for new installations.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369953",
+    "date": "Dec 06, 2026 04:38",
+    "published_at": "2026-12-06T04:38:58Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Blacklisted Chinese AI Firm Trained Models Using Company Reliant On Nvidia Chips, Researchers Say",
+    "link": "https://slashdot.org/story/26/12/05/2227234/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CNN reports:\n\nA Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips, according to new research shared exclusively with CNN. The findings raise further questions about Nvidia's export-control practices following a torrid week on Capitol Hill for the company's CEO Jensen Huang. \n\nThe blacklisted firm, Zhipu, has played a key role in China's AI boom but is also increasingly under scrutiny from US officials for allegedly contributing to China's hacking capabilities. An investigation published last month by a China-focused committee in the US House of Representatives found that personnel associated with the Chinese military hacking unit have visited Zhipu's Beijing headquarters on multiple occasions. Zhipu's AI model is one of multiple models that are part of a hacking tool that, US officials suspect, has been used in spate of recent cyberattacks on federal agencies, including the CIA. \n\nThe new research, from intelligence firm Tesari, drew on Chinese business records to identify an extensive relationship between Zhipu and a Chinese cloud computing firm... In the prospectus for its initial public offering in Hong Kong in December 2025, Zhipu said it has not bought any Nvidia chips that are subject to US export controls since August 2023... Zhipu is also one of several Chinese AI firms that US federal agencies accused in September of committing \"industrial-scale\" theft of American AI firms' trade secrets. Anthropic has accused Zhipu of ripping off its Claude model. \"I don't see a legal pathway for someone like Zhipu to either use or hold American technology like the [Nvidia chips] that we're talking about,\" Brian Andersen, Tesari's chief intelligence officer, told CNN... \n\nThe research \"underscores why Congress must urgently pass export controls to protect our national security and extend our lead over China in the AI race,\" Rep. John Moolenaar, a Michigan Republican who chairs the China committee, told CNN. \"The CCP [Chinese Communist Party] should never be able to acquire our nation's best technologies and use them against us.\"\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 03:34",
+    "published_at": "2026-12-06T03:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "FreeBSD 15.2 Release Delayed Due To AI-Driven Security Advisories \u0026 Other Fixes",
+    "link": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+    "description": "FreeBSD 15.2-RC1 that released last week was expected to be the final test candidate before declaring FreeBSD 15.2-RELEASE on 8 December. But last minute security advisories and other fixes have now pushed back that release with FreeBSD 15.2-RC2 being issued today for another week worth of testing...",
+    "guid": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+    "date": "Dec 06, 2026 01:52",
+    "published_at": "2026-12-06T01:52:49Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Code.org: \"Learning To Code Was Never the End Goal\"",
+    "link": "https://news.slashdot.org/story/26/12/06/0144233/codeorg-learning-to-code-was-never-the-end-goal?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Maybe it's a sign of our times. Now operating using the registered trade name CodeAI, tech-backed nonprofit Code.org declares that \"Learning to code was never the end goal; preparing students for the digital world was.\" \n\nIn a new The State of Digital Fluency report, Code.org — sorry, CodeAI — reframes its 2012 assertion that \"Our goal is to expose all students to computer programming\". \n\nLong-time Slashdot theodp writes:\n\n\nCodeAI now argues: \"this foundation must now grow to keep pace... [T]his year's report reflects updated course definitions and criteria for student learning and academic rigor. It also outlines the goals and rationale for CodeAI's updated 10 Policies. Together, these changes illustrate a vision of education that prepares students not only to use emerging digital technologies, but to understand, direct, question, and create with them.\" \n\nCodeAI will be publicly grading each U.S. State on their progress in meeting the tech-backed nonprofit's policy goals. Each state will be assigned a Digital Fluency Index Score, \"a single number from 0 to 100 that measures each state's commitment to making the Digital Sciences (AI Science, Computer Science, and Data Science) foundational to K-12 education.\" Government officials (Governors, Legislators, or Dept. of Education officials), CodeAI notes, can boost their state's scores over others by 4 points by issuing a \"CSedWeek proclamation [CodeAI-provided sample] mentioning AI or Hour of AI\". The Hour of AI is CodeAI's flagship event. It kicks off Monday with OpenAI as \"Lead Partner\" and Microsoft and Northrop Grumman as \"Supporters.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 01:46",
+    "published_at": "2026-12-06T01:46:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "D7VK 2.5 Adds Glide Compatibility Mode To Fake A \"3dfx Voodoo 4 4500\" For Old Games",
+    "link": "https://www.phoronix.com/news/D7VK-2.5-Released",
+    "description": "D7VK, the open-source project forked from DXVK for providing Direct3D 7 / 6 /5 / 3 APIs implemented atop the Vulkan API continues to find new ways of enhancing old game support under Linux. D7VK back in its v2.3 release reported reaching maturity for its old graphics APIs atop Vulkan but continues to find new ways of enhancing the code...",
+    "guid": "https://www.phoronix.com/news/D7VK-2.5-Released",
+    "date": "Dec 06, 2026 01:36",
+    "published_at": "2026-12-06T01:36:18Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "This UK-based Company is Giving Us Hope for an Open Source GPS Watch for Builders",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369940",
+    "description": "GPS Watch company Una says people want to build their own software, and have put the watch's kernel, SDK, and hardware files on GitHub.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369940",
+    "date": "Dec 06, 2026 00:39",
+    "published_at": "2026-12-06T00:39:02Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Space Mirror Startup Faces Criticism Before Next Year's Launch, Including Fears It Could End Astronomy",
+    "link": "https://science.slashdot.org/story/26/12/05/2310255/space-mirror-startup-faces-criticism-before-next-years-launch-including-fears-it-could-end-astronomy?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "CNN revisits a startup's ongoing plans for an experimental satellite will be equipped with a large mirror \"roughly the size of a tennis court.\" The satellite (named Eärendil-1 ) is \"designed to catch the sun's light and beam it back toward our planet in a concentrated pillar.\"\n\nAfter sunset, Eärendil-1 could illuminate a 3.1-mile-wide (5-kilometer-wide) patch of Earth with ambient light as bright as four full moons, according to a peer-reviewed paper. The satellite is expected to launch in 2027 — despite safety and environmental concerns that are fueling a groundswell of resistance. Reflect Orbital, the California-based startup behind Eärendil-1, has said that if the technology works, it could pave the way for the company to launch tens of thousands of orbiting mirrors. The constellation of satellites could lend economic and social benefits, the company said, such as boosting power production on solar farms or providing illumination for nighttime events or search and rescue missions... \n\nBut backlash to the space mirror idea has been swift: A trove of more than 1,800 public comments — which dwarfs the number of responses a typical satellite application receives — raises questions about how such technologies could threaten life on Earth. Researchers interviewed by CNN also said that Reflect Orbital's space mirrors could cause flash blindness for airline pilots traveling through the beam, potentially damage the retinas of people who view the reflective satellites as they whisk by overhead, and decimate ground-based astronomy research that includes efforts to scour the sky for dangerous asteroids.... \n\nNo federal regulatory body has explicit authority to stop a satellite from operating based on potential risks to public health, safety or scientific research. That's one reason [Taylor Jordan, director of the US Office of Space Commerce], said ideas such as the space mirror haunt him... Reflect Orbital's space mirror proposal is perhaps the poster child for a new genre of experimentation in Earth orbit that could escalate rapidly, highlighting what critics say is a glaring regulatory gap... The test satellite on its own would not be bright enough to boost energy production at a solar farm. Even hundreds of satellites likely would not have a meaningful impact. That's why the company said it eventually intends to deploy a constellation of mirrored spacecraft, perhaps numbering around 50,000. Each satellite would also be equipped with a 54-by-54-meter mirror, which is roughly nine times the surface area of Eärendil-1's. \n\nThe article points out there's financial and technological hurdles to such a constellation. \n\nBut one astronomer told CNN that Reflect Orbital's plans would mean \"game over\" for Earth-based astronomy. \"There's no way to coexist with this.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 05, 2026 23:13",
+    "published_at": "2026-12-05T23:13:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  }
+]

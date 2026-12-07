@@ -1,5 +1,140 @@
 [
   {
+    "title": "Best Icon Sets for Linux in 2026: 10 Packs Worth Installing",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369975",
+    "description": "The default icons are fine. These 10 icon sets are better. Compare the best icon sets for Linux, see what each distro ships, and switch in minutes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369975",
+    "date": "Dec 07, 2026 05:12",
+    "published_at": "2026-12-07T05:12:05Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Purism’s next Linux phone gets a major CPU upgrade",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369969",
+    "description": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor. That’s changed. Purism now say the Librem 5 V2 will be powered by the SpacemiT K3. The K3 is a big upgrade over the K1, featuring a newer CPU architecture and full support for…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369969",
+    "date": "Dec 07, 2026 02:49",
+    "published_at": "2026-12-07T02:49:58Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+    "link": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "America's National Security Agency \"is weighing sweeping restrictions on AI-powered cryptography research by AI companies,\" reports Reuters, citing two people \"familiar with the matter\".\n\nThe potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity. As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said... \nIf the US government does attempt to require security clearances for AI-backed code-breaking work, it would represent the most stringent US restriction on cryptographic technology since the 1990s, when the American government tried and ultimately failed to impose controls on the use and export of many advanced encryption programs... Independent cybersecurity expert Christopher Soghoian said the NSA's effort is doomed to failure because foreign AI companies would freely carry out the research Americans could not... \"There is no way to maintain a monopoly over math....\" \n\nThe NSA's proposal under which AI cryptographic research advances would be routed through the agency also has caused disquiet, the sources said. Although the NSA plays an important role in protecting American networks, its espionage focus has historically led to worries that the agency would use its knowledge of cryptographic weaknesses to spy on others rather than fix or replace unsafe algorithms. \"The problem with the NSA is you never know whether it is the sword or the shield calling the shots,\" Soghoian said. \n\nThe article notes that Google, OpenAI, and Anthropic \"already have paused AI-powered cryptography research at the request of the NSA, the sources said.\"\n\n Google effectively brought its cryptography research to a standstill in November, the sources said. Anthropic has been in a holding pattern on such work since October, according to one of the sources. The NSA has shared its proposed rules with AI companies, the sources said... The pause has cost nearly two months at Anthropic, one of the sources said, noting that some estimates put the power and abilities of China's AI models at only 90 days behind their American counterparts... OpenAI and Anthropic issued a statement on Saturday that provided a hint of the tensions playing out behind the scenes. They noted that while they have put restrictions on both their internal and public-facing models to prevent them from finding new weaknesses in cryptography, that would not prevent other nations from racing ahead.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 07, 2026 02:23",
+    "published_at": "2026-12-07T02:23:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Solus Releases eopkg 6.0 Package Manager With Parallel Installation Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369970",
+    "description": "Solus’ native package manager, eopkg 6.0, gains parallel package processing, a redesigned CLI, and significant performance improvements.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369970",
+    "date": "Dec 07, 2026 01:19",
+    "published_at": "2026-12-07T01:19:39Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "How Will We Understand AI-Generated Math Proofs?",
+    "link": "https://science.slashdot.org/story/26/12/07/011201/how-will-we-understand-ai-generated-math-proofs?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "What happens now that the Riemann hypothesis has allegedly been proven by Claude and Anthropic mathematics researcher Levent Alpöge? Two academics writing in the Boston Review note that Alpöge's proof — or \"Claude's proof\"? — \"does not adopt any of the professional conventions of mathematical research papers.\"\n\nOn the contrary, it is written in a mathematical formalization language called Lean; it contains no narrative pointers to guide the reader through its strategy; it makes no references to the works of other mathematicians on which it depends; and it is massively bloated, running to seventeen million lines of code. Mathematicians have been warning, with increasing urgency, that AI will produce lengthy \"proofs\" of important results that not only generate no insight but that no human can even understand... [Mathematicians have called it everything from \"the defeat of human understanding\" to \"frankly completely outrageous.\"] \n\n[T]he mathematical content of the Alpöge/Claude proof is turning out to be less inaccessible to human understanding than might have been imagined. In the days since Alpöge's announcement, two efforts to break down the proof have been operating in parallel. Mathematicians, for their part, have worked to gain understanding of the proof's logic. (Mostly they are not reading and interpreting the Lean code directly — there's simply too much of it for that — but using AI agents to assist in parsing its meaning.) Its main strategy appears to hark back to ideas developed by Russian mathematician Pafnuty Chebyshev in the mid-nineteenth century, together with techniques used in OpenAI's October findings around a weaker claim known as the Quasi-Riemann Hypothesis... [T]he more that the proof is understood, the less it appears to represent \"alien math\" or a brand-new mathematical paradigm. Rather, it is beginning to resemble a virtuosic synthesis of different approaches that no human had ever managed to combine. \n\nMeanwhile, formal analysis of the Lean code has attempted to simplify and shorten the proof. An incipient community effort was swiftly superseded by Anthropic itself, one of whose researchers has released a paper bringing the proof down to 300,000 lines — still long, but on the same order of magnitude as formalizations of other theorems in number theory. \nThey note that Alpöge \"tried coaxing Claude into writing a human-readable paper but was too embarrassed by the 250,000-page result to publish it (though he later claimed, during an online diatribe, that this was \"a joke guys!\").\" \n\nSo \"On what basis, then, is Alpöge the proof's author...?\"\n\n [G]etting this result required a great degree of human ingenuity, as well as deep subject knowledge. As models improve, however, the ingenuity and learning required to coax the machine into generating remarkable outputs will decline dramatically... If mathematicians insist on giving prompters like Alpöge authorship, then, the only solid logic would seem to turn on responsibility: he is the one who bears blame if the proof should turn out to be false, and he is the one who owes the mathematical community, in its eïorts to digest the proof, an account of how it was created. This attitude is visible, for example, in the London Mathematical Society's rule that \"generative AI tools cannot be listed as an author as they are unable to be accountable for all aspects of the work.\" Authorship, here, risks being reduced to mere liability. \n\nBut they ultimately ask a provokative question. If our idea of \"authorship\" now \"has been shattered, why try to piece it back together? Why not just let it go?\"\n\n What if an era of proof abundance, in which bloated and messy proofs come cheap, were finally to lead to a revaluing of all the work that is left undone when an AI agent produces seventeen million lines of code — or for that matter, any major proof? The work, that is, of comprehending and articulating the pith and meaning of a mathematical argument within a community of human experts? No doubt, it will be difficult to justify such a community — the time, eïort, and resources needed to sustain it — to today's governments, university administrations, and publics, who generally disdain any form of knowledge not directly applicable to narrowly defined technical problems. But even if Masullo's [human-authored Riemann] work yields a complete proof, the old bundle that constituted mathematical authorship appears to be in its dying days. What faces us now is the opportunity to shape the post-authorship future — and not only in mathematics. \nWill we preserve and build, and society support, communities dedicated to human understanding?\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 07, 2026 01:03",
+    "published_at": "2026-12-07T01:03:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Kernel prepatch 7.4-rc6",
+    "link": "https://lwn.net/Articles/1111669/",
+    "description": "The 7.4-rc6 kernel prepatch is out for\ntesting.  Linus said that things are beginning to settle, and is\nencouraging maintainers to get their 7.5 pull requests ready early:\n\n\n\tPut another way: the next merge window will be a very leisurely one\n\tand I expect to drag my feet because I have family around and other\n\tthings to do. But that does *not* mean that pull requests could\n\tthen be late.\n\n\tQuite the reverse: I would want everybody else to get their pull\n\trequests lined up early, so that all the other maintainers can also\n\tgo into holiday food coma hibernation mode.\n\n\tLet's make the holiday season quiet and calm for everybody. Line\n\teverything up *before* xmas. Send me your pull request for 7.5, and\n\tthen just close up shop.\n",
+    "guid": "https://lwn.net/Articles/1111669/",
+    "date": "Dec 07, 2026 00:22",
+    "published_at": "2026-12-07T00:22:57Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Bombardier Business Jet Breaks the Sound Barrier, Earns Two Guinness Records",
+    "link": "https://tech.slashdot.org/story/26/12/06/2338245/bombardier-business-jet-breaks-the-sound-barrier-earns-two-guinness-records?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Long-time Slashdot reader schwit1 shared this article from Motor Biscuit:\n\nBusiness jets are typically built to cruise just shy of the speed of sound. Bombardier's Global 8000 went further. During certification flights, it pushed past Mach 1, and Guinness World Records has now recognized the feat.\n That recognition came as a pair of titles. Bombardier's announcement says the jet earned the titles of Fastest Civilian Aircraft and Fastest Civilian Aircraft Test Flight. The certificates were presented on December 3 at the company's US headquarters in Wichita, Kansas, in front of employees.\n\n The first title rests on the jet's top speed of Mach 0.95. That makes it the quickest business jet flying and the fastest civilian aircraft since Concorde. The speed comes with a range of 8,000 nautical miles, enough to link far-apart city pairs without a stop. According to autoevolution, two GE Passport engines power the jet.... The second record came from flight testing. During certification, a test aircraft flew alongside a NASA FA-18 chase plane and cleared Mach 1.02 on several occasions, with its highest reading at Mach 1.031.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 23:41",
+    "published_at": "2026-12-06T23:41:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+    "link": "https://www.phoronix.com/news/Linux-7.4-rc6",
+    "description": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the holidays...",
+    "guid": "https://www.phoronix.com/news/Linux-7.4-rc6",
+    "date": "Dec 06, 2026 23:19",
+    "published_at": "2026-12-06T23:19:44Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "9to5Linux Weekly Roundup: December 6th, 2026",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369972",
+    "description": "The 321st installment of the 9to5Linux Weekly Roundup is here for the week ending December 6th, 2026, keeping you updated on the most important developments in the Linux world.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369972",
+    "date": "Dec 06, 2026 22:21",
+    "published_at": "2026-12-06T22:21:57Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "America's Solar Power, Wind, and Renewables Beat Growth in Nuclear, Coal and Natural Gas Plants By 10X",
+    "link": "https://hardware.slashdot.org/story/26/12/06/2140257/americas-solar-power-wind-and-renewables-beat-growth-in-nuclear-coal-and-natural-gas-plants-by-10x?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "U.S. power generation from gas, nuclear, and coal combined \"expanded by just 9,561 GWh, roughly one-tenth of renewables',\" reports Electrek:\n\nUS electricity generation from renewables grew by nearly 11% in the first nine months of 2026 compared to the same period in 2025, bringing renewables' share of total US electricity generation to 27.6%, according to new US Energy Information Administration (EIA) data reviewed by the SUN DAY Campaign... [R]enewables and battery storage added more than 62.3 gigawatts (GW) of new generating capacity, over 20 times the net growth reported for fossil fuels and nuclear power.... The growth was led by utility-scale solar [\u003e1 megawatt (MW)] (up 19.5%), small-scale solar [\n\nElectricity produced by US coal facilities fell by 6.7%. \n\nTaken together, generation from all energy sources increased by 3.1%. Thus, the rate of growth in renewables was more than triple the national average. During the first three quarters of 2026, the combination of wind and solar, including small-scale solar, provided almost 21.0% of domestic electricity production, with solar accounting for nearly 10.5% and wind over 10.3%. Through the end of September, wind and solar combined produced 41.2% more electricity than US coal plants and 24.0% more than US nuclear reactors. During the first nine months of this year, the mix of all renewables, including biomass, accounted for 27.6% of total US electrical generation — up from 25.7% a year earlier... \n\nThe rapid growth of renewables over the past year is projected to accelerate in the coming year... Meanwhile, EIA projects no new nuclear generating capacity and a net decline of 1,980.5 MW in fossil fuel capacity.\n \n\nMeanwhile, a new three-year forecast from America's Federal Energy Regulatory Commission projects net new renewable energy capacity \"would be more than 10 times greater than that expected for fossil fuels and nuclear power,\" Electrek reports:\n\"In terms of both capacity additions and electrical generation, solar, wind, other renewables, and battery storage dominated energy growth in the first three quarters of 2026,\" noted the SUN DAY Campaign's executive director, Ken Bossong. \"That trend is not only expected to continue in the coming year and the two following years but to accelerate as the shares provided by fossil fuels and nuclear power decline.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 21:43",
+    "published_at": "2026-12-06T21:43:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Eight-channel coherent SDR receiver with 25MHz to 1.75GHz tuning range",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369973",
+    "description": "With eight independently tunable receiver channels and a frequency range of 25MHz to 1.75GHz, the Dragon Labs CR-8 is a software-defined radio designed for coherent RF processing. Now crowdfunding on Crowd Supply, the device provides 8MHz of bandwidth per channel, 12-bit sampling, and compatibility with Linux, Windows, and macOS. Originally developed as part of a…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369973",
+    "date": "Dec 06, 2026 20:53",
+    "published_at": "2026-12-06T20:53:54Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature",
+    "link": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+    "description": "Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems. For Linux 7.5, they are preparing to introduce a new coupling feature to USB4STREAM to help with setups where more than two systems are connected via USB4...",
+    "guid": "https://www.phoronix.com/news/USB4STREAM-Coupling",
+    "date": "Dec 06, 2026 20:32",
+    "published_at": "2026-12-06T20:32:27Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Slop Snaps?  One Publisher Uploaded Over 100 Titles to Canonical's Snap Store in One Month",
+    "link": "https://news.slashdot.org/story/26/12/06/205218/slop-snaps-one-publisher-uploaded-over-100-titles-to-canonicals-snap-store-in-one-month?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Last month over 400 new titles from one account appeared in Canonical's Snap Store, the blog OMG Ubuntu reported:\n\nIn a typical month, the snap store sees between 15-30 new app uploads (not updates) a day, based on a quick eyeball and fudged calculation of figures from the 'new' graph on Alan Pope's SnapUpdates site. But since the 13 November, the figure has crept into the hundreds, driven by uploads from just 4 publisher accounts... Nothing appears malicious about these apps or games. They span everything from PDF editors and network packet inspection tools to remakes of arcade games like Pac-Man. I installed a few to check them out, and they do do what they claim to do (and no; a silent background crypto-miner didn't appear). \n\nThe apps were delisted a week after that article ran. But now over 100 of them are creeping back under a bunch of generic-sounding publisher names.\"\n\nThey share the same template UI and name-dropping store descriptions, and most include a prominent donation banner that links to the same account as November's batch... Now uploaded across eight publisher accounts whose names read with the whispered echo of \"...but make them sound plausible, yeah\" being asked of an AI chatbot. [\"Pinecrest Digital, Harborline Apps, Clearwater Systems, Bluecreek Forge....\"] \n\n[T]hese are real, working apps that, from the ones I've tested, are functional (if not especially elegant — not all humans are good at UX design, never mind AI tools)... But one developer dominating the search results with so much samey-software makes real apps harder to find and, crucially, makes the store look short on options. Canonical has to care about that because the store's reputation is already middling (whether deserved or not is besides the point as it's not held in high regard). \n\nCanonical has published a total of just 235 snaps...\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 06, 2026 20:07",
+    "published_at": "2026-12-06T20:07:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
     "title": "PeaZip 11.5 File Archiver Adds More Encryption Options, Security Improvements",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=369941",
     "description": "PeaZip 11.5 expands encryption and key derivation options, improves archive extraction security, updates compression backends, and enhances file management.",
@@ -33,7 +168,7 @@
   {
     "title": "Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert",
     "link": "https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader shares a news report from Thursday about a September incident in Colorado:\n\n\nA Gunnison police officer followed a mother and two teenagers through town after a false Flock license plate camera alert, kept following when dispatch found no record of a stolen car, and stopped them with his gun drawn, according to a police report and body camera video obtained by 9NEWS... \n\nKimberly Yadon was driving her 15-year-old daughter, Ayana Yadon-Smith, and her daughter's friend, a 15-year-old boy, home from a homecoming night bonfire. Gunnison Officer Chester Morris wrote in his incident report that a Flock camera alerted his work phone to a stolen vehicle. The plate on the alert differed from Yadon's by one character, according to the report. Morris wrote that the image was blurry because it was dark and that the third character looked like a K to him, which matched the car he saw. Morris wrote that he asked dispatch to run the plate. It came back with no record of a stolen car. He asked dispatch to try again with the letter O in place of a zero. Dispatch again found no record of a stolen car. \n\nBut Morris kept following the car east on U.S. 50, with two sheriff's deputies behind him, and decided to conduct a felony traffic stop. Yadon pulled off into a ditch, terrified. \n\nSoon the officer realized he'd made a mistake and apologized, according to the article. (And as the car drove away, \"dispatch advised him that the stolen plate came back to a trailer\" rather than to a car.) But one of the 15-year-olds says \"I'm terrified every time I see a cop now.\" And the pulled-over driver says \"I don't think they should have been so reliant on Flock cameras...\" \n\nJust weeks earlier police in Wisconsin gad pulled over an innocent woman in Chicago twice due to a mistaken Flock alert, according to local news reports, and the second time put her and her daughter in handcuffs. \n\n\nIronically, the Colorado incident happened after County Commissioners had already approved ending the city's contract with Flock 15 days earlier, according to the article. And three days after the stop, the police and sheriffs \"stopped responding to Flock alerts, according to a City of Gunnison news release.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "description": "An anonymous reader shares a news report from Thursday about a September incident in Colorado:\n\n\nA Gunnison police officer followed a mother and two teenagers through town after a false Flock license plate camera alert, kept following when dispatch found no record of a stolen car, and stopped them with his gun drawn, according to a police report and body camera video obtained by 9NEWS... \n\nKimberly Yadon was driving her 15-year-old daughter, Ayana Yadon-Smith, and her daughter's friend, a 15-year-old boy, home from a homecoming night bonfire. Gunnison Officer Chester Morris wrote in his incident report that a Flock camera alerted his work phone to a stolen vehicle. The plate on the alert differed from Yadon's by one character, according to the report. Morris wrote that the image was blurry because it was dark and that the third character looked like a K to him, which matched the car he saw. Morris wrote that he asked dispatch to run the plate. It came back with no record of a stolen car. He asked dispatch to try again with the letter O in place of a zero. Dispatch again found no record of a stolen car. \n\nBut Morris kept following the car east on U.S. 50, with two sheriff's deputies behind him, and decided to conduct a felony traffic stop. Yadon pulled off into a ditch, terrified. \n\nSoon the officer realized he'd made a mistake and apologized, according to the article. (And as the car drove away, \"dispatch advised him that the stolen plate came back to a trailer\" rather than to a car.) But one of the 15-year-olds says \"I'm terrified every time I see a cop now.\" And the pulled-over driver says \"I don't think they should have been so reliant on Flock cameras...\" \n\nJust weeks earlier police in Wisconsin gad pulled over an innocent woman in Milwaukee twice due to a mistaken Flock alert, according to local news reports, and the second time put her and her daughter in handcuffs. \n\n\nIronically, the Colorado incident happened after County Commissioners had already approved ending the city's contract with Flock 15 days earlier, according to the article. And three days after the stop, the police and sheriffs \"stopped responding to Flock alerts, according to a City of Gunnison news release.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
     "guid": "",
     "date": "Dec 06, 2026 16:34",
     "published_at": "2026-12-06T16:34:00Z",
@@ -81,6 +216,16 @@
     "published_at": "2026-12-06T15:09:49Z",
     "source": "lwn.net",
     "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Opinion: Why So Many Open-Source Projects Burn Out",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369955",
+    "description": "The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369955",
+    "date": "Dec 06, 2026 14:54",
+    "published_at": "2026-12-06T14:54:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
   },
   {
     "title": "Elecrow PiTower Gen 2 Gives Your Raspberry Pi 5 a Mini PC Makeover",
@@ -207,6 +352,16 @@
     "source_url": "https://lxer.com/"
   },
   {
+    "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369956",
+    "description": "Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369956",
+    "date": "Dec 06, 2026 06:10",
+    "published_at": "2026-12-06T06:10:06Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
     "link": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\" \n\nSlashdot reader prisoninmate shares this article about the last Linux 5.x kernels reaching EOL — Linux kernel 5.10 and 5.15 — and looks back on their original release:\n\n\nThe Linux 5.10 LTS kernel branch was released six years ago with support for the ARMv8.5 memory tagging extension, the SM2 digital-signature algorithm, the ISO 15765-2:2016 CAN transport protocol, the IGMPv3/MLDv2 multicast protocol, and the Amazon Nitro enclaves. On the other hand, Linux kernel 5.15 LTS was released a little over five years ago with a new NTFS file system implementation from Paragon Software, an in-kernel SMB3 server called ksmbd, year 2038 fixes in the XFS file system, and the ability to migrate memory pages to persistent memory. \n\nBoth Linux 5.10 and Linux 5.15 kernel series were supported until December 2026, and, as of December 1st, 2026, they've been marked as EOL (End of Life) on the kernel.org website. Their last maintenance releases, Linux 5.10.276 and Linux 5.15.227, were also published December 1st... \n\nWith this, there are no more Linux 5.x kernels actively maintained at the moment of writing, and there are only four long-term supported (LTS) kernel branches, all in the 6.x series, including Linux 6.1 LTS, Linux 6.6 LTS, Linux 6.12 LTS, and Linux 6.18 LTS. \n\nThe article adds that hopefully, this means we're closer to the first LTS kernel in the Linux 7.x series...\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -280,16 +435,6 @@
     "source_url": "https://lxer.com/"
   },
   {
-    "title": "Wireshark 5.0 connects packets to the processes behind them",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369935",
-    "description": "For nearly 30 years, the open source Wireshark application (originally known as Ethereal) has been the go-to tool for network packet analysis. Packet analysis shows network engineers what crossed the wire. Identifying the program that sent or received a given packet has typically been a separate job. With the Wireshark 5.0 update, the technology goes deeper than just the packets, connecting to the processes that drive them.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369935",
-    "date": "Dec 05, 2026 23:33",
-    "published_at": "2026-12-05T23:33:56Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "Space Mirror Startup Faces Criticism Before Next Year's Launch, Including Fears It Could End Astronomy",
     "link": "https://science.slashdot.org/story/26/12/05/2310255/space-mirror-startup-faces-criticism-before-next-years-launch-including-fears-it-could-end-astronomy?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "CNN revisits a startup's ongoing plans for an experimental satellite will be equipped with a large mirror \"roughly the size of a tennis court.\" The satellite (named Eärendil-1 ) is \"designed to catch the sun's light and beam it back toward our planet in a concentrated pillar.\"\n\nAfter sunset, Eärendil-1 could illuminate a 3.1-mile-wide (5-kilometer-wide) patch of Earth with ambient light as bright as four full moons, according to a peer-reviewed paper. The satellite is expected to launch in 2027 — despite safety and environmental concerns that are fueling a groundswell of resistance. Reflect Orbital, the California-based startup behind Eärendil-1, has said that if the technology works, it could pave the way for the company to launch tens of thousands of orbiting mirrors. The constellation of satellites could lend economic and social benefits, the company said, such as boosting power production on solar farms or providing illumination for nighttime events or search and rescue missions... \n\nBut backlash to the space mirror idea has been swift: A trove of more than 1,800 public comments — which dwarfs the number of responses a typical satellite application receives — raises questions about how such technologies could threaten life on Earth. Researchers interviewed by CNN also said that Reflect Orbital's space mirrors could cause flash blindness for airline pilots traveling through the beam, potentially damage the retinas of people who view the reflective satellites as they whisk by overhead, and decimate ground-based astronomy research that includes efforts to scour the sky for dangerous asteroids.... \n\nNo federal regulatory body has explicit authority to stop a satellite from operating based on potential risks to public health, safety or scientific research. That's one reason [Taylor Jordan, director of the US Office of Space Commerce], said ideas such as the space mirror haunt him... Reflect Orbital's space mirror proposal is perhaps the poster child for a new genre of experimentation in Earth orbit that could escalate rapidly, highlighting what critics say is a glaring regulatory gap... The test satellite on its own would not be bright enough to boost energy production at a solar farm. Even hundreds of satellites likely would not have a meaningful impact. That's why the company said it eventually intends to deploy a constellation of mirrored spacecraft, perhaps numbering around 50,000. Each satellite would also be equipped with a 54-by-54-meter mirror, which is roughly nine times the surface area of Eärendil-1's. \n\nThe article points out there's financial and technological hurdles to such a constellation. \n\nBut one astronomer told CNN that Reflect Orbital's plans would mean \"game over\" for Earth-based astronomy. \"There's no way to coexist with this.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -299,141 +444,5 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "KDE Plasma 6.9 Makes System Tray Icons Rearrangeable",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369946",
-    "description": "KDE Plasma 6.9 adds rearrangeable system tray icons, custom sticky note colors, and improved Wayland session restoration.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369946",
-    "date": "Dec 05, 2026 22:19",
-    "published_at": "2026-12-05T22:19:47Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed",
-    "link": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "The blog Political Wire spotted what may be the key moment in Jensen Huang's testimony Thursday:\nStephen Witt, author of one of the best books on Nvidia, writes in the New York Times: \"I learned that Mr. Huang is not easy to rattle. But there was a moment in the hearing when I saw his facade break — a moment when his face had a look I've never seen before. That was when Senator Chris Van Hollen of Maryland asked Mr. Huang about the specific timing of his affair with Alice Huang, the former executive of Megaspeed whom U.S. officials believe was a Chinese intelligence asset. When asked this question, Mr. Huang appeared surprised by his own behavior. It was as if his operating system froze. \n\"Then he revealed something stunning: His affair with Ms. Huang had lasted into 2026. This means the relationship went on after her passport had been seized by Singaporean authorities, after her company had been placed on Nvidia's no-sell list, and after Mr. Huang had been informed of a Commerce Department investigation into Megaspeed.... [W]hat is shocking is how that affair continued long after it was obvious to anyone with a brain that Megaspeed was potentially diverting the most advanced A.I. chips into China.\" \n\nIt's almost like he wasn't seriously trying to stop Nvidia's chips from reaching China, one Senator seemed to suggest, questioning Jensen Huang's assertion that he just didn't know Megaspeed was on Nvidia's no-sell list \"until some time later\". Arizona Senator Ruben Gallego pointed out Nvidia blacklisted Alice Huang's company in mid-2025 — while Nvidia's CEO still continued his affair for about six months more. \"At no point did you, I don't know, roll over and say, like, 'Hey, we just banned your company from buying chips. What's going on there?'\" \n\nAnd \"After their affair was over, Jensen Huang said Alice Huang pitched herself for a job at Nvidia,\" the BBC reports:\n\nDuring his closed-door testimony, Tim Teter, Ndivia's top lawyer, said, according to Rep Meeks, that Alice Huang had sought a job doing government relations with China on Nvidia's behalf. Teter said he advised Huang not to hire her. \n\nAlice's interest in a job (just seven months ago) was discussed again this week. Besides Thursday's public questioning of Nvidia's Jensen Huang there was Tuesday's 12-hour closed-door hearing with two House committees. Friday their 253-page transcript was finally released, reports CNBC. In the new transcript Jensen Huang describes meeting Alice Huang in China after President Trump invited him to fly with him to Beijing on Air Force One in May. (This was a few months after Jensen's affair had ended earlier this year, after it began in the second half of 2024):\n\nHe testified that Alice Huang had recently returned to China and was \"considering new opportunities,\" and she asked Nvidia sales staff if she could see him in Beijing. His team brought her to visit him at the Mandarin Oriental hotel. \"We had a short celebration, if you will,\" Huang said, for \"a new phase of her life as she thought about new opportunities.\" One thing they discussed, he said, was how Nvidia promotes itself in China. There were \"ideas related to how Nvidia could do a better job presenting our company to the overall Chinese market,\" he said... \n\n[Earlier in his testimony] Huang was pushed to pin down exactly how many times he had sex with Alice Huang, but failed to give a concrete number, saying he recalled \"three or four\" instances. He said one instance occurred in Beijing and another in Shanghai, and that he believed their last physical encounter was in 2025. [A Congressman pointed out all of China's major hotels are controlled by China's civilian intelligence and security service and its law enforcement agency.] Huang said his correspondence with Alice Huang would be \"weeks apart\" — primarily via text or phone — and that he doesn't communicate with her at all today. \n\nAnother surreal moment in Thursday's hearing was when North Dakota Senator Kevin Cramer discussed Jensen's affair with Alice Huang, saying he'd give them \"the benefit of a doubt that the two of you were crazy in love\". Jensen interrupted to say \"We were not in love, sir.\" (In Tuesday's closed-door hearing, Jensen was asked specifically how it started. \"Was it at a later point she began — you know, things evolved from a business relationship to something else?\" And Jensen remembered that, \"I made the first move.\") \n\nBut if questions touched on Nvidia's possible laxity on export controls, Jensen Huang's answers veered toward a possibly more legally defensible statement, \"I don't recall.\" \n\n\"During his testimony on Tuesday, Huang told the House lawmakers 'I do not recall' nearly 140 times, and 'I don't know,' more than 120 times,\" reports CNBC. (At one point a frustrated Congressman sarcastically asked Jensen Huang \"Do you have a memory disorder?!\") But whether or not he truly doesn't \"recall\" is being challenged by at least one Nvidia insider, reports CNN:\n\nHouse Foreign Affairs Chairman Brian Mast and House China Select Committee Chairman John Moolenaar emerged from Wednesday's interview with Teter, which lasted more than nine hours, saying that his answers \"absolutely\" contradicted Huang's claims not to have knowledge of certain events. \"There are a number of places where I think it's very clear the answer of 'I don't know' or 'I don't recall' should not have been the answer for the CEO of the company,\" Mast said... \n\n[Massachusetts Senator Elizabeth] Warren reached a darker conclusion, telling CBS News on Thursday: \"I think he's lying because he thinks that's how he and Nvidia are going to wiggle off the hook.\" \n\nCNN reported Friday that Jensen Huang's position \"might already be untenable on national security grounds alone.\"\n\n CNN reported after the hearing that Huang had held a highly restricted US national security clearance, which allows access to highly classified information about the US nuclear program, from 2019 until earlier this year. This puts his affair with an alleged Chinese Ministry of State Security asset into a whole new light. \n\nIf Trump didn't create the Nvidia mess, he made it worse. Had the president not strong-armed the CEO back into his job — partly, in his own words to boost stock markets, which he sees as a barometer of his success — Thursday's damage might have been contained. But now, every evasive comment by Huang and each revelation that portrays him as a glaring national security risk will reflect back on the commander in chief's blasé insistence that he was irreplaceable and there was no national security problem.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 21:00",
-    "published_at": "2026-12-05T21:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver",
-    "link": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
-    "description": "Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware. This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the driver down. In a surprising twist, the open-source Vino driver is now back up albeit with some code redacted while attempting to challenge Synaptics claims over patent infringement...",
-    "guid": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
-    "date": "Dec 05, 2026 20:36",
-    "published_at": "2026-12-05T20:36:28Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "America May Need Years to Regain Measles Elimination, Says CDC Director",
-    "link": "https://science.slashdot.org/story/26/12/05/0350207/america-may-need-years-to-regain-measles-elimination-says-cdc-director?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Restoring America's measles-elimination status, \"will be costly and is likely to take years,\" writes the Washington Post, citing remarks from the head of America's Centers for Disease Control and Prevent:\n\n[CDC Director Erica Schwartz] said that she plans to publicly outline a strategy by early January for restoring the country's measles-elimination status... The United States formally lost its status last month as a country that had eliminated domestic transmission of the highly contagious virus, a reversal of a landmark public health achievement secured 26 years ago that reflects the widening outbreaks among unvaccinated communities and growing gaps in childhood immunization.... Schwartz said the five-part plan would emphasize earlier case detection, deeper engagement with high-risk communities, strengthening the public health workforce, increasing immunity through vaccination and working with global partners to curb imported cases. \n\n\n\nShe said the United States was unlikely to regain the designation in 2027 and that 2028 would also be difficult. Other countries that have lost elimination status have typically taken three to seven years to regain it, she said, although the United States has stronger public health infrastructure than many of them. \"We're going to try to do it as quickly as we can,\" Schwartz said. \nShe said states, local health departments, tribes and territories would be central to the effort... \"The community engagement is going to be very critical because we need to be able to go to trusted members of the community, to have conversations with these closely knit communities to say, 'Here is why the vaccine is so critically important to protect you, your families, your community.'\" These high-risk communities are also very fertile, Schwartz said. \"They are growing in leaps and bounds, and they're not immunizing themselves or their children. So we need to be working with these trusted agents to talk to these community members.\" \n\nReuters reports that the CDC director \"said it was unlikely the US would regain its status next year, adding that restoring it by 2028 would be a 'stretch'...\"\n\n\"I've been clear to my leadership team that it is an all-out effort to ensure to the American public that we are going to receive our measles elimination status,\" Schwartz said at an event with the Center for Strategic and International Studies, a Washington-based think tank. \"It's not a matter of if, it's just a matter of when....\" \nWhile noting that it typically takes other countries three to seven years to regain a measles elimination designation, Schwartz said the US has resources and infrastructure to meet the goal on a faster timeline.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 20:00",
-    "published_at": "2026-12-05T20:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Opinion: Why So Many Open-Source Projects Burn Out",
-    "link": "https://www.phoronix.com/news/Open-Source-Burn-Out",
-    "description": "The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects...",
-    "guid": "https://www.phoronix.com/news/Open-Source-Burn-Out",
-    "date": "Dec 05, 2026 19:10",
-    "published_at": "2026-12-05T19:10:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "China May Have Tested a New Space Weapon in Orbit, Continuing Militarization of Space",
-    "link": "https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "âoeChina used a space-based weapon to intercept a missile launched from the surface,\" reports the New York Times, \"in what was Beijingâ(TM)s first use of such a munition, a top U.S. military officer said on Saturday.â \n\nReuters also reported \"China in recent weeks tested a space weapon in Earth's orbit that alarmed US officials,\" citing four people familiar with the matter. \n\n\"The test adds to long-standing concerns among military leaders about the militarization of space as the US, China and Russia develop weapons capable of disabling or destroying satellites...\"\n\nThe test, which has not been previously reported, took place in late October in low-Earth orbit, a few hundred kilometers above the planet, the people said. One of the people said the capability was part of a kinetic weapon system capable of attacking another satellite with a missile or physical projectile. China launched the weapon into orbit several months ago, two of the people said, without providing a specific date. The October test did not create a debris field that would endanger other spacecraft, according to two of the people... \n\nA Pentagon official confirmed the department was aware of China's space weapon test. \"This event demonstrates that space is broadly recognized and treated as a warfighting domain and emphasizes that China is actively developing weapons capabilities that threaten U.S. national security interests,\" the official said, adding that the US also has weapons in space... China's test is the latest in a series of military maneuvers in space that have alarmed Western governments. Beijing has deployed space planes capable of releasing objects in orbit and spacecraft that have latched onto other Chinese satellites and moved them into different orbits. \n\nIn September, US Air Force Secretary Troy Meink disclosed for the first time that the US operates weapons in space, acknowledging \"on-orbit space control weapons capable of defending the Joint Force against hostile adversary action.\" Russia's moves have also raised US and NATO officials' concerns. In October, a Russian military satellite approached a commercial satellite operated by ICEYE US in a maneuver that analysts said could have been a rehearsal for an attack. Russia's defense ministry did not respond to a request for comment after that incident. \n\nLast week, NATO officials raised alarms over German media reports that Russia was preparing to launch a nuclear-armed satellite, a weapon US officials have previously said could threaten entire satellite networks such as SpaceX's Starlink. Russia has not commented on those reports.\n\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 19:00",
-    "published_at": "2026-12-05T19:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Hottest November Follows Hottest October, with Two Weeks 2C Above Preindustrial Levels",
-    "link": "https://news.slashdot.org/story/26/12/05/0429221/hottest-november-follows-hottest-october-with-two-weeks-2c-above-preindustrial-levels?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "The world experienced six consecutive days of temperatures 2C warmer than preindustrial levels last week. But it was much worse than that, reports Scientific American:\n\n\n\n\"November 2026 didn't just break the record; it shattered it,\" says climate scientist Zeke Hausfather, who tracks global temperature data for his newsletter The Climate Brink. \"At 2.05 C above preindustrial levels, it beat the previous warmest month by 0.27 C.\" That's the biggest margin in the data record collected by the European Union's Copernicus Climate Change Service (C3S); that record dates back to 1940. The grim milestone has arrived days after the planet saw its single hottest day above preindustrial levels: November 28 reached a whopping 2.3 degrees C (about 4.14 degrees F) above historical levels, a greater anomaly than any other day, according to C3S's dataset. In fact, about half of November's days exceeded two degrees C above preindustrial levels. [And October was also the hottest October ever recorded.] \nThe blistering weather comes courtesy of climate change and is exacerbated by a particularly strong El Niño — a climate event that causes abnormally high ocean temperatures in the equatorial Pacific — which has supercharged air temperatures globally, experts say. This El Niño is among the strongest on record, on top of \"a warming trend that is now happening roughly twice as fast as it did in the late 20th century,\" Hausfather says. \"And we may not have seen the worst of it yet since global temperatures tend to lag the tropical Pacific by about three months.\"\n \n\nIn fact before this year, the world had recorded just five days above that threshold, Hausfather told Wired \n\n\"What's much more worrying is how hot it's been since 2023,\" adds Andrew Dessler, a professor of atmospheric science at Texas A\u0026M University. \"The longer this goes on, the more it seems something fundamentally has changed in our climate system.\"\nHausfather points out the first time the world experienced a month with temperatures 1 degree Celsius hotter than preindustrial levels was 1990; it took more than two decades for the world to consistently be above that mark year after year. In 2015, the global monthly average passed 1.5 degrees Celsius for the first time, and models project it will become the annual norm in 2026 to 2027 — much less time than needed for the first milestone. This accelerated rate of warming is something climate models have failed to fully capture. An analysis run by Dessler shows that this month's 2 degrees Celsius anomaly occurred eight years sooner than what 45 climate models projected under a mild-to-moderate warming scenario. \nStill, Hausfather says that he's confident that \"the long-term rate of warming is still very much in line with model expectations.\" The best available projections indicate the world will regularly surpass the 2 degree Celsius mark closer to 2050... In addition to the unprecedented El Niño, a reduction in reflective particles in the atmosphere and other changing feedbacks in the climate system may be playing a role in November's startling record. \"I don't think we are able to disentangle those sort of factors quite yet,\" Hausfather says. \nOne thing is for sure: The heat won't stop soon. The Super El Niño is forecast to strengthen further in the coming months, meaning the world is likely in for at least another month above 2 degrees Celsius.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 18:00",
-    "published_at": "2026-12-05T18:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Omarchy 4.6 Released WIth More AI Integration, New Apps \u0026 Gaming Optimizations",
-    "link": "https://www.phoronix.com/news/Omarchy-4.6",
-    "description": "Omarchy 4.6 stable released today as the newest release of this Arch Linux distribution focused on local AI integration and a performant, modern experience from AI development to gaming...",
-    "guid": "https://www.phoronix.com/news/Omarchy-4.6",
-    "date": "Dec 05, 2026 17:57",
-    "published_at": "2026-12-05T17:57:21Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Nvidia Sent Drafts of America's Export Control Rules to Chinese Companies for Review",
-    "link": "https://news.slashdot.org/story/26/12/05/0951207/nvidia-sent-drafts-of-americas-export-control-rules-to-chinese-companies-for-review?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Nvidia may not be the only problem, reports Axios:\nAccording to this extraordinary GOP summary of [Nvidia general counsel Tim] Teter's testimony, the [U.S.] Commerce Department's top export-control official, Jeffrey Kessler, sent Nvidia a draft of the rules that would govern sales of its powerful H200 chips to China. Teter circulated the proposed conditions among Chinese companies, collected their edits and, at Kessler's request, presented their positions on a U.S. government interagency call. \n\nThink about that: Chinese tech giants were helping craft the very safeguards intended to protect America from China. \nHere's what Republicans fear, and some even suspect: The Trump administration knew American chips were being used to strengthen China's military and intelligence capabilities — and Commerce Department officials were impeding efforts to stop the flow. Trump's own Treasury secretary, Scott Bessent, publicly blamed the Commerce Department last month for delaying restrictions on Megaspeed that four other agencies had supported for months. \nMaybe that's why Jensen Huang is quick to say \"Nvidia has complied with export control laws\" when questioned about the larger issue of whether their chips were being diverted into China. In Friday's newly-released Committee transcript, Jensen even insisted one dubious statement — that he hadn't seen evidence of Nvidia's chips being diverted to China — was addressing a much more limited question: Is Nvidia responsible for chip diversion into China? \"And I will state emphatically, Nvidia has complied with export control laws.\" \n\nWith more on the story, CBS News reported Friday that the U.S. Commerce Department \"impeded probes into Nvidia chip smuggling, insiders say:\n\nU.S. Commerce Department investigators looking into suspicious Nvidia chip exports last year grew so frustrated by interference from [Commerce] Secretary Howard Lutnick and others that they began channeling probes to the FBI, multiple sources told CBS News. Investigations involving export control violations are typically the domain of Commerce Department investigators. But dozens of those probes involving alleged transfers of Nvidia chips to China ground virtually to a halt last year, according to four individuals familiar with the department's enforcement arm. \"Cases died inside Commerce,\" said one former official, who described a chilled atmosphere around anything that touched Nvidia. \"We were not empowered to pursue the enforcement of the law to its fullest extent.\" \nA spokesman for Lutnick told CBS News that any allegations he interfered in cases are \"completely false....\" \n\nBoth Lutnick and his deputy, Undersecretary Jeffrey Kessler, who is in charge of [the Commerce Department's enforcement arm] BIS, regularly stymied officers' examination of foreign entities that investigators suspected of selling chips to China, the sources claimed. \"There were 50 or 60 investigations\" involving Nvidia chips and third-party companies, said a source familiar with the department, who did not want to be identified for fear of retaliation, adding that the cases were \"macheted down\" following repeated meetings with Nvidia executives, including chief counsel Tim Teter and CEO Jensen Huang. One source told CBS News that Teter and Kessler spoke multiple times a day. \nA spokesperson for Nvidia did not respond to requests for comment Thursday... \n\nCBS News previously reported that there were no companies added to a trade blacklist at Lutnick's Commerce Department in 18 months, the longest gap in over a decade, sources told CBS News. That ended last month when the Commerce Department, under pressure from lawmakers following the revelation of Huang's affair, announced it had blacklisted Megaspeed. \n\nPresident Trump and Commerce Secretary Lutnick were described by Jensen Huang as \"my two primary contacts\" in the new transcript released Friday. But during Thursday's hearing, Nvidia's Jensen Huang seemed to evade the issue of possible special favors from the White House during questioning from Georgia Senator Raphael Warnock:\n\n\nSenator Warnock: Did your company donate $25 million to build the ballroom? \n\nJensen Huang: We donated $25 million, not for President Trump's ballroom, for the United States' ballroom, because we believe it's such a beautiful symbol — the White House is such a beautiful symbol of the United States... \n\nSenator Warnock: I have limited time... \n\nJensen Huang: ... and it was our honor to help upgrade the White House for the American people...\n \n\nCNBC reported Friday that traders on prediction market platforms see nearly a 50% chance Jensen Huang won't be Nvidia's CEO by the end of 2027. (Kalshi: 48%, Polymarket: 46%)\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 17:00",
-    "published_at": "2026-12-05T17:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
-    "link": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Longtime Slashdot reader schwit1 shares a report from CNBC: Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, where it began producing the country's most advanced chips for artificial intelligence in 2024. \"The American workers who are building this engineering marvel will change the entire world,\" President Donald Trump said from the stage Friday. The Arizona campus is expected to create 18,000 direct jobs, with another 20,000 jobs supported indirectly in the region, TSMC CEO C.C. Wei said Friday. [...]\n \nTSMC is the world's leading manufacturer of the most advanced chips that power AI and all the world's electronics. Only two other companies in the world, Samsung\n and Intel, make chips at the leading edge, but TSMC makes more than 90% of them. It currently makes nearly all of its most advanced 2nm chips in Taiwan, but that is poised to change with the third fab in Arizona that broke ground last year. \"Less than 2% of chips that we use in America, those cutting-edge chips, were made in America,\" said U.S. Commerce Secretary Howard Lutnick. \"And now we are building, going to 40, and then 50% of our demand will be built right here in America, protecting us.\"\n \n[...] The Taiwanese chip giant first announced the Arizona project in 2020, and broke ground the next year on the first of four fabrication plants now on the site. The site has grown from an initial $12 billion investment to more than $265 billion over the past six years, and the fourth fab broke ground in March. The site will also include at least two fabs for advanced packaging, the next step after the chips are manufactured, in which they are connected together so they can communicate to each other and the broader system where they're deployed. TSMC currently does all of its advanced packaging in Asia, forcing chips to make a trip to Taiwan even when they're manufactured in Arizona. Packaging has become another bottleneck in the chip manufacturing process, creating a window for top packaging rival Intel to gain customers. Speakers at the groundbreaking ceremony included President Trump, Commerce Secretary Howard Lutnick, TSMC's Wei, former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon. A recording of the ceremony is available on YouTube.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 05, 2026 16:00",
-    "published_at": "2026-12-05T16:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers",
-    "link": "https://www.phoronix.com/news/Wine-Staging-12.0-RC1",
-    "description": "Following yesterday's release of Wine 12.0-RC1, Wine-Staging 12.0-RC1 is now available for this experimental flavor of Wine that carries various extra experimental/testing patches...",
-    "guid": "https://www.phoronix.com/news/Wine-Staging-12.0-RC1",
-    "date": "Dec 05, 2026 15:45",
-    "published_at": "2026-12-05T15:45:21Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "AMD Readies More GFX13/RDNA5 Enablement For Linux 7.5, Other Display Updates",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU",
-    "description": "On Friday AMD submitted their last planned batch of feature patches for the AMDGPU kernel graphics driver and AMDKFD kernel compute driver ahead of the upcoming Linux 7.5 merge window. AMD RDNA5 / GFX13 enablement remains one of the main themes for AMDGPU in Linux 7.5 along with various display improvements and fixes...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Last-AMDGPU",
-    "date": "Dec 05, 2026 13:05",
-    "published_at": "2026-12-05T13:05:21Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Mozilla Releases Updated Llamafile After Three Month Hiatus",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=369947",
-    "description": "One of Mozilla's AI open-source software initiatives has been Llamafile as a means of distributing and running LLMs as a single file that works nicely across hardware and software platforms. It's convenient in making LLMs more accessible to end users, especially new users in an easy execution process, and also for developers. Llamafile releases have become more sporadic over the past year or two…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=369947",
-    "date": "Dec 05, 2026 12:16",
-    "published_at": "2026-12-05T12:16:28Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   }
 ]
