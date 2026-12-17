@@ -1,5 +1,400 @@
 [
   {
+    "title": "Valve Releases New Steam Client Update with Linux Fixes, Many Improvements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370349",
+    "description": "Valve released a new stable Steam Client update that brings various improvements and bug fixes across Linux, SteamOS, VR, Steam Frame, Steam Input, Remote Play, game recording, and Big Picture Mode.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370349",
+    "date": "Dec 17, 2026 17:07",
+    "published_at": "2026-12-17T17:07:07Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Google Limits Search Results For Users Who Aren't Signed In",
+    "link": "https://tech.slashdot.org/story/26/12/17/1659225/google-limits-search-results-for-users-who-arent-signed-in?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Google has reportedly begun limiting signed-out desktop users to the first three pages of Search results, requiring them to sign in to \"verify you're a human\" before viewing more. The restrictions, which also apply to incognito and guest modes but appear to exclude mobile browsers, are likely intended to curb web scraping. The Verge reports: The restrictions are seemingly based on the page itself rather than how many results have been accessed (typically around 10 per page), as we were prompted to sign in when jumping directly to page four. We also confirmed that the limit is in place across incognito mode, guest mode, and when signed out of an existing account (which appears as \"paused\" on your Google account profile picture), and that the sign in prompt appeared in both Chrome and Mozilla Firefox. The page restrictions seemingly only apply to desktop browsers, however, as mobile browsers weren't affected in our testing, or similar tests conducted by Android Authority.\n \nGoogle's sign-in prompt says that users need to \"verify you're a human\" to get the full Search experience, which means this change is likely an attempt to prevent web scrapers from accessing Search results. The decision to block certain access to Search results after page three is causing problems for SEO tools such as Semrush, Accuranker, and Keyword.com, which track how websites and keywords rank in search engines.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 17:00",
+    "published_at": "2026-12-17T17:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "This New Linux Distro \"Solved\" The Malicious AUR Packages Problem With AI",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370350",
+    "description": "Arch's AUR was hit by 1,500+ malicious packages in June. Now the makers of Pond have launched VAUR, a drop-in replacement where AI models review packages before you install them. You can use it on any other Arch-based distro.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370350",
+    "date": "Dec 17, 2026 16:11",
+    "published_at": "2026-12-17T16:11:38Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
+    "link": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+    "description": "While Asahi Linux isn't yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more, Gravity Linux recently announced Apple M4 hardware support. Gravity Linux launched a few months ago with a focus on enabling Apple M4 and newer while leveraging AI to deliver results. With Gravity Linux recently announcing its Apple M4 support ready, I decided to try it out on an Apple Mac Mini M4 to see how it's working and performing against macOS 27 Golden Gate.",
+    "guid": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+    "date": "Dec 17, 2026 16:04",
+    "published_at": "2026-12-17T16:04:15Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "LG TV Firmware Suggests Performance Tuned For Reviews Site, Not Real-Life Content",
+    "link": "https://entertainment.slashdot.org/story/26/12/17/0745210/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Ars Technica: Reviews site RTINGS recently uncovered references to its benchmarks within some TVs' firmware, raising questions about whether manufacturers are tweaking code to make their devices perform better on the site's tests without actually improving real-world performance. In a video this week, RTINGS noted that its members had previously complained about TV judder, especially with content filmed at 25 frames per second (fps). Such content usually plays with uneven frame timing, since most TVs run at refresh rates that are a multiple of 60 Hz, which is not evenly divisible by 25. That means TVs display some frames longer than others, resulting in judder that makes video look jerky.\n \nRTINGS noted that judder test results among TVs that it has tested have improved since 2024. But after finding mention of RTINGS in Samsung TVs' firmware, the publication questioned if these companies \"actually fixed the problem or just figured out how to pass our test,\" per the video's host. RTINGS found that Samsung did actually improve its TVs' judder, but its findings differed when it came to LG, whose TV firmware reportedly included code reading: \"RTINGS pattern(%u) 25to60(%u) 5554(%u).\" When RTINGS tested an LG G6 TV with its typical judder test, it saw \"almost no noticeable judder,\" the video's host said. But when RTINGS tested the TV with real-life content, \"suddenly, the TV couldn't de-judder the signal correctly.\"\n \nRTINGS said that the LG firmware included code for detecting \"a very specific\" histogram that matched RTINGS' judder test pattern, which is a white square on a black background. The video's host said: \"When the detector finds a match, the TV adjusts the frame cadence to reduce judder in 25 fps content delivered over a 60 Hz signal. But change that black background just a little bit to a very dark gray, and the improvement disappears.\" RTINGS' host determined that: \"Unlike Samsung's fix, LG's implementation seems to address the specific test pattern without fixing the judder in real content. Same test, two very different outcomes. One solves the underlying problem, the other just solves the test.\" [...] RTINGS says it has changed its benchmarks in response to its findings. RTINGS confirmed that LG's December 1 firmware update (43.22.38) fixed judder in real-world content, though \"the SDR brightness and white balance functions in the firmware do still reference RTINGS.\"\n \nRTINGS also discovered references to its testing in Hisense and TCL firmware. \"The site found that when using an external streaming device to output a 4K signal to the TVs in question, the TVs' upscaling setting didn't appear to do anything,\" reports Ars. \"However, upscaling did work when sending the TVs a 480p signal over HDMI, per RTINGS' upscaling benchmark.\"\n \nLG and Hisense denied designing their firmware to game benchmarks, while TCL has yet to comment.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 16:00",
+    "published_at": "2026-12-17T16:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Systemd v263 released",
+    "link": "https://lwn.net/Articles/1114741/",
+    "description": "Systemd v263\nhas been released. Noteworthy new features include the addition of a pseudo-TTY\nbroker, ability to restrict display of boot menu items using UKI profiles with\nsystemd-boot, new metrics providers for systemd-report, and\nmuch more. The release also includes a large number of feature removals\nand incompatible changes, as well as the announcement that inotify-backed device\nwatch support will be removed in a future release. See the release notes for the \nfull list of changes.\n\n",
+    "guid": "https://lwn.net/Articles/1114741/",
+    "date": "Dec 17, 2026 15:53",
+    "published_at": "2026-12-17T15:53:34Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "The GOG Preservation Program expands with lots of classics like Krush Kill 'N Destroy Xtreme",
+    "link": "https://www.gamingonlinux.com/2026/12/the-gog-preservation-program-expands-with-lots-of-classics-like-krush-kill-n-destroy-xtreme/",
+    "description": "The GOG Preservation Program has been expanded with 20+ more games, keeping them easily accessible and updated to keep working.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/the-gog-preservation-program-expands-with-lots-of-classics-like-krush-kill-n-destroy-xtreme/",
+    "date": "Dec 17, 2026 15:34",
+    "published_at": "2026-12-17T15:34:40Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/2070787224id30446gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "[$] The trouble with FUSE mounts in user namespaces",
+    "link": "https://lwn.net/Articles/1112005/",
+    "description": "Many security vulnerabilities are the result of race conditions, usually\nstemming from incompletely controlled concurrent access to resources.\nExploiting race conditions can be difficult, requiring the creation of\nmultiple events, in the correct order, within a tight time window.  Life\ngets easier for attackers, though, if that time window can be widened.\nOver the years, various kernel features have proved to be useful for\nattackers in this way, leading to efforts to lock them down.  Most\nrecently, according to this\npatch series from Christian Brauner, the FUSE\nsubsystem has been favored by those who would compromise systems.  Brauner\nis proposing a change to give administrators a bit more control over where\nFUSE can be used.",
+    "guid": "https://lwn.net/Articles/1112005/",
+    "date": "Dec 17, 2026 15:27",
+    "published_at": "2026-12-17T15:27:30Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Upgrading the Steam Machine to 2TB - surgery completed",
+    "link": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed/",
+    "description": "I got a bit annoyed with only having 512GB on my Steam Machine, so I decided to see how difficult it would be to bump it up to 2TB.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed/",
+    "date": "Dec 17, 2026 15:23",
+    "published_at": "2026-12-17T15:23:46Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1420751975id30445gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "systemd 263 Released With Initial Rust Code \u0026 Other New Additions",
+    "link": "https://www.phoronix.com/news/systemd-263",
+    "description": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust...",
+    "guid": "https://www.phoronix.com/news/systemd-263",
+    "date": "Dec 17, 2026 15:13",
+    "published_at": "2026-12-17T15:13:01Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "X.Org Xservers 26.1.0 released",
+    "link": "https://lwn.net/Articles/1114733/",
+    "description": "Version\n26.1.0 of Xwayland, as well as version\n26.1.0 of all of the non-Xwayland servers (Xorg, Xephyr, Xnest, Xvfb, Xwin,\nand Xquartz) have been released.\n\nSome of the major features in the Xorg\nrelease—mentioned in the first release\ncandidate announcement in August—include addition of the DRM platform for BSD,\nmultiple CRTC support, and many bug fixes. Notable new features in\nXwayland include defaulting to the output resolution in rootful fullscreen\nmode, support for the Wayland system-bell protocol, and more.\n\n",
+    "guid": "https://lwn.net/Articles/1114733/",
+    "date": "Dec 17, 2026 14:57",
+    "published_at": "2026-12-17T14:57:55Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
+    "link": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
+    "description": "A new AMD GFX12 target was merged today to LLVM Git... GFX1260. The Radeon RX 9000 series / RDNA4 is GFX12.0 (GFX1200), there has been a GFX12.1 (GFX1210) variant that isn't clear for any released product yet, and then GFX1250 came about for the Instinct MI400 series. GFX13 meanwhile is for upcoming RDNA5 GPUs. This new GFX1260 is some yet-to-be-disclosed graphics processor for an APU...",
+    "guid": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
+    "date": "Dec 17, 2026 14:35",
+    "published_at": "2026-12-17T14:35:50Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "PHP 8.6.1 Released With Latest Critical Security Fixes",
+    "link": "https://www.phoronix.com/news/PHP-8.6.1-Released",
+    "description": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 are all now available with the latest batch of security fixes -- including new critical security vulnerabilities...",
+    "guid": "https://www.phoronix.com/news/PHP-8.6.1-Released",
+    "date": "Dec 17, 2026 14:30",
+    "published_at": "2026-12-17T14:30:25Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04!",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370309",
+    "description": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04 in 2027! Automated exoplanet hunting with a dash of Python? Yes! Scaling a hobby notification project to 4 million pushes a day? Done! Talking to your computer to describe a shape that it can 3D print before breakfast? Of course! At the Ubuntu Summit 26.10, streamed…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370309",
+    "date": "Dec 17, 2026 14:14",
+    "published_at": "2026-12-17T14:14:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Security updates for Thursday",
+    "link": "https://lwn.net/Articles/1114731/",
+    "description": "Security updates have been issued by AlmaLinux (389-ds-base, cifs-utils, dbus, evince, expat, fontforge, freerdp, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, image-builder, iperf3, kernel, kernel-rt, libreswan, mod_md, mod_security, oci-delta, patch, podman, python-dns, redis:6, rpm, thunderbird, unbound, webkit2gtk3, and xorg-x11-server-Xwayland), Debian (ark, kernel, puppetserver, samba, shadow, and strongswan), Fedora (antiword, compat-gpgme124, dnf5, dnsdist, dokuwiki, httpd, libcdio, libtpms, mariadb-connector-c, NetworkManager-ssh, perl-Error, perl-libnet, polkit, python-soupsieve, python3-docs, python3.14, python3.15, and sgx-pccs), Mageia (admesh, apache, curl, efivar, erlang, freerdp, gdal, libreoffice, mingw-dbus, openexr, packages, python-orjson, sbc, schismtracker, sqlite3, weechat, and xz), Oracle (.NET 11.0, 389-ds-base, cockpit-appstream, emacs, expat, fontforge, freerdp, git-lfs, glib2, glibc, golang, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, iperf3, kernel, maven:3.8, mod_md, mod_security, patch, php:8.4, python-dns, redis:6, redis:7, rsyslog, thunderbird, and webkit2gtk3), Red Hat (vim), SUSE (amazon-ecs-init, apache2-mod_auth_mellon, c-ares, containerized-data-importer1.65, containerized-data-importer1.66, cyrus-sasl, dhcp, dnsmasq, expat, firefox, fluidsynth, gcc15, gegl, glib-networking, gpgme, gradle, gradle-bootstrap, grafana, headscale, helm, jfrog-cli, krb5, kubernetes, libgpg-error, libheif, libical, libmupdf28_6, libnetpbm-devel, librecad, librelp, libselinux, libsemanage, libsoup, libstoragemgmt, libtirpc, libvirt, libvisio, mariadb104, net-snmp, nm-configurator, nodejs22, openssh, packagekit, patool, perl-Data-Dump-Streamer, perl-Net-DNS, policycoreutils, poppler, postgresql14, postgresql15, protoc-gen-go-grpc, python-anyio, python-configobj, python-httpx, sdbootutil, sssd, tiff, util-linux, and zstd), and Ubuntu (avahi, commons-text, deepdiff, elfutils, fast-cpp-csv-parser, fex, gdk-pixbuf, gstreamer1.0, jpeg-xl, kernel, libgd2, libgeotiff, libhtml-gumbo-perl, libpgobject-util-dbadmin-perl, libtoxcore, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, lua-bitop, mawk, neatvnc, node-deep-extend, node-ejs, node-extend, node-getobject, node-growl, node-macaddress, node-mixin-deep, password-store, pkgconf, pydicom, pydrive2, python-idna, python-kafka, python-kdcproxy, python-keystonemiddleware, python-matrix-nio, python-pip, python-semver, python-sh, python-wcmatch, python3.12, recon-ng, redis, rmysql, rope, rrdtool, rsync, ruby-asciidoctor-include-ext, ruby-commonmarker, setuptools, shadow, sssd, tintin++, tomb, tomcat9, tomcat10, tomcat11, uglifyjs, and vim).",
+    "guid": "https://lwn.net/Articles/1114731/",
+    "date": "Dec 17, 2026 14:07",
+    "published_at": "2026-12-17T14:07:47Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
+    "link": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
+    "description": "Canonical engineer and Ubuntu Core developer Oliver Grawert today presented Ubuntu Core Manager as an appliance control app for Ubuntu Core deployments. Ubuntu Core Manager caters toward Ubuntu Core and their heavy focus on Snaps...",
+    "guid": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
+    "date": "Dec 17, 2026 13:57",
+    "published_at": "2026-12-17T13:57:41Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "KDE Frameworks 6.33 Is Out Now to Speed Up Icon Loading in All KDE Apps",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370310",
+    "description": "KDE Frameworks 6.33 open-source software suite is out now with various improvements for the KDE Plasma desktop and Kirigami-based KDE apps.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370310",
+    "date": "Dec 17, 2026 13:10",
+    "published_at": "2026-12-17T13:10:12Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "LibreOffice FOSDEM Hackfest",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370313",
+    "description": "To celebrate FOSDEM 2027, the LibreOffice project is organising a Hackfest – an informal gathering of team members and contributors to the free and open-source office suite – on Monday 1 February 2027, the day after the event concludes at the Free University of Brussels. Taking place at the Bedford",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370313",
+    "date": "Dec 17, 2026 12:14",
+    "published_at": "2026-12-17T12:14:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "FOSS Weekly #26.51: Mint 27 Release, New RubyOS, VAUR, Slax Encryption, SSH Config and Lots of Christmas Wishes",
+    "link": "https://feed.itsfoss.com/link/24361/17571689/foss-weekly-26-51",
+    "description": "'Tis the season of giving. Give your Linux system a Christmas makeover and get into the festive spirit.",
+    "guid": "6b2376fbae2ced0001297377",
+    "date": "Dec 17, 2026 11:59",
+    "published_at": "2026-12-17T11:59:00Z",
+    "image": "https://itsfoss.com/content/images/2026/12/foss-weekly-1.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
+    "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+    "description": "As a follow-up to the Phoronix article a few days ago of The Apparent End Of The Road For Oracle VirtualBox... At least some of the former VirtualBox developers are looking at creating a new fork of the VirtualBox software so it can be maintained moving forward. They don't want to see the software \"perish\" and seemingly indirectly confirming my suspicions of Oracle VirtualBox raised in the previous article...",
+    "guid": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+    "date": "Dec 17, 2026 11:21",
+    "published_at": "2026-12-17T11:21:08Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "‘Just the Links,’ Ma’am: A Little Less AI, a Little More Search",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370327",
+    "description": "We gave EFF’s AI-summary-blocking extension a spin in Vivaldi. It’s a simple fix for people who want search results without the AI preamble.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370327",
+    "date": "Dec 17, 2026 11:15",
+    "published_at": "2026-12-17T11:15:57Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake \u0026 Coral Rapids Support",
+    "link": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
+    "description": "The GCC 17 open-source compiler due for its GCC 17.1 stable release in the early months of 2027 has some exciting last minute additions...",
+    "guid": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
+    "date": "Dec 17, 2026 11:11",
+    "published_at": "2026-12-17T11:11:37Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "VPN Provider Windscribe Leaves Canada Due to Passage of Controversial Law",
+    "link": "https://news.slashdot.org/story/26/12/17/0730241/vpn-provider-windscribe-leaves-canada-due-to-passage-of-controversial-law?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "VPN provider Windscribe is relocating its headquarters outside Canada after 11 years following the passage of Bill C-22, which the company says could force it to retain up to six months of users' metadata. \"Despite our pleas to our own government, despite opposition from the public, countless legal experts and international companies like Apple and Meta, our government wouldn't hear it and shoved this bill through as fast as they could,\" the company said in a blog post. \"Our fight failed, which means we are left with one choice to maintain user privacy: moving the Windscribe headquarters out of Canada.\" Neowin reports: Bill C-22 is Canada's solution to modernize the country's laws governing how police and intelligence agencies obtain information during investigations. Under the new law, it is easier for authorities to obtain basic subscriber information, such as names, phone numbers, and addresses, through court orders. However, another part of the law establishes a framework that could require providers to retain certain metadata, or information about a user's online activity.\n \n[...] Based on Windscribe's statements, it doesn't seem to plan on taking that risk. \"We have no intention of collecting such [meta]data. This would violate our ethics and privacy promise.\" In a separate blog, the company shared that since 2018, the company has received 671 requests for user data from law enforcement. It could not fulfill those requests because it did not possess the requested logs. [...] The company isn't ready to say yet where it will set up shop and when it will happen, but it guaranteed that its new home offers all the legal protections necessary to operate its VPN without compromising on privacy.\n \nFinally, the company assured that the move will not affect its users in any way, saying that they will already be out of Canada by the time the government can issue an order for them to store user metadata. \"This means that the service should remain the same as it was before. The same no-logs policy, the same high-quality service, the same unwavering commitment to privacy you've come to expect from us over the last decade.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 11:00",
+    "published_at": "2026-12-17T11:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Nine Months Have Now Passed Without Activity For Intel's IWD",
+    "link": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
+    "description": "Intel's iNet Wireless Daemon \"IWD\" has been popular with Linux desktop/laptop users the past number of years for being faster and more reliable than WPA_Supplicant and better supporting modern functionality. Intel open-sourced it just over a decade ago and was seeing brisk development up until last year. IWD development was affected by the restructuring and cost-cutting at Intel. It saw a few month break last year going into earlier this year but now it looks like it could be down for the count in not seeing any changes made in the past nine months...",
+    "guid": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
+    "date": "Dec 17, 2026 10:54",
+    "published_at": "2026-12-17T10:54:23Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Glory On Pluto is pure incremental space chaos with a new must-try demo and release date",
+    "link": "https://www.gamingonlinux.com/2026/12/glory-on-pluto-is-pure-incremental-space-chaos-with-a-new-must-try-demo-and-release-date/",
+    "description": "One of my absolute favourite demos from the last year - Glory On Pluto has been overhauled with a new interface and lots of new content.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/glory-on-pluto-is-pure-incremental-space-chaos-with-a-new-must-try-demo-and-release-date/",
+    "date": "Dec 17, 2026 10:53",
+    "published_at": "2026-12-17T10:53:50Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1158453219id30444gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
+    "link": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
+    "description": "For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver...",
+    "guid": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
+    "date": "Dec 17, 2026 10:41",
+    "published_at": "2026-12-17T10:41:34Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Try the first demo for Neon Quarry, a 3D block breaker incremental game",
+    "link": "https://www.gamingonlinux.com/2026/12/try-the-first-demo-for-neon-quarry-a-3d-block-breaker-incremental-game/",
+    "description": "Starring Dave Jones (Halsin, Baldur's Gate 3) as a Stanley Parable style narrator, the 3D block breaker incremental game Neon Quarry gets a demo.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/try-the-first-demo-for-neon-quarry-a-3d-block-breaker-incremental-game/",
+    "date": "Dec 17, 2026 10:17",
+    "published_at": "2026-12-17T10:17:16Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/241347752id30443gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Polo, a Wayland compositor for MATE, moves to the official GitHub",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370328",
+    "description": "Polo, a community-built Wayland compositor for the MATE desktop, is now being developed under the MATE umbrella. Created by Kerem Söke, Polo wants to keep MATE under Wayland working as ‘closely as possible’ to how it does on X11. This avoids duct-taping add-ons and compromises to force things to semi-work through compositors like Wayfire et al. This week, the Polo source code moved from the…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370328",
+    "date": "Dec 17, 2026 10:14",
+    "published_at": "2026-12-17T10:14:13Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Squadron 42 gets a new trailer and June 2027 release date",
+    "link": "https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/",
+    "description": "Squadron 42 is an upcoming space action-adventure from Roberts Space Industries / Cloud Imperium Games and it finally has a release date.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/",
+    "date": "Dec 17, 2026 09:53",
+    "published_at": "2026-12-17T09:53:23Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/314145611id30442gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Is it time to build a new Vulkan runtime? Faith Ekstrand says yes",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370334",
+    "description": "In 2015, Mesa chose not to build Vulkan on a Gallium-style layer. Ten years and a lot of drivers later, it's time to change course and build \"the Vulkan runtime we always wanted.\" Faith's take on today's design: \"more of a club sandwich where the runtime is the bread.\" She's now starting the rebuild, in the open.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370334",
+    "date": "Dec 17, 2026 09:09",
+    "published_at": "2026-12-17T09:09:06Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes",
+    "link": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
+    "description": "Valve just launched the latest stable Steam Client Update for all supported platforms with lots of bug fixes and Offline Mode upgrades.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
+    "date": "Dec 17, 2026 08:41",
+    "published_at": "2026-12-17T08:41:29Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/349041823id30441gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Get some awesome auto-battlers and platformer action across two new bundles",
+    "link": "https://www.gamingonlinux.com/2026/12/get-some-awesome-auto-battlers-and-platformer-action-across-two-new-bundles/",
+    "description": "With the Automated Triumph: Auto Battlers Bundle and the Choctopus' Platformer Peril Bundle, there's two great opportunities to build up your collection.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/get-some-awesome-auto-battlers-and-platformer-action-across-two-new-bundles/",
+    "date": "Dec 17, 2026 08:18",
+    "published_at": "2026-12-17T08:18:02Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/907486125id30440gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "See the first gameplay reveal of BLACKFROST: The Long Dark 2",
+    "link": "https://www.gamingonlinux.com/2026/12/see-the-first-gameplay-reveal-of-blackfrost-the-long-dark-2/",
+    "description": "Hinterland Studio Inc. are working on their next-generation chilly survival game BLACKFROST: The Long Dark 2, with a first gameplay reveal out now.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/see-the-first-gameplay-reveal-of-blackfrost-the-long-dark-2/",
+    "date": "Dec 17, 2026 08:01",
+    "published_at": "2026-12-17T08:01:58Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1242708711id30439gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Psychological point-and-click horror adventure Sanitarium Enhanced is out now",
+    "link": "https://www.gamingonlinux.com/2026/12/psychological-point-and-click-horror-adventure-sanitarium-enhanced-is-out-now/",
+    "description": "Sanitarium Enhanced brings the retro psychological point-and-click horror adventure originally from 1998 back with some modern upgrades.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/psychological-point-and-click-horror-adventure-sanitarium-enhanced-is-out-now/",
+    "date": "Dec 17, 2026 07:56",
+    "published_at": "2026-12-17T07:56:04Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1686541880id30438gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Gravity Linux Now has Alpha Support for M4 Mac",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370336",
+    "description": "With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370336",
+    "date": "Dec 17, 2026 07:53",
+    "published_at": "2026-12-17T07:53:07Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Faith Ekstrand of Collabora thinks its time for a new Vulkan runtime for GPU drivers",
+    "link": "https://www.gamingonlinux.com/2026/12/faith-ekstrand-of-collabora-thinks-its-time-for-a-new-vulkan-runtime-for-gpu-drivers/",
+    "description": "Looks like open source Mesa Linux GPU drivers are (eventually) going to go through some more modernisations with a new Vulkan runtime.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/faith-ekstrand-of-collabora-thinks-its-time-for-a-new-vulkan-runtime-for-gpu-drivers/",
+    "date": "Dec 17, 2026 07:42",
+    "published_at": "2026-12-17T07:42:55Z",
+    "image": "https://www.gamingonlinux.com/uploads/tagline_gallery/vulkan.png",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
+    "link": "https://tech.slashdot.org/story/26/12/17/0710250/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Adobe has added a one-click option to disable all generative AI features in Photoshop and Lightroom, following mounting pressure from photographers and organizations, including The New York Times, which last month barred its photographers from using Photoshop 2027 over concerns about inadvertently using generative AI.\n \nThe new generative AI toggle is available now in Photoshop 28.1, Lightroom Classic 16.1, and Lightroom 10.1, with similar controls coming to Illustrator and InDesign in January and Premiere and After Effects next spring. \"Generative AI features remain enabled by default,\" notes PetaPixel. From the report: Many generative AI tools are widely used. Generative Fill is among Photoshop's five most-used features, and nearly a third of Lightroom users rely on generative AI in their editing workflows. While some photographers welcome these tools, others -- such as photojournalists -- cannot use them and cannot risk triggering generative AI by accident. \n\"Informed by your feedback, we're working to give you greater control over which generative AI features you use and clearer information about when and how generative AI shows in your work. As a step in that direction, today we're introducing a new setting that lets you turn off all generative AI features in Creative Cloud, starting with Photoshop and Lightroom,\" [says Deepa Subramaniam, VP of Creative Cloud at Adobe].\n \n[...] As Subramaniam notes, the company has focused on transparency around when AI tools are used through Content Credentials and its work on the C2PA standard and the Content Authenticity Initiative. Now Adobe is making it easier for photographers and other users to control how AI operates, or doesn't, within their workflows.\n \nAdobe evangelist and educator Terry Lee White has released a new video showing photographers how to disable generative AI across Photoshop and Lightroom. A similar toggle has been available in Adobe Camera Raw since earlier this year and remains in place.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 07:12",
+    "published_at": "2026-12-17T07:12:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Meet Zetrian, a New Arch-Based Linux Distro With Native ZFS and Bcachefs Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370342",
+    "description": "Zetrian is a new Arch-based Linux distribution featuring native ZFS and bcachefs support, graphical filesystem management, and bootable snapshots.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370342",
+    "date": "Dec 17, 2026 05:34",
+    "published_at": "2026-12-17T05:34:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
     "link": "https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "An anonymous reader quotes a report from the Associated Press: The largest electric grid operator in the U.S. said Wednesday that it may have to cut power to data centers to avoid imposing rolling outages across the Washington, D.C., metropolitan area during the hottest days next summer. PJM, which operates a grid serving 65 million people from the mid-Atlantic states to Illinois, has struggled more than any other grid operator in the U.S. to keep up with the fast-growing demand for power from energy-hungry data centers.\n \nThe stopgap measures PJM said it has used in the past may no longer be enough while it waits for the construction of power plants and multistate high-voltage transmission lines and relies on temporary grants of federal authority to stop the flow of power to data centers. Rolling outages could affect residential customers across parts of Maryland, northern Virginia and Washington. \"We need to get the transmission and generation built. That is the solution,\" PJM's executive director for system operations, Dave Souder, said during a presentation at a members' meeting.\n \nNorthern Virginia is the world's largest data center market and the lack of many nearby power plants has put the heavily populated area on the front lines of the nationwide scramble to scrounge enough electricity to serve the behemoth server warehouses and everyone else at the same time. Data centers typically switch to backup diesel generators if they lose electric power. Stopgap measures used so far have included the U.S. Department of Energy ordering power plants to continue operating past their retirement dates and giving PJM the temporary authority to take data centers and other major power users off the grid during emergencies. PJM has yet to use the latter authority.\n \nSouder also said PJM would cycle through other last-ditch measures first, such as purchasing emergency power, canceling off-grid power sales or seeking voluntary power reductions from major users. \"We would go through all of that before we hit those last two emergency procedures,\" Souder said. [...] Under the scenario of rolling outages, PJM would direct electric utilities to reduce electricity use by a specific amount for a specific period of time. That could mean temporary outages for customers on a rotating basis, PJM said. In this case, it would involve customers of Baltimore Gas and Electric, Pepco and Dominion Energy in northern Virginia.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -313,16 +708,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370280",
-    "description": "Ubuntu Touch OTA 2.3 rolls out to all supported Linux phones and tablets with improvements to push notifications, standby power usage, and more.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370280",
-    "date": "Dec 16, 2026 13:25",
-    "published_at": "2026-12-16T13:25:39Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "Check out some of the highest rated Steam Deck Verified games from 2026",
     "link": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-highest-rated-steam-deck-verified-games-from-2026/",
     "description": "Curious to know what the highest rated Steam Deck Verified releases are from 2026? Here's a run-down over some of the best.Read the full article on GamingOnLinux.",
@@ -342,16 +727,6 @@
     "published_at": "2026-12-16T12:19:11Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370288",
-    "description": "For those making use of the Radeon RADV Vulkan driver in VMs with VirtIO, there is a nice performance optimization merged today for Mesa 27.0…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370288",
-    "date": "Dec 16, 2026 12:11",
-    "published_at": "2026-12-16T12:11:14Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   },
   {
     "title": "Pick your faves from Fanatical's Indie Legends Bundle (Winter 2026) featuring Bomb Rush Cyberfunk",
@@ -396,16 +771,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Etnavk Opens a New Chapter for Vulkan Graphics on Embedded Vivante Hardware",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370300",
-    "description": "The Linux open-source graphics ecosystem is expanding with the development of Etnavk, a new Vulkan driver targeting Vivante graphics processors. Revealed on December 14, 2026, the project is being developed by Christian Gmeiner, a longtime contributor to the Etnaviv graphics driver, with the initial objective of implementing Vulkan 1.3 support for the Vivante GC7000 r6214 GPU found in NXP's i.MX…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370300",
-    "date": "Dec 16, 2026 11:00",
-    "published_at": "2026-12-16T11:00:15Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem",
     "link": "https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "joshuark shares a report from OfficeChai: OpenAI's run of headline-grabbing math results now includes one of the best-known unsolved problems in number theory. On December 14, the company added four new manuscripts to its public openai/math repository on GitHub. The lead paper, titled \"Beal's conjecture and primes of order three\" and credited only to \"OpenAI,\" opens with [four] words: \"We prove Beal's conjecture.\"\n \nThis time the paper does not stand alone. According to the repository, OpenAI has also formalized a proof of Beal's conjecture in Lean, the programming language and proof assistant mathematicians use to have computers check every step of an argument. The same Lean development also derives Fermat's Last Theorem. If it holds up, the result settles a question that has been open since 1993. It is also tied to one of the best-known cash prizes in mathematics: since 2013 the American Mathematical Society has held $1 million for whoever proves the conjecture or finds a counterexample.\n \nBeal's conjecture is easy to state. Take the equation x^i + y^j = z^k where x, y and z are positive whole numbers and the exponents i, j and k are all 3 or more. The conjecture says that whenever this equation has a solution, x, y and z must share a prime factor. Solutions with a shared factor are easy to build. For example, 2^3 + 2^3 = 2^4, and every term there is a power of 2. What nobody had been able to rule out was a solution where the three bases have nothing in common. A single such \"primitive\" solution would disprove the conjecture. Proving that none can exist is the hard part.\n \n[...] Beal's conjecture is a direct generalization of Fermat's Last Theorem, which says that x^n + y^n = z^n has no positive whole-number solutions when n is 3 or more. Set all three exponents in Beal's equation equal and you get Fermat's equation back. Fermat's Last Theorem took about 350 years to prove. Andrew Wiles, with help from Richard Taylor, finally did it in 1994 using deep machinery about elliptic curves and modular forms. Beal's conjecture is a much stronger statement, because it lets the three exponents differ. For that reason it has long been regarded as harder than Fermat.\n \nThe OpenAI paper says that the equal-exponent case of its result \"gives a new proof of Fermat's Last Theorem.\" The Lean formalization makes that concrete: it proves Fermat's Last Theorem as a corollary of Beal. That stands out because formalizing Fermat's Last Theorem has been treated as a major multi-year project in the formal mathematics community. Imperial College London mathematician Kevin Buzzard has led a large effort to formalize Wiles's route in Lean.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -436,16 +801,6 @@
     "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1492674296id30432gol.webp",
     "source": "gamingonlinux.com",
     "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "VirtualBox has a new release, but does it have a future?",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370301",
-    "description": "Oracle has released a security update to VirtualBox, as speculation grows over the future of the virtualisation software. VirtualBox 7.2.24 comes billed as a ‘maintenance release with security-related fixes’, with no specifics linked to or listed in the official changelog. A welcome sign of life? The arrival arrived the same time as reports that Oracle has laid off key members of the VirtualBox…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370301",
-    "date": "Dec 16, 2026 09:54",
-    "published_at": "2026-12-16T09:54:57Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   },
   {
     "title": "Here's some of the most highly rated Native Linux releases of 2026",
@@ -479,204 +834,5 @@
     "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/379294213id30431gol.webp",
     "source": "gamingonlinux.com",
     "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Dungeon Myths: The Sewers of Stonehaven is an upcoming Amiga game ported to PC",
-    "link": "https://www.gamingonlinux.com/2026/12/dungeon-myths-the-sewers-of-stonehaven-is-an-upcoming-amiga-game-ported-to-pc/",
-    "description": "Now this is retro! A modern retro game built for the Commodore Amiga ported to PC with an upcoming Steam release. Fully hand-made too like the classics.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/dungeon-myths-the-sewers-of-stonehaven-is-an-upcoming-amiga-game-ported-to-pc/",
-    "date": "Dec 16, 2026 09:22",
-    "published_at": "2026-12-16T09:22:18Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/335897339id30430gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Distro of the Week: Mageia 10 Xfce",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370302",
-    "description": "This week's Distro of the Week - Mageia 10 Xfce - arguably comes from a long line of Linux royalty; first Mandriva, but even before that, Mandrake Linux. With this pedigree and the distro's reputation preceding it, Mageia has released a winner worthy of the brand.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370302",
-    "date": "Dec 16, 2026 08:43",
-    "published_at": "2026-12-16T08:43:32Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Mixing Total War and Warcraft III, RTS fans should keep a close eye on GUNKI",
-    "link": "https://www.gamingonlinux.com/2026/12/mixing-total-war-and-warcraft-iii-rts-fans-should-keep-a-close-eye-on-gunki/",
-    "description": "Lead a samurai clan of the living forest, a steam-machine empire or an army of the risen dead in GUNKI.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/mixing-total-war-and-warcraft-iii-rts-fans-should-keep-a-close-eye-on-gunki/",
-    "date": "Dec 16, 2026 08:38",
-    "published_at": "2026-12-16T08:38:08Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/641139194id30428gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Runescape for Linux gets an official Beta",
-    "link": "https://www.gamingonlinux.com/2026/12/runescape-for-linux-gets-an-official-beta/",
-    "description": "After previously releasing their new Launcher Beta for Linux with Old School Runescape, we now also have support for the current modern Runescape too!Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/runescape-for-linux-gets-an-official-beta/",
-    "date": "Dec 16, 2026 08:23",
-    "published_at": "2026-12-16T08:23:28Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1166352272id30427gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Steam Replay 2026 is live giving you a yearly overview of your gaming",
-    "link": "https://www.gamingonlinux.com/2026/12/steam-replay-2026-is-live-giving-you-a-yearly-overview-of-your-gaming/",
-    "description": "Valve released Steam Replay 2026 to remind you of how much time you're putting into games, and what platforms you've been on.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/steam-replay-2026-is-live-giving-you-a-yearly-overview-of-your-gaming/",
-    "date": "Dec 16, 2026 08:04",
-    "published_at": "2026-12-16T08:04:58Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1755483641id30426gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "SteamOS 0.5.12 Beta for Steam Frame brings improved eye tracking accuracy/noise and latency",
-    "link": "https://www.gamingonlinux.com/2026/12/steamos-0-5-12-beta-for-steam-frame-brings-improved-eye-tracking-accuracy-noise-and-latency/",
-    "description": "Valve just released SteamOS 0.5.12 Beta for Steam Frame bringing another fantastic sounding set of improvements.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/steamos-0-5-12-beta-for-steam-frame-brings-improved-eye-tracking-accuracy-noise-and-latency/",
-    "date": "Dec 16, 2026 07:53",
-    "published_at": "2026-12-16T07:53:15Z",
-    "image": "https://www.gamingonlinux.com/uploads/tagline_gallery/steam-frame-eye_gol2_2fe88a5d.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Europe Votes To Develop Independent Astronaut Program",
-    "link": "https://science.slashdot.org/story/26/12/15/212233/europe-votes-to-develop-independent-astronaut-program?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "European ministers have authorized the European Space Agency (ESA) to develop plans for an independent human spaceflight program that could eventually send astronauts to the Moon without relying on NASA or SpaceX. The proposed 10 billion-euro, decade-long initiative faces a final approval vote in two years. The BBC reports: ESA's Director General, Dr Josef Aschbacher, described the decision as a pivotal moment in human space exploration. \"Today, Europe has made a historic decision.\" He said that the organisation would now focus on developing plans for its crew transportation vehicles and robotics. \"Our enhanced capabilities for low Earth orbit (LEO), the Moon and Mars will give us greater freedom to act and help us build stronger international partnerships.\"\n \nDr Simeon Barber, senior research fellow from the Open University, agreed the vote set a new direction for space travel in Europe but said it reflected global challenges. \"This resolution... is an indicator of mood in the sector in uncertain times,\" he said. [...] \"The big decisions, however, will be in a year's time. The plans will be being drawn up already for the significant uplift in budget necessary to compete on a global scale,\" Barber said.\n \nThe resolution passed on Tuesday by European space ministers required ESA to \"follow an ambitious path towards unlocking the full potential of space exploration for the benefit of Europe and its citizens, by strengthening European autonomy and fostering mutually beneficial partnerships.\" These words give Aschbacher and his team the green light to put engineering detail on a plan to develop the technology needed to send its own astronauts into space, initially into low Earth orbit.\n \nThe resolution also called for the development of a launch vehicle capable of sending heavy cargo into Earth orbit which would reduce dependence on SpaceX. The final cost of the project, if approved in two years' time, would be 10 billion euros spread over ten years. The funds would have to come from member nations.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 07:00",
-    "published_at": "2026-12-16T07:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Encrypted Linux on a USB Stick: Slax Gets Major Update Again",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370276",
-    "description": "Slax 2026.13 Build 3 can now encrypt the changes you save to its USB stick, from files to installed apps. It also adds a guest account and a sign-in screen in 37 languages.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370276",
-    "date": "Dec 16, 2026 06:18",
-    "published_at": "2026-12-16T06:18:52Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370296",
-    "description": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370296",
-    "date": "Dec 16, 2026 05:07",
-    "published_at": "2026-12-16T05:07:45Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "HeimdallOS Is a New Kubernetes-Focused Linux Distro Forked From Talos",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370299",
-    "description": "HeimdallOS is a new community-driven Linux distro for Kubernetes, forked from Talos Linux following Yardi’s acquisition of Sidero Labs.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370299",
-    "date": "Dec 16, 2026 03:55",
-    "published_at": "2026-12-16T03:55:41Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
-    "link": "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from The New York Times: Jensen Huang, the chief executive of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had previously acknowledged, including at least one woman who was in Taiwan, according to people familiar with his presentation. Members of Congress are now scrutinizing Mr. Huang's testimony in a classified session with the House Intelligence Committee and asking additional questions about whether his conduct opened him up to potential blackmail or left him even more vulnerable to foreign intelligence agencies.\n \nIn public testimony to the Senate Banking Committee this month, Mr. Huang admitted to having affairs with a subordinate at his company and with Alice Huang, the Chinese businesswoman who intelligence agencies believe was in contact with the Chinese intelligence agency. And under earlier questioning by the chairman of the House Foreign Affairs Committee, Mr. Huang denied having any extramarital affairs with foreign nationals besides Ms. Huang since January 2023. But in classified testimony to the House Intelligence Committee, Mr. Huang acknowledged having sex with a woman in Taiwan and at least one other foreign woman. People briefed on the presentation did not offer a time frame for when those affairs occurred but said Mr. Huang left the impression that they were not long term. He offered few details, they said.\n \nMr. Huang did not identify the women he had sex with, and government officials appear to know little about them. Still, Nvidia, one of the most important companies in the artificial intelligence business, has been the target of foreign intelligence agencies, in particular the Chinese. Mr. Huang's earlier acknowledgment of an affair with Ms. Huang has focused attention on the risks his conduct presented to national security, concerns that could be further escalated by the acknowledgment of additional liaisons. Congressional officials are also scrutinizing Mr. Huang's testimony for possible contradictions, which could lead to potential accusations he lied to Congress. \"There's stuff he's not saying and stuff he's saying that's inconsistent,\" said Michael J. Gerhardt, a professor at the University of North Carolina's School of Law, who focuses on constitutional conflicts between the president and Congress. \"Both are problematic.\"\n \nIf Huang is found to have intentionally misled Congress, he could face perjury or contempt charges, but whether the Justice Department would pursue penalties remains unclear. President Trump and Attorney General Todd Blanche both said there is no evidence he broke the law.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 03:30",
-    "published_at": "2026-12-16T03:30:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Kdenlive 26.12 Open-Source Video Editor Officially Released as a Major Update",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370290",
-    "description": "Kdenlive 26.12 open-source video editor is now available for download as a major update that brings many new features and enhancements. Here’s what’s new!",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370290",
-    "date": "Dec 16, 2026 02:40",
-    "published_at": "2026-12-16T02:40:17Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
-    "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
-    "description": "Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation...",
-    "guid": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
-    "date": "Dec 16, 2026 01:32",
-    "published_at": "2026-12-16T01:32:42Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Evolving openSUSE Governance: Empowering Contributors and Enabling Progress",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370285",
-    "description": "Evolving openSUSE Governance: Empowering Contributors and Enabling Progress The openSUSE Project has changed considerably over the past two decades. What began as a community around a Linux distribution has grown into an ecosystem of distributions, development tools, shared infrastructure, downstream projects, and a diverse global contributor community. While the project…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370285",
-    "date": "Dec 16, 2026 01:29",
-    "published_at": "2026-12-16T01:29:04Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Firefox 162.0.1 Fixes MitID Security Key Detection on Linux and Other Issues",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370286",
-    "description": "Mozilla Firefox 162.0.1 open-source web browser is now available for download with a fix for Denmark’s national digital ID MitID chip security keys and other issues.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370286",
-    "date": "Dec 16, 2026 00:14",
-    "published_at": "2026-12-16T00:14:06Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "FDA Approves First Blood Test To Screen For Multiple Cancers",
-    "link": "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Longtime Slashdot reader schwit1 shares a report from OncoDaily: The U.S. Food and Drug Administration (FDA) approved GRAIL's Galleri on December 15, 2026, making it the first FDA-approved multi-cancer detection (MCD) blood test. Designed to screen for approximately 100 cancer types and subtypes through a single blood draw, Galleri offers a new approach to detecting cancers, including those for which no routine screening options currently exist. The approval covers adults aged 50 years and older who are not undergoing diagnostic evaluation for suspected cancer.\n \n[...] Galleri uses next-generation sequencing (NGS) to analyze cell-free DNA (cfDNA) circulating in the bloodstream. The technology identifies abnormal DNA methylation patterns associated with cancer. [...] When a cancer signal is detected, Galleri also predicts its likely tissue or organ of origin, helping physicians determine the appropriate diagnostic investigations. The prescription-based test requires no fasting or special preparation before blood collection.\n \n[...] Despite its potential, Galleri has important limitations. The test missed approximately two-thirds of cancers across all cancer types in the studies supporting approval, with detection performance varying considerably by tumor type and stage. A positive result requires further diagnostic evaluation, while a negative result cannot exclude cancer.\n \nGalleri is intended to complement, rather than replace, established screening methods, including mammography, colonoscopy and low-dose computed tomography for eligible individuals. Whether multi-cancer detection screening reduces cancer-related mortality remains an important unanswered question. Further research is also needed to establish the benefits and risks of repeated testing.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 00:00",
-    "published_at": "2026-12-16T00:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370289",
-    "description": "While the Nova driver is being worked on by NVIDIA, Red Hat, and others as the future baseline NVIDIA Linux kernel graphics driver upstream, Nouveau continues seeing some occasional enhancements for this existing open-source kernel graphics driver. Red Hat's David Airlie has worked out a new patch series to reduce waking up NVIDIA GPUs so often, primarily in the case of multi-GPU laptops where…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370289",
-    "date": "Dec 15, 2026 23:06",
-    "published_at": "2026-12-15T23:06:41Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
-    "link": "https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Canonical is accelerating its rollout of post-quantum cryptography to Ubuntu 24.04 LTS in response to recent government recommendations. \"Ubuntu already ships post-quantum support in 26.04 LTS, and now we want to give teams running older LTS releases a practical way to start testing and adopting it too,\" writes Rui Marques, Engineering Manager in Ubuntu Foundations at Canonical. Phoronix reports: They started with providing an OpenSSL 3.5 build for Ubuntu 24.04 LTS that provides ML-KEM, ML-DSA, and SLH-DSA. They are also planning on adding OpenSSH 10 and GnuTLS to their PPA moving forward too. Other crypto libraries like Nettle and libsodium may see upgrades but not yet guaranteed.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 15, 2026 23:00",
-    "published_at": "2026-12-15T23:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
-    "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
-    "description": "The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD...",
-    "guid": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
-    "date": "Dec 15, 2026 21:11",
-    "published_at": "2026-12-15T21:11:31Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
   }
 ]
