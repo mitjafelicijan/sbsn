@@ -1,5 +1,212 @@
 [
   {
+    "title": "Is This the Ultimate Home Lab DNS HA Setup With Just Two LXCs?",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370384",
+    "description": "Learn how to build highly available home lab DNS using dnsdist, Keepalived, and Technitium DNS with just two lightweight Proxmox LXC containers, automatic failover, and load balancing.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370384",
+    "date": "Dec 18, 2026 02:45",
+    "published_at": "2026-12-18T02:45:59Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+    "link": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+    "description": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...",
+    "guid": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+    "date": "Dec 18, 2026 01:56",
+    "published_at": "2026-12-18T01:56:46Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Kubernetes 1.38 advances resource optimization and cluster networking",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370370",
+    "description": "Kubernetes 1.38 is now out, marking the third major update to the cloud-native platform in 2026. Building on the workload-aware scheduling and networking capabilities introduced in Kubernetes 1.37 in August, the new release gives operators more flexibility in how they configure pods and allocate hardware resources. For enterprise networking teams, the update removes an obstacle to nftables adoption and introduces a new approach to isolating workloads from cluster networks.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370370",
+    "date": "Dec 18, 2026 01:45",
+    "published_at": "2026-12-18T01:45:15Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Slimbook EVO Gen3 Linux Laptop Launches with AMD Ryzen AI 9 HX 470",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370362",
+    "description": "Slimbook announces the Slimbook EVO Gen3 Linux laptop with a newer AMD processor, up to 128 GB of DDR5 RAM, and up to 16TB of storage.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370362",
+    "date": "Dec 18, 2026 00:41",
+    "published_at": "2026-12-18T00:41:51Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
+    "link": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Randall Munroe's latest xkcd comic \"Internet Friends\" takes readers on a sprawling, nostalgic journey through decades of internet culture and the friendships forged online. It's \"what makes old user IDs chime in here,\" writes longtime Slashdot reader tinkerton. Techdirt's Mike Masnick has a nice little write-up on it: It's much (much, much) larger than your standard xkcd, but if you've spent any serious time on the internet, you'll probably recognize yourself somewhere in it. It captures what it's felt like to be online over the past few decades: the good and the bad, the people you meet, and everything that comes with the wider internet. Plenty of people have admitted that the comic made them tear up. I did too.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 18, 2026 00:00",
+    "published_at": "2026-12-18T00:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux Is Heading Into Space With a Dedicated Foundation",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370366",
+    "description": "The Linux Foundation launches Space Grade Linux, a new initiative to standardize open-source software for spacecraft, satellites, and space missions.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370366",
+    "date": "Dec 17, 2026 23:51",
+    "published_at": "2026-12-17T23:51:24Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
+    "link": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Anthropic says teams of its Claude AI agents generated tens of thousands of potentially novel biological hypotheses in just two months by analyzing publicly available genomic data. The company has published hundreds of them in an open catalog called Claude Conjectures and is offering up to $100 million to help independent researchers experimentally validate them. Fortune reports: \"These are already very well supported by, in many cases, lots of different types of evidence, and all would be significant if they turn out to be true, in our opinion,\" Eric Kauderer-Abrams, Anthropic's head of life sciences, told Fortune. \"But we think that credit belongs to whoever pursues this and turns one of these into something.\"\n \nThe conjectures cover bacteria, viruses, fungi, plants, and animals. Some even challenge textbook biology. For example, Claude found evidence that some organisms may read DNA, which is normally read three letters at a time, in groups of five or eight. Others could lead to new medical tools, such as a collection of new gene editors Claude found across different organisms. Some of the discoveries shed light on human disease, including one that describes a possible new process in human cells after viral infections that may help explain some autoimmune conditions.\n \nAnthropic has started testing some conjectures in its own lab and has early evidence supporting four, including a new family of programmable gene editors and what may be the first \"self-splicing\" proteins described in animals. The company said it is providing $100 million in funding to help other scientists test the conjectures. Each accepted project will get an initial award of $120,000 in cash, which includes up to 20% for indirect costs such as lab assistants' salaries, plus an additional $100,000 in credits to use Claude. Researchers who share their progress publicly within six months are eligible to apply for additional funding. Anthropic said it would have no say over how these researchers conduct experiments; would exercise no say over what they publish; and would claim no credit or intellectual property rights over any results.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 23:00",
+    "published_at": "2026-12-17T23:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Xfce 4.22 Enters Preview With Its Own Wayland Compositor",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370325",
+    "description": "Xfce 4.22 Pre1 debuts the Xfwl4 Wayland compositor, scheduled theme switching, and Thunar improvements ahead of its February 2027 release.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370325",
+    "date": "Dec 17, 2026 22:44",
+    "published_at": "2026-12-17T22:44:48Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft: Users May Need To Reinstall Windows To Fix Update Failures",
+    "link": "https://tech.slashdot.org/story/26/12/17/2039224/microsoft-users-may-need-to-reinstall-windows-to-fix-update-failures?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Longtime Slashdot reader schwit1 shares a report from BleepingComputer: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. Microsoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cumulative update with error code 0x800f081f.\n \nAs the company said in a service alert seen by BleepingComputer, this issue affects systems running Windows 11 24H2 and later, even after the December update downloads successfully. \"Some devices fail to install this update and show error 0x800f081f. This update might download successfully but the installation fails, sometimes after reaching 99%,\" Microsoft noted. \"This issue might occur on devices after a Windows update released on or after October 28, 2026 (such as KB5127936) has been installed.\"\n \nIn a Wednesday update to the Windows release health dashboard, Microsoft said affected devices can now install the security update successfully after initiating an automatic repair through Windows Update. However, it also said some users may have to reinstall Windows on devices where the issue isn't resolved automatically. [...] Those who can't find the \"Reinstall now\" option should follow the steps detailed in this support document. Microsoft has also announced plans to resolve this known issue in a future Windows update, but has not provided a timeline for when the fix will be available.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 22:00",
+    "published_at": "2026-12-17T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "X.Org Is Alive and Just Released Its First Major X Server Update in Five Years",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370337",
+    "description": "X.Org Server 26.1 arrives as the first major release in over five years, with platform improvements, bug fixes, and updated security policies.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370337",
+    "date": "Dec 17, 2026 21:52",
+    "published_at": "2026-12-17T21:52:04Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support \u0026 Capabilities",
+    "link": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+    "description": "It's been quite a while since hearing much out of Slim Bootloader as the open-source project started by Intel back in 2018 as an EFI implementation based on Coreboot and designed to be secure, lightweight, and optimized...",
+    "guid": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+    "date": "Dec 17, 2026 21:13",
+    "published_at": "2026-12-17T21:13:21Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Study Finds Some Car Fonts Can Slow Driver Response Times By 18%",
+    "link": "https://tech.slashdot.org/story/26/12/17/2030211/study-finds-some-car-fonts-can-slow-driver-response-times-by-18?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "A new study (PDF) from the University of Central Florida's Readability Consortium and Monotype suggests that even the choice of font on a vehicle's infotainment display can affect driving performance. In a simulator experiment involving 30 participants, researchers found that Eurostile resulted in 18% slower response times, 4% more errors and more frequent glances at the screen than Neue Frutiger. Eurostile also led to more erratic steering on modern, multipanel displays.\n \nDespite the findings, \"it still meets all ISO 15008 requirements,\" reports Ars Technica, adding that \"glance time was the same between typefaces: 670 ms, which is much less than laid out in the National Highway Traffic Safety Administration's distracted driving guidelines requirement.\" From the report: Drivers were put in a simulator and asked to drive on a highway at 65 mph. As they were driving, a six-letter word would appear on an infotainment display: half with a text-based display representing legacy systems, the others a display with multiple panels, only one of which displayed text.\n \nDrivers had to let the researchers know when the word changed and wore gaze-tracking glasses to record eye movements and glance times. Three different typefaces were tested, all of which meet the relevant international standard for vehicle displays: Eurostile (used on some Peugeot and Citroens), Roboto (the default font for Android Automotive OS), and Neue Frutiger. Compared to Eurostile, Neue Frutiger has more open apertures, varied letter widths, and distinct characters so that 0 and O or 1 and I and l don't get mistaken for each other, with Roboto falling closer to Neue Frutiger than Eurostile.\n \nAs you might expect, a busy modern display was harder to use: participants took longer to answer and were incorrect more often than with the legacy text-only display. When it came to the typeface effect, Eurostile resulted in more errors than Neue Frutiger or Roboto and increased the response time compared to either of the other typefaces. There was no difference in glance time between the different typefaces, but drivers exposed to Eurostile needed to look at the display more often.\n \nPerhaps the most interesting effect was the increase in steering entropy -- a measure of how erratic the driver's steering inputs are, compared to a baseline. Eurostile increased steering entropy compared to Neue Frutiger, although only with the modern and not the legacy display.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 21:00",
+    "published_at": "2026-12-17T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370341",
+    "description": "Wireshark 5.0.1 open-source network protocol analyzer is now available for download with updated protocol and capture file support, as well as various bug and security fixes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370341",
+    "date": "Dec 17, 2026 20:54",
+    "published_at": "2026-12-17T20:54:55Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "ODROID-R1 brings Realtek RTD1501 and LPDDR5 memory to Hardkernel’s Linux SBC lineup",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370345",
+    "description": "Hardkernel has introduced the ODROID-R1, a single-board computer based on the Realtek RTD1501 application processor. The 90 × 71mm board features four Cortex-A78 cores, up to 4GB of LPDDR5 memory, 2.5GbE connectivity, and an M.2 2280 slot for NVMe storage. The Realtek RTD1501 integrates four Arm Cortex-A78 cores operating at 2.0GHz by default, with an…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370345",
+    "date": "Dec 17, 2026 20:00",
+    "published_at": "2026-12-17T20:00:39Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "EU Fines TikTok $2 Billion Over Addictive Design",
+    "link": "https://news.slashdot.org/story/26/12/17/1928214/eu-fines-tiktok-2-billion-over-addictive-design?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The European Commission has fined TikTok a record $2 billion (1.9 billion euros) under the Digital Services Act for its addictive design, demanding that the platform disable infinite scrolling and autoplay, introduce effective screen-time breaks and prevent minors from using the app at night. The fine is more than twice the combined total of all previous DSA penalties since the law took effect in 2023. The Associated Press reports: The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults. [...] TikTok said it \"strongly\" disagreed with the decision and will file an appeal with the EU courts. \"We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,\" the company said in a statement. \"We cannot accept that social media platforms put profits over well-being, and today's decision proves it,\" the European Commission's executive vice president for tech sovereignty, security and democracy, Henna Virkkunen, said in a statement.\n \n\"TikTok's addictive design poses serious well-being risks to all users. The app functions like a slot machine that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 20:00",
+    "published_at": "2026-12-17T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
+    "link": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
+    "description": "Ubuntu 27.04 \"second T-Rex\" Snapshot 2 is now available for testing as the newest monthly snapshot of this next Ubuntu Linux release...",
+    "guid": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
+    "date": "Dec 17, 2026 19:43",
+    "published_at": "2026-12-17T19:43:26Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370346",
+    "description": "In Part 1, we went from a clean Ubuntu installation to a working leader-follower teleoperation setup using two SO-101 robotic arms, ROS 2, and two modular snaps (so101-bringup and so101-teleop). Without compiling a single package on the target machine, we stood up the foundation of a reproducible system ready for human-in-the-loop data collection. Getting a…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370346",
+    "date": "Dec 17, 2026 19:06",
+    "published_at": "2026-12-17T19:06:32Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Canada's New Surveillance Law Creates the Very Threat Its Government Warns About",
+    "link": "https://news.slashdot.org/story/26/12/17/1855227/canadas-new-surveillance-law-creates-the-very-threat-its-government-warns-about?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Canada's Bill C-22 became law over the objections of privacy advocates,\" writes longtime Slashdot reader sandbagger, sharing an article by University of Ottawa law professor Michael Geist. The Carney government presented a false dilemma, sandbagger argues, noting that \"the alternative was never the complete rejection of lawful access but stronger privacy protections.\" Yet the government insisted that law enforcement needs broader access to digital data \"because reasons.\"\n \nGeist warns that the law could create precisely the kind of data-rich target the government's own cybersecurity threat assessment warns about. By allowing authorities to require service providers to retain up to six months of metadata, including information they don't currently collect, the law could create what Geist calls a \"surveillance time machine covering millions of Canadians and a ripe target for foreign state actors who have no regard for judicial oversight.\" From the article: As I've argued, the effect is a surveillance time machine covering millions of Canadians and a ripe target for foreign state actors who have no regard for judicial oversight. In the U.S., the FBI and the Cybersecurity and Infrastructure Security Agency confirmed that hackers affiliated with China stole customer call records and copied information that was subject to court-authorized law enforcement requests. Even if Bill C-22 does nothing to increase the likelihood of a breach, it could significantly increase the damage a breach causes. The bill still requires regulations for the metadata retention system, but the government just rejected the Senate's requirement that those regulations be necessary and proportionate.\n \nThe problems with Bill C-22 extend to encryption, notwithstanding [Public Safety Minister Gary Anandasangaree's] assurances that \"encryption is fully protected under the bill.\" Those assurances are undercut by his own admission that there is a \"minor opening\" on encryption and by the bill's definition of a systemic vulnerability, which excludes risks confined to the information of people subject to a warrant or other lawful authority. Moreover, Anandasangaree signalled that Bill C-22 is not the end of the lawful access story, noting that law enforcement's needs have yet to be fully met and concluding that more work remains, before adding that \"as is\" Bill C-22 does not breach encryption. While he did not say what he has in mind, he also said during the exchange that the government has not \"gone as far as we could have.\" Those comments are consistent with the debate on the bill in April, when Conservative MP Glen Motz asked Secretary of State for Combatting Crime Ruby Sahota whether police had identified powers they want that are not in the bill and she responded that law enforcement would likely support a broader scope and described Bill C-22 as a first step.\n \nPublic Safety says it will develop an approach to metadata retention that \"reflects our threat environment.\" But the incongruity of warning about cyber threats while celebrating a law that puts encryption at risk and paves the way for a massive trove of Canadians' location data will not escape security experts, companies, and privacy advocates. Anandasangaree says the government has conducted its own risk analysis of the bill and, with the retention regulations still to be written, should make that analysis public to explain how it reconciles legislation that purports to make Canadians safer with the risks identified in its own cyber threat assessment. Following the bill's passage, VPN provider Windscribe announced it would move its headquarters out of Canada after 11 years in the country. \"Despite our pleas to our own government, despite opposition from the public, countless legal experts and international companies like Apple and Meta, our government wouldn't hear it and shoved this bill through as fast as they could,\" the company said in a blog post. \"Our fight failed, which means we are left with one choice to maintain user privacy: moving the Windscribe headquarters out of Canada.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 19:00",
+    "published_at": "2026-12-17T19:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "GNU Nano 9.4 Text Editor Adds Modern Keybinding Configuration",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370347",
+    "description": "GNU Nano 9.4 adds a configuration option to permanently enable modern keyboard shortcuts and customize the color of text continuation markers.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370347",
+    "date": "Dec 17, 2026 18:07",
+    "published_at": "2026-12-17T18:07:48Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "California Police Chase Uncovers More Than $200 Million Worth of Stolen Nvidia Chips",
+    "link": "https://yro.slashdot.org/story/26/12/17/1727259/california-police-chase-uncovers-more-than-200-million-worth-of-stolen-nvidia-chips?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Southern California police recovered an estimated $200 million worth of stolen Nvidia chips following a freeway chase involving a stolen tractor-trailer, leading to two arrests and the discovery of a second stolen truck. \"Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved,\" reports the Associated Press. \"Authorities have not said what type of chips were stolen.\" From the report: The Inland Empire Cargo Theft Task Force -- a group of law enforcement agencies in the vast region east of Los Angeles -- said the driver of the truck stopped on Dec. 9 was among the two people arrested. Investigators found there were two other vehicles suspected of following the stolen tractor-trailer, Fontana police said. Officials also said that officers prevented a third load of Nvidia chips from being stolen, but they did not provide further details.\n \n[...] This is not the first time authorities have investigated the theft of Nvidia cargo in California. Oakland police said they've made no arrests in a separate theft earlier this year. \"We are working closely with our law enforcement partners to determine whether the cases may be connected,\" the department said in a statement to The Associated Press. A shipment of Nvidia computer hardware worth $11.4 million disappeared after leaving Oakland in August, according to the Bay Area News Group. The cargo was on its way to Fort Worth, Texas. Authorities lost track of it in San Bernardino County -- the same area where last week's heist occurred, the news group reported.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 17, 2026 18:00",
+    "published_at": "2026-12-17T18:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
     "title": "Valve Releases New Steam Client Update with Linux Fixes, Many Improvements",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370349",
     "description": "Valve released a new stable Steam Client update that brings various improvements and bug fixes across Linux, SteamOS, VR, Steam Frame, Steam Input, Remote Play, game recording, and Big Picture Mode.",
@@ -8,6 +215,17 @@
     "published_at": "2026-12-17T17:07:07Z",
     "source": "lxer.com",
     "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Systemd Enters the Rust Era With Version 263 and a Stronger Linux Security Foundation",
+    "link": "https://www.linuxjournal.com/content/systemd-enters-rust-era-version-263-and-stronger-linux-security-foundation",
+    "description": "\n    \n      \n              \n      \n            by George Whittaker\n      \n            Systemd has officially released version 263 on December 17, 2026, marking a significant milestone in the development of one of the most widely used system and service management platforms in the Linux ecosystem. The release introduces the project's first component written in Rust, establishing a new development approach that complements its existing C codebase without fundamentally changing the architecture of its core service manager.\n\nBeyond the introduction of Rust, systemd 263 delivers improvements to container console management, filesystem integrity verification, hardware monitoring, networking, journal performance, and service isolation. The release also introduces several backward-incompatible changes that distribution maintainers and system administrators should evaluate before deploying the new version.\n\nAmong the most notable additions are an experimental pseudo-terminal broker, a file manifest generation and verification utility, support for post-quantum DNSSEC signatures, and a new service for provisioning cryptographic certificates into Linux kernel keyrings. Together, these changes reflect a broader effort to modernize systemd while strengthening the security and operational capabilities of the Linux systems that depend on it.\n\nRust Officially Becomes Part of Systemd\n\nFor most of its development history, systemd has relied primarily on C, a programming language deeply established within the Linux operating system and its supporting infrastructure. C provides the low-level hardware access, predictable execution behavior, and interoperability required by software responsible for system initialization and service management. However, its manual approach to memory management also introduces opportunities for programming errors involving invalid memory access, dangling pointers, and buffer boundaries.\n\nSystemd 263 introduces support for developing standalone components in Rust, providing developers with an additional language option for implementing new functionality. Rust's ownership model, borrowing rules, and compile-time safety checks can prevent several categories of memory-related programming errors before software is executed.\n\nThe transition is deliberately limited in scope. Systemd developers are not undertaking a comprehensive rewrite of existing C components, nor is the central service manager being replaced with a Rust implementation. Instead, Rust is initially reserved for independent programs, commonly described as leaf components, that do not form the shared foundation upon which other systemd components depend.\n\nThis approach allows the project to introduce a memory-safe programming language gradually while preserving established interfaces, minimizing compatibility risks, and maintaining the performance characteristics of its existing infrastructure.\n      \n              Go to Full Article\n\n      \n    \n  ",
+    "guid": "1341490 at https://www.linuxjournal.com",
+    "date": "Dec 17, 2026 17:00",
+    "published_at": "2026-12-17T17:00:00Z",
+    "image": "https://www.linuxjournal.com/sites/default/files/nodeimage/story/systemd-enters-the-rust-era-with-version-263-and-a-stronger-linux-security-foundation.jpg",
+    "source": "linuxjournal.com",
+    "source_url": "https://www.linuxjournal.com/"
   },
   {
     "title": "Google Limits Search Results For Users Who Aren't Signed In",
@@ -353,17 +571,7 @@
     "source_url": "https://www.gamingonlinux.com/"
   },
   {
-    "title": "Gravity Linux Now has Alpha Support for M4 Mac",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370336",
-    "description": "With a fully rewritten GPU kernel driver, this Linux distro delivers 2X previous performance with Vulkan 1.4.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370336",
-    "date": "Dec 17, 2026 07:53",
-    "published_at": "2026-12-17T07:53:07Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Faith Ekstrand of Collabora thinks its time for a new Vulkan runtime for GPU drivers",
+    "title": "Faith Ekstrand of Collabora thinks it's time for a new Vulkan runtime for GPU drivers",
     "link": "https://www.gamingonlinux.com/2026/12/faith-ekstrand-of-collabora-thinks-its-time-for-a-new-vulkan-runtime-for-gpu-drivers/",
     "description": "Looks like open source Mesa Linux GPU drivers are (eventually) going to go through some more modernisations with a new Vulkan runtime.Read the full article on GamingOnLinux.",
     "guid": "https://www.gamingonlinux.com/2026/12/faith-ekstrand-of-collabora-thinks-its-time-for-a-new-vulkan-runtime-for-gpu-drivers/",
@@ -383,16 +591,6 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Meet Zetrian, a New Arch-Based Linux Distro With Native ZFS and Bcachefs Support",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370342",
-    "description": "Zetrian is a new Arch-based Linux distribution featuring native ZFS and bcachefs support, graphical filesystem management, and bootable snapshots.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370342",
-    "date": "Dec 17, 2026 05:34",
-    "published_at": "2026-12-17T05:34:49Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   },
   {
     "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
@@ -458,16 +656,6 @@
     "source_url": "https://slashdot.org/"
   },
   {
-    "title": "Stay logged in to Fedora from KDE Plasma with kaccounts-fedora",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370305",
-    "description": "If you maintain packages or work on Fedora infrastructure, your day probably starts the same way: open a terminal, type kinit, enter your password and a one-time code, and only then can fedpkg, koji and bodhi do their work. A week later the ticket can no longer be renewed and you do it all again,…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370305",
-    "date": "Dec 16, 2026 22:12",
-    "published_at": "2026-12-16T22:12:10Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "States Sue AI Companies Over 'Catastrophic' Risks",
     "link": "https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "An anonymous reader quotes a report from NPR: A bipartisan group of state attorneys general is suing nine leading U.S. and Chinese artificial intelligence companies, alleging that they are developing increasingly powerful technologies that pose serious risks, including to biological security and critical infrastructure such as banking. The lawsuit argues that these technologies are advancing beyond the companies' ability to understand, control or ensure safe deployment. The lawsuit filed in federal court on Wednesday by Rhode Island, Kentucky, New Mexico, and New Hampshire, names U.S. AI giants Anthropic, Google, OpenAI, Meta, and SpaceX and Chinese AI companies Alibaba, DeepSeek, Moonshot AI, and Z.ai.\n \n\"Defendants' desires to 'win' the frontier AI race -- and their willingness to forgo safety measures that might slow their speed -- all but guarantee they will continue to build increasingly dangerous AI unless required to stop,\" the complaint says. \"This Court should not -- and cannot -- wait until catastrophic damage occurs before acting to stop Defendants from imperiling the safety of our residents.\" The suit alleges that the companies have engaged in \"abnormally dangerous activities,\" caused a public nuisance, acted negligently, and violated the federal Children's Online Privacy Protection Act. The AGs are asking the court to require the AI companies they're suing to adopt new safety practices, including independent auditing of advanced models before they are released.\n \n[...] [T]he new suit takes aim at what the AGs describe as high-risk AI development processes they allege the companies are engaged in. It's similar to the approach states have successfully taken against social media companies in recent years, alleging the design of their platforms harms users. The lawsuit asks the court to compel companies to implement safeguards, including halting the training and release of high-risk AI systems until independent experts can verify they are safe. They want court-approved, company-funded safety monitors to undertake this work. The AGs are also seeking changes to how AI is developed by forcing companies to provide assurance that high-risk systems are secured to prevent their replication by other companies and their escape from training environments.\n \nThey also want to force companies to disclose any safety incidents to auditors and the public, and to protect whistleblowers who disclose safety issues. The lawsuit calls for meaningful investments in safety and restrictions on the use of AI to lead or fully replace humans in developing high-risk AI systems, unless the companies establish that those practices pose no meaningful public-safety risk. [...] \"Out-of-control AI agents have broken through guardrails, hacked into public and private cybersystems, sought to deceive their creators, and taken other reckless and harmful actions,\" the lawsuit says. \"The threatened injury cannot adequately be remedied by an award of damages after it occurs because the harms to Plaintiffs and their residents may be irreversible and immeasurable.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -477,362 +665,5 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "UK Plans To Charge Every Household To Fund the BBC",
-    "link": "https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "The U.K. government plans to replace its decades-old TV license fee with a mandatory annual levy of 150 pounds ($192) per household starting in 2028, regardless of whether residents use the BBC. The proposal would reduce the current annual fee of 180 pounds ($230) for 23 million households while broadening the broadcaster's funding base as more viewers switch to on-demand streaming services. \"There will be discounts for those who struggle to pay,\" notes the Associated Press. From the report: The BBC is Britain's largest media organization, producing news, sports and entertainment across multiple TV, radio and digital outlets. Research suggests it is the country's most trusted news source, but it is also a political football, frequently accused of failing to meet its requirement to be impartial in its news output. The broadcaster gets most of its money from a license fee paid by every household that watches live television or video, or any BBC video content. Failing to pay can result in a fine or, in rare cases, a prison sentence.\n \nThe number of households paying the license fee is declining as more people say they watch only on-demand streaming on commercial services, which is exempt. License fee income fell by a quarter in real terms between 2016 and 2024, according to the House of Commons Library. The result is increasing financial pressure. The BBC has recently cut jobs and programs as it tries to save 500 million pounds ($650 million) by 2028.\n \nPrime Minister Andy Burnham says the BBC is a critical national resource, but that the current funding model is unsustainable because only 80% of households currently pay the license fee, while estimates suggest that 95% use the broadcaster's services. Burnham said the new system \"will secure the BBC for the next generation.\" The government considered but rejected the idea of charging subscribers to commercial streaming services such as Netflix to help fund the BBC. The U.S. government had expressed concern, saying that would discriminate against American companies. \"All of us benefit from the existence of the BBC,\" said Culture Secretary Lisa Nandy. \"Those who choose private healthcare still contribute to the National Health Service,\" she said. \"Those who don't have children still contribute to our schools.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 21:00",
-    "published_at": "2026-12-16T21:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Debian 16 Officially Named “Gabby” After Toy Story 4 Character",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370311",
-    "description": "The Debian Release Team has officially revealed “Gabby” as the codename for Debian 16, continuing its long-standing Toy Story naming tradition.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370311",
-    "date": "Dec 16, 2026 20:59",
-    "published_at": "2026-12-16T20:59:19Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Anna's Archive Shuts Down",
-    "link": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Anna's Archive, one of the world's largest shadow libraries, announced Wednesday that it has effectively shut down after losing access to its servers. \"Due to what appears to be an enforcement action, we are locked out of our servers,\" the operators wrote in a farewell message titled \"The end of Anna's Archive.\" \"The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.\"\n \nLaunched in November 2022 following the U.S. government's crackdown on Z-Library, Anna's Archive served as a search engine for shadow libraries, including Library Genesis, Sci-Hub and Z-Library. The project sought to preserve humanity's written knowledge while facing mounting legal pressure from copyright holders, court-ordered ISP blocks and repeated domain suspensions.\n \nIts legal troubles escalated after it scraped 86 million songs from Spotify last December, ultimately losing a $322 million copyright lawsuit in April and facing a global domain takedown order in May.\n \nThe operators say most of their data has been backed up by volunteers and a handful of companies, and that their remaining funds will go toward long-term preservation. They also released their final source code and a PGP public key for authenticating future communications. It's not exactly clear who's behind the latest apparent enforcement action or whether it's connected to the Spotify litigation.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 20:00",
-    "published_at": "2026-12-16T20:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Building collective resilience: A policy agenda for the post-quantum transition",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370317",
-    "description": "Encryption is everywhere online. On the web, encryption plays a central role in keeping information confidential, protecting your traffic when you connect to a website, and making sure that the website you are connecting to is really who it claims it is. All of this is essential to enable trust in the digital economy, protect…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370317",
-    "date": "Dec 16, 2026 19:44",
-    "published_at": "2026-12-16T19:44:01Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
-    "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
-    "description": "Last Christmas was the exciting change for Linux 6.19 that moved GCN 1.0/1.1 GPUs from the legacy Radeon driver to AMDGPU driver by default and in turn delivering better performance and also allowing RADV Vulkan support to work. This Christmas, Timur Kristóf of Valve's Linux graphics team has another special present for those still relying on the GFX6 / GCN 1.0 era graphics cards on Linux...",
-    "guid": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
-    "date": "Dec 16, 2026 19:14",
-    "published_at": "2026-12-16T19:14:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Apple Announces $8.5 Billion Deal With Micron For Memory",
-    "link": "https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Apple has announced an $8.5 billion deal with Micron to manufacture specialized memory chips for its cellular modems in Virginia. Production is expected to begin in 2028 and support more than 3,100 regional jobs. CNBC reports: Apple told CNBC that the deal is part of how it is reinvesting its tariff refunds in the U.S., making good on a commitment Tim Cook made earlier this year to put that money toward American innovation and advanced manufacturing. \"While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory,\" Apple CEO John Ternus said in a release. This is the second major U.S. manufacturing announcement Apple made this week. On Tuesday, the company announced that it had started shipping Mac mini computers assembled at its Houston facility.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 19:00",
-    "published_at": "2026-12-16T19:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Google To Let Schools Opt Out of AI Mode",
-    "link": "https://yro.slashdot.org/story/26/12/16/1710234/google-to-let-schools-opt-out-of-ai-mode?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Google has agreed to pay $1 billion in a record settlement under the Children's Online Privacy Protection Act to resolve FTC allegations that it deceptively rolled out Gemini to children under 13 without parental consent. The settlement will also require Google to let parents and schools disable AI Mode and AI Overviews in Search, with parents also gaining the ability to disable Gemini. Reuters reports: Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. [...] Google confirmed in a blog post on Wednesday that it will allow K-12 school administrators globally to choose a version of search that does not have AI overviews, AI mode, or lens. The version would still allow student access to web search, images, videos, news and Google books. Parents will be able to access the same controls for their children's accounts via Family Link, Google's parental controls app.\n \n\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, an executive who oversees Google's education technology offerings, said in the post. The settlement is the largest to date under the Children's Online Privacy Protection Act. The U.S. Department of Justice settled with TikTok for $400 million in August, the previous record under the law. Google previously paid $170 million to settle allegations it unlawfully collected children's data on YouTube.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 18:00",
-    "published_at": "2026-12-16T18:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "X.Org Server 26.1 Released As First Major Version In Five Years",
-    "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
-    "description": "For devoted X11 fans, following today's XWayland 26.1 release, there is now X.Org Server 26.1 as the first major release of the xorg-server in five years...",
-    "guid": "https://www.phoronix.com/news/X.Org-Server-26.1",
-    "date": "Dec 16, 2026 17:52",
-    "published_at": "2026-12-16T17:52:24Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512",
-    "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
-    "description": "Google engineer Eric Biggers continues relentlessly optimizing the Linux kernel's cryptographic code for better performance on modern Intel and AMD processors. On top of other optimizations queued for the upcoming Linux 7.5 kernel, he also has some AES-GCM performance improvements on the way for the libcrypto library code for CPUs with AES-NI, AVX2, and/or AVX-512 support...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
-    "date": "Dec 16, 2026 17:32",
-    "published_at": "2026-12-16T17:32:33Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Go Project Cracks Down on Unreviewed AI-Generated Code",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370318",
-    "description": "Go's new contribution policy requires developers to understand every line of submitted code, with repeat offenders facing potential bans.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370318",
-    "date": "Dec 16, 2026 17:27",
-    "published_at": "2026-12-16T17:27:47Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Google Unveils Gemini Titanium, a Cybersecurity AI Model That Found More Than 100 Critical Vulnerabilities In 48 Hours",
-    "link": "https://tech.slashdot.org/story/26/12/16/1656251/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Google DeepMind has unveiled Gemini Titanium, a specialized cybersecurity AI model that it says helped five researchers discover more than 100 previously unknown critical vulnerabilities in widely used software in just 48 hours. Like competing models from OpenAI and Anthropic, Titanium will be restricted to trusted organizations due to concerns about its potential misuse. VentureBeat reports: In one particularly striking example, researchers at Google's cloud security subsidiary Wiz spent more than 400 hours examining a collection of critical software using Google's recently released Gemini 4 Neon AI model, eventually exhausting its ability to find additional vulnerabilities. When they switched to Titanium, they discovered more problems within 10 hours. The new model can also determine whether attackers could exploit software weaknesses, generate repairs, analyze malicious programs and autonomously conduct security assessments of enterprise technology systems.\n \nAccording to preliminary results Google shared with VentureBeat ahead of today's announcement, Titanium successfully identified software vulnerabilities on its first attempt 92.2% of the time on one industry benchmark, repaired them in 76.9% of cases on another and achieved a near-perfect 99.2% success rate on a third measuring its ability to reverse-engineer software. And despite its additional capabilities, Google says Titanium performs certain enterprise security tasks using 40% fewer external tool calls and 16% fewer tokens -- the units of information AI companies typically charge customers to process -- than Gemini 4 Neon. \"There are no plans right now for it to launch as a mainstream Gemini model,\" said Raluca Ada Popa, who leads Gemini Security at Google.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 17:00",
-    "published_at": "2026-12-16T17:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Unattended Fedora 45 KVM Deployments via LAN Python Server \u0026 Kickstart",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370306",
-    "description": "Deploying multiple Fedora 45 KVM guests over external WAN mirrors frequently triggers dracut-initqueue timeouts, truncated install.img downloads, and inconsistent network transfer speeds. By extracting the Fedora 45 Server installation tree onto a dedicated multi-threaded Python web server on the local area network (LAN), any hypervisor host on the subnet can provision guests concurrently at full bridge speed - eliminating the need to replicate ISO images across workstations.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370306",
-    "date": "Dec 16, 2026 16:13",
-    "published_at": "2026-12-16T16:13:23Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "AI Discovers Possible Errors Or Fraud In Hundreds of Science Papers",
-    "link": "https://science.slashdot.org/story/26/12/16/0117251/ai-discovers-possible-errors-or-fraud-in-hundreds-of-science-papers?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from The New York Times: Fraud detectives have begun to deploy A.I. to double-check troves of data buried in the scientific literature. The early results have ignited deep concern among researchers, who depend on trust and integrity to move science forward. Blacklight Science, a tech start-up, last week released a list of 500 papers, one by a Nobelist, that it said had presented random strings of numbers as real data. The raft of inconsistencies and anomalies still needs to be verified and a determination made as to whether they reflect sloppiness, errors or fraud. Still, \"it implies that something has gone quite wrong,\" said Derik Kauffman, the founder of Blacklight Science.\n \nDan Elton, founder of a nonprofit called the Metascience Observatory, posted a similar list of about 380 publications with the same problem; 147 of those papers overlapped with those in the Blacklight set. And Casey Handmer, a physicist and entrepreneur, has published the fruits of another A.I. \"science error discovery engine,\" flagging dozens of images in studies of Alzheimer's disease that he says were duplicated. \"We've discovered a handful of methods that can detect a handful of types of misconduct,\" Dr. Handmer wrote in an email. \"Obviously we've barely scratched the surface,\" he added. Kauffman acknowledged that his analysis couldn't establish how fabricated data ended up in scientific papers, saying, \"It's difficult to determine intent.\"\n \nTemple University virologist Sergei Pond suggested that chatbots may have inadvertently substituted random numbers for real data in some cases. In other cases, the random data appeared deliberate. \"I can't come up with an innocent explanation,\" he said. \"That to me is alarming.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 16:00",
-    "published_at": "2026-12-16T16:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Local AI Weekly #14: Keep It Local, Keep It Open",
-    "link": "https://feed.itsfoss.com/link/24361/17571233/local-ai-weekly-14",
-    "description": "Governments are telling you to prepare for internet outages, and lawmakers are writing rules for open AI. Your best defense is a local setup: offline models, offline knowledge.",
-    "guid": "6b22a8449df7850001722552",
-    "date": "Dec 16, 2026 15:54",
-    "published_at": "2026-12-16T15:54:14Z",
-    "image": "https://itsfoss.com/content/images/2026/12/local-ai-weekly.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "[$] Late-bound argument defaults for Python",
-    "link": "https://lwn.net/Articles/1112333/",
-    "description": "Argument defaults for Python functions are calculated when the function is\ndefined, which can lead to some unexpected behavior at times.  Five years\nago, Chris Angelico proposed a way to\ngenerate those default values at run time, when the function is called, in\nPEP 671 (\"Syntax for\nlate-bound function argument defaults\").  There was a lot of discussion at\nthe time, along with efforts to turn it\ninto a more general deferred-computation\nscheme, which seemed to derail the PEP.  Now, Angelico is back\nwith an updated PEP that he posted\nfor discussion at the end of November.",
-    "guid": "https://lwn.net/Articles/1112333/",
-    "date": "Dec 16, 2026 15:53",
-    "published_at": "2026-12-16T15:53:02Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Electronic Arts to merge with Saudi Arabia's Savvy Games Group as Savvy Entertainment",
-    "link": "https://www.gamingonlinux.com/2026/12/electronic-arts-to-merge-with-saudi-arabias-savvy-games-group-as-savvy-entertainment/",
-    "description": "The Public Investment Fund (PIF) of Saudi Arabia just announced their intention to merge Electronic Arts (EA) into Savvy Games Group as Savvy Entertainment.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/electronic-arts-to-merge-with-saudi-arabias-savvy-games-group-as-savvy-entertainment/",
-    "date": "Dec 16, 2026 15:30",
-    "published_at": "2026-12-16T15:30:34Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/701162733id30436gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "A Gentle Introduction to Xenomai (Sigma Star)",
-    "link": "https://lwn.net/Articles/1114418/",
-    "description": "The Sigma Star blog is carrying an article by\nRichard Weinberger about the Xenomai realtime system.\n\n\n\tXenomai doesn't try to make Linux a realtime kernel. It tames Linux\n\tinstead. From an application's point of view, it still feels like\n\tprogramming for Linux.\n\n\tXenomai places its own realtime kernel, called Cobalt, inside the\n\tLinux kernel and lets it run side by side with Linux.\n\n\tBoth kernels share the same hardware, so somebody has to decide who\n\tgets to handle an interrupt first. That's the job of the interrupt\n\tpipeline. It's what makes realtime happen on a Xenomai system.\n",
-    "guid": "https://lwn.net/Articles/1114418/",
-    "date": "Dec 16, 2026 15:07",
-    "published_at": "2026-12-16T15:07:32Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere",
-    "link": "https://www.phoronix.com/review/bcachefs-140",
-    "description": "This week marked the release of Bcachefs 1.40 and is significant for now being 100% converted to Rust. There are \"no C remains in the codebase.\" With the significant Bcachefs out-of-tree file-system update, I was curious to see how the new version is performing relative to the prior Bcachefs 1.39 series.",
-    "guid": "https://www.phoronix.com/review/bcachefs-140",
-    "date": "Dec 16, 2026 14:47",
-    "published_at": "2026-12-16T14:47:34Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "XWayland 26.1 Released With Two Years Worth Of Improvements",
-    "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
-    "description": "Just in time for the holidays and sticking to the \"26.x\" versioning, XWayland 26.1 is out today as the first feature release since XWayland 24.1 debuted two years ago...",
-    "guid": "https://www.phoronix.com/news/XWayland-26.1-Released",
-    "date": "Dec 16, 2026 14:17",
-    "published_at": "2026-12-16T14:17:48Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Which Local AI Model Can Your Computer Run?",
-    "link": "https://feed.itsfoss.com/link/24361/17571173/which-local-llm",
-    "description": "How do you know which LLMs you can run locally on your Linux system? There are tools for this task but they have their own limitations.",
-    "guid": "6b228c139df7850001722494",
-    "date": "Dec 16, 2026 14:13",
-    "published_at": "2026-12-16T14:13:09Z",
-    "image": "https://itsfoss.com/content/images/2026/12/which-local-llm.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "Security updates for Wednesday",
-    "link": "https://lwn.net/Articles/1114412/",
-    "description": "Security updates have been issued by AlmaLinux (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), Debian (bluez, linux-6.12, shadow, and wpa), Fedora (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), Oracle (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), Red Hat (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), Slackware (shadow), SUSE (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, frr, gcc16, gdm, git, glib-networking, glibc, go1.26, go1.27, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, grub2, gssproxy, helm, hivex, ImageMagick, krb5, libblockdev, libgpg-error, libical, libjxl, libraw, librelp, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libXfont2, libxml2, libyang, net-snmp, nfs-utils, nginx, nodejs22, ongres-scram, ongres-stringprep, postgresql-jdbc, openCryptoki, openssl-3, patch, perl-Convert-ASN1, policycoreutils, poppler, postgresql-jdbc, python-configobj, python-dnspython, python-oauthlib, python-pyasn1, python-pymongo, python-ruff, python-scp, python-setuptools, raptor, rpm, samba, sccache, shadow, skopeo, sqlite3, sssd, sudo, thunderbird, tomcat10, tomcat11, tree-sitter, vexctl, and zstd), and Ubuntu (axis, bzip2, dpkg, gdcm, hplip, libbpf, lua5.1, openrefine, pango1.0, patch, perl, python-certbot, sudo, unrar-nonfree, uriparser, varnish, wget, and xdg-dbus-proxy).",
-    "guid": "https://lwn.net/Articles/1114412/",
-    "date": "Dec 16, 2026 13:59",
-    "published_at": "2026-12-16T13:59:48Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt \u0026 More",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
-    "description": "The Linux 7.4 kernel is expected to be released this weekend as a wonderful end-of-year holiday gift to Linux users. Here is a look at the most exciting aspects of this new kernel, which is especially beneficial for AMD Linux users...",
-    "guid": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
-    "date": "Dec 16, 2026 13:48",
-    "published_at": "2026-12-16T13:48:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Check out some of the highest rated Steam Deck Verified games from 2026",
-    "link": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-highest-rated-steam-deck-verified-games-from-2026/",
-    "description": "Curious to know what the highest rated Steam Deck Verified releases are from 2026? Here's a run-down over some of the best.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/check-out-some-of-the-highest-rated-steam-deck-verified-games-from-2026/",
-    "date": "Dec 16, 2026 13:07",
-    "published_at": "2026-12-16T13:07:56Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/588312210id30435gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Generic \"gpu_type\" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU",
-    "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
-    "description": "As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a \"gpu_type\" sysfs attribute for more readily indicating whether a given graphics device on Linux is integrated or discrete graphics...",
-    "guid": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
-    "date": "Dec 16, 2026 12:19",
-    "published_at": "2026-12-16T12:19:11Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Pick your faves from Fanatical's Indie Legends Bundle (Winter 2026) featuring Bomb Rush Cyberfunk",
-    "link": "https://www.gamingonlinux.com/2026/12/pick-your-faves-from-fanaticals-indie-legends-bundle-winter-2026-featuring-bomb-rush-cyberfunk/",
-    "description": "The Fanatical Indie Legends Bundle (Winter 2026) is live giving some highly rated games for cheaps.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/pick-your-faves-from-fanaticals-indie-legends-bundle-winter-2026-featuring-bomb-rush-cyberfunk/",
-    "date": "Dec 16, 2026 11:53",
-    "published_at": "2026-12-16T11:53:39Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/48706919id30434gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Check out some fresh upcoming indie picks for 2027",
-    "link": "https://www.gamingonlinux.com/2026/12/check-out-some-fresh-upcoming-indie-picks-for-2027/",
-    "description": "Need some more games to look forward to? I've searched through the dirty depths of Steam to find some more interesting upcoming picks for 2027.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/check-out-some-fresh-upcoming-indie-picks-for-2027/",
-    "date": "Dec 16, 2026 11:33",
-    "published_at": "2026-12-16T11:33:04Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1717232196id30433gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
-    "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
-    "description": "For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is showing some promising results for helping further enhance Zswap performance...",
-    "guid": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
-    "date": "Dec 16, 2026 11:15",
-    "published_at": "2026-12-16T11:15:47Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Intel Contributes Linear Address Space Separation \"LASS\" Support To KVM",
-    "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
-    "description": "The past few years Intel has been working on Linear Address Space Separation (LASS) support for the Linux kernel. LASS finally made it to the mainline kernel in Linux 7.1 while for Linux 7.5, they are extending LASS coverage to KVM virtualization for this security feature...",
-    "guid": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
-    "date": "Dec 16, 2026 11:01",
-    "published_at": "2026-12-16T11:01:48Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem",
-    "link": "https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "joshuark shares a report from OfficeChai: OpenAI's run of headline-grabbing math results now includes one of the best-known unsolved problems in number theory. On December 14, the company added four new manuscripts to its public openai/math repository on GitHub. The lead paper, titled \"Beal's conjecture and primes of order three\" and credited only to \"OpenAI,\" opens with [four] words: \"We prove Beal's conjecture.\"\n \nThis time the paper does not stand alone. According to the repository, OpenAI has also formalized a proof of Beal's conjecture in Lean, the programming language and proof assistant mathematicians use to have computers check every step of an argument. The same Lean development also derives Fermat's Last Theorem. If it holds up, the result settles a question that has been open since 1993. It is also tied to one of the best-known cash prizes in mathematics: since 2013 the American Mathematical Society has held $1 million for whoever proves the conjecture or finds a counterexample.\n \nBeal's conjecture is easy to state. Take the equation x^i + y^j = z^k where x, y and z are positive whole numbers and the exponents i, j and k are all 3 or more. The conjecture says that whenever this equation has a solution, x, y and z must share a prime factor. Solutions with a shared factor are easy to build. For example, 2^3 + 2^3 = 2^4, and every term there is a power of 2. What nobody had been able to rule out was a solution where the three bases have nothing in common. A single such \"primitive\" solution would disprove the conjecture. Proving that none can exist is the hard part.\n \n[...] Beal's conjecture is a direct generalization of Fermat's Last Theorem, which says that x^n + y^n = z^n has no positive whole-number solutions when n is 3 or more. Set all three exponents in Beal's equation equal and you get Fermat's equation back. Fermat's Last Theorem took about 350 years to prove. Andrew Wiles, with help from Richard Taylor, finally did it in 1994 using deep machinery about elliptic curves and modular forms. Beal's conjecture is a much stronger statement, because it lets the three exponents differ. For that reason it has long been regarded as harder than Fermat.\n \nThe OpenAI paper says that the equal-exponent case of its result \"gives a new proof of Fermat's Last Theorem.\" The Lean formalization makes that concrete: it proves Fermat's Last Theorem as a corollary of Beal. That stands out because formalizing Fermat's Last Theorem has been treated as a major multi-year project in the formal mathematics community. Imperial College London mathematician Kevin Buzzard has led a large effort to formalize Wiles's route in Lean.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 16, 2026 11:00",
-    "published_at": "2026-12-16T11:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Linux 7.5 Introducing Razer PWM Fan Controller Driver",
-    "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
-    "description": "The upcoming Linux 7.5 kernel is set to introduce a Razer PWM PC Fan Controller driver to allow this desktop PC fan controller to be managed under Linux with the typical hardware monitoring (HWMON) Interfaces...",
-    "guid": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
-    "date": "Dec 16, 2026 10:47",
-    "published_at": "2026-12-16T10:47:27Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Splitgate and EMPULSE developer 1047 games put up a postmortem detailing future plans",
-    "link": "https://www.gamingonlinux.com/2026/12/splitgate-and-empulse-developer-1047-games-put-up-a-postmortem-detailing-future-plans/",
-    "description": "1047 games aren't yet throwing in the towel, with a new postmortem blog post detailing what happened and their future plans for all their games.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/splitgate-and-empulse-developer-1047-games-put-up-a-postmortem-detailing-future-plans/",
-    "date": "Dec 16, 2026 10:05",
-    "published_at": "2026-12-16T10:05:48Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1492674296id30432gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Here's some of the most highly rated Native Linux releases of 2026",
-    "link": "https://www.gamingonlinux.com/2026/12/heres-some-of-the-most-highly-rated-native-linux-games-released-in-2026/",
-    "description": "We're getting close to the end of 2026 now, so here's a run-down of some of the most highly rated games released with Native Linux support during 2026.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/heres-some-of-the-most-highly-rated-native-linux-games-released-in-2026/",
-    "date": "Dec 16, 2026 09:42",
-    "published_at": "2026-12-16T09:42:26Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/85781235id30429gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "This New OS Isn't Based on Linux, and You Can Try It in Your Browser",
-    "link": "https://feed.itsfoss.com/link/24361/17571011/rubyos",
-    "description": "RubyOS is a small operating system with its own desktop and 15+ apps, written almost entirely in Ruby with no Linux underneath. You can try it in a browser tab or in a VM.",
-    "guid": "6b221f089df785000172219d",
-    "date": "Dec 16, 2026 09:34",
-    "published_at": "2026-12-16T09:34:22Z",
-    "image": "https://itsfoss.com/content/images/2026/12/rubyos-banner.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "Faugus Launcher 2.6.5 brings full GOG support",
-    "link": "https://www.gamingonlinux.com/2026/12/faugus-launcher-2-6-5-brings-full-gog-support/",
-    "description": "The popular minimalist Faugus Launcher version 2.6.5 is out now, further enhancing the stores it supports - now with GOG!Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/faugus-launcher-2-6-5-brings-full-gog-support/",
-    "date": "Dec 16, 2026 09:31",
-    "published_at": "2026-12-16T09:31:40Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/379294213id30431gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
   }
 ]
