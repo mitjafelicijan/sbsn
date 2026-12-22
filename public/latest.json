@@ -1,5 +1,149 @@
 [
   {
+    "title": "Could This be the Future of KDE Plasma Desktop?",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370499",
+    "description": "There is this new project that is reimagning KDE Plasma and giving it a glassy look.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370499",
+    "date": "Dec 22, 2026 04:33",
+    "published_at": "2026-12-22T04:33:55Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "SpaceX Launches Starship Aiming For First Double-Catch",
+    "link": "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from AFP.com: SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 meters (407 feet) tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 3:00 pm (2100 GMT). Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms. The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon. Last month, SpaceX successfully caught Starship's upper stage for the first time but a fuel issue forced the Super Heavy booster to splash down in the Gulf of Mexico. Recovering both stages in a single flight would mark a major milestone toward fully reusable orbital rockets and significantly lower launch costs.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 03:30",
+    "published_at": "2026-12-22T03:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "SparkyLinux 8.5 Released with Linux Kernel 7.4 Support and Debian 13.8 Base",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370502",
+    "description": "Based on and fully compatible with the Debian 13.8 “Trixie” repositories, SparkyLinux 8.5 ships with Linux 6.12.122 LTS as the default kernel on the live system, as well as support for Linux 7.4 and 6.18.70 LTS kernels.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370502",
+    "date": "Dec 22, 2026 03:23",
+    "published_at": "2026-12-22T03:23:06Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Is This the Ultimate VMFS Alternative for Proxmox?",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370501",
+    "description": "Learn about CetraFS, a Proxmox VMFS alternative offering clustered SAN storage, thin-provisioned QCOW2 disks, snapshots, and native multipathing integration.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370501",
+    "date": "Dec 22, 2026 02:04",
+    "published_at": "2026-12-22T02:04:55Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux 7.5 Prepares Attestation Subsystem",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
+    "description": "The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
+    "date": "Dec 22, 2026 02:00",
+    "published_at": "2026-12-22T02:00:44Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
+    "link": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
+    "description": "While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer \"KCSAN\" support for Rust...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
+    "date": "Dec 22, 2026 01:35",
+    "published_at": "2026-12-22T01:35:15Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
+    "link": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8",
+    "description": "The latest open-source Intel Mesa graphics driver improvements to land in the mainline codebase prior to closing out 2026 is getting ready the FP8 support debuting with the Intel Xe35 graphics IP version, which is found initially for Nova Lake P and Crescent Island (Intel GPU D Series) hardware...",
+    "guid": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8",
+    "date": "Dec 22, 2026 01:20",
+    "published_at": "2026-12-22T01:20:02Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.4: HDMI 2.0 scrambling, Mali GPU improvements, Rockchip USB-C \u0026 more",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370519",
+    "description": "Just in time for Christmas, Linux kernel 7.4 brings 171 patches from 14 Collabora engineers, advancing graphics and display drivers, MediaTek and Rockchip hardware support, Rust-based GPU development, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370519",
+    "date": "Dec 21, 2026 23:46",
+    "published_at": "2026-12-21T23:46:22Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "'Aliens' and 'Terminator' Actor Lance Henriksen Dies At 86",
+    "link": "https://entertainment.slashdot.org/story/26/12/21/1949240/aliens-and-terminator-actor-lance-henriksen-dies-at-86?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Lance Henriksen, the actor best known for playing the android Bishop in James Cameron's Aliens (1986) and Detective Vukovich in The Terminator (1984), has died at 86. Henriksen also starred in Chris Carter's supernatural crime series Millennium and appeared in Close Encounters of the Third Kind, Near Dark and Alien 3. The BBC reports: His partner, Jane Henriksen, told The Associated Press on Monday that the actor died in Washington state on Thursday and shared an obituary written by family friend and longtime collaborator Joseph Maddrey, titled \"Not Bad for a Human.\" Maddrey wrote a memoir with Henriksen under the same title in 2011. Maddrey said that growing up in New York, the young Henriksen watched a biopic that set him on a course and made him realize he wanted to live \"a thousand lifetimes\" through acting.\n \nHe described Henriksen as \"a committed film actor, an obsessive potter and a natural-born storyteller,\" emphasizing his love of \"new adventures\" and his collaboration with other artists. In a profile for The New York Times in 1996, the \"Millennium\" cinematographer described him as \"the American Max von Sydow.\" \"You don't get invited into this business,\" Henriksen told The New York Times in 1996. \"They were hiring me as a bad guy because I would take the roles. I had a choice: am I an actor who is working or am I an actor who is out of work? I'll go in there and give the character I'm doing some legitimacy, or at least try.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 21, 2026 23:00",
+    "published_at": "2026-12-21T23:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
+    "link": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
+    "description": "Linux 7.5 landed a patch today so VMScape security mitigations are no longer unnecessarily applied to new AMD Zen 6 Ryzen and EPYC processors...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
+    "date": "Dec 21, 2026 22:42",
+    "published_at": "2026-12-21T22:42:29Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370509",
+    "description": "Juno Computers announces today that the latest generation of their Linux-powered tablet, Juno Tab 4 Wi-Fi, is now officially available for purchase.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370509",
+    "date": "Dec 21, 2026 22:29",
+    "published_at": "2026-12-21T22:29:07Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Meta Launches Muse Network To Let AI Agents Talk to Each Other",
+    "link": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Meta is rolling out Muse Network, an opt-in feature that allows users' personal AI assistants to communicate directly with one another to coordinate plans, collaborate on projects and handle follow-ups without human intervention. The Tech Buzz reports: The concept is straightforward but represents a fundamental shift in how AI assistants operate. Instead of you asking your Muse to draft a message that you send to a friend who then asks their Muse for a response, the two Muses can now negotiate directly. Planning a dinner with four friends? Your Muse checks everyone's calendars, finds overlapping availability, suggests restaurants based on collective preferences, and books a reservation. Working on a team project? The Muses can coordinate deadlines, share updates, and flag conflicts without cluttering your inbox.\n \n[...] The technical challenge here isn't trivial. Multi-agent systems need to handle authentication, privacy boundaries, conflicting instructions, and coordination failures. What happens when your Muse and your friend's Muse disagree about priorities? How much autonomy should an agent have when negotiating on your behalf? Meta hasn't detailed the guardrails, but the company is clearly positioning this as an opt-in feature where you control which contacts can connect their Muses to yours.\n \nThe feature is rolling out now to Muse users, though Meta hasn't specified availability timelines for different regions or platforms. [...] What's notably absent from the announcement is any mention of enterprise or business use cases. Meta is positioning this as a consumer feature for coordinating with friends and family, but the underlying technology has obvious applications for workplace collaboration. Whether Meta plans a separate business tier or will let organic adoption drive enterprise use remains unclear.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 21, 2026 22:00",
+    "published_at": "2026-12-21T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.4 boosts TCP performance and advances network hardware offload",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370520",
+    "description": "For networking professionals, the Linux 7.4 release integrates a series of new and enhanced capabilities that could have a significant impact on enterprise, hyperscaler and carrier operations. Linux serves as the foundation for many network operating systems that power switching and routing equipment.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370520",
+    "date": "Dec 21, 2026 21:20",
+    "published_at": "2026-12-21T21:20:12Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research",
+    "link": "https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, describing them as \"smarter models for everyday coding and professional work.\" However, the biggest news surrounding the releases, reports The Verge, is the introduction of new restrictions on advanced AI research aimed at preventing what Anthropic co-founder Sam McCandlish called \"an intelligence explosion that humans can't control.\" From the report: Anthropic has Anthropic co-founder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He said the decision was to help slow down some aspects of AI R\u0026D, or the ability of AI to self-improve.\n \n\"AI is becoming better at finding algorithms that make AI more powerful,\" McCandlish wrote. \"When such algorithms are discovered, they're hard to keep under wraps. I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control.\"\n \n[...] In an Anthropic release, the company wrote that the new safeguards would appear in the form of existing biology and cyber safeguards, as well as \"new measures to prevent cryptanalysis, and protections against advanced AI R\u0026D (Opus 5.6 only) and misuse in visual outputs.\" Security teams and life scientists, the company said, can apply for some exemptions to the safeguards via Anthropic's verification programs. The company also said that since it was \"starting out cautious,\" some \"harmless requests may be blocked\" and that the company would narrow the safeguards over time as it did with Claude Fable 5.\n \nMcCandlish wrote in his blog post, \"We expect this approach to be unpopular, and we know it's already frustrated some of our customers. But we think it's the right thing to do for safety, and an important way to reduce the risks of accelerating AI development.\" \nThe System Card for Opus 5.6 and Sonnet 5.6 can be found here (PDF).\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 21, 2026 21:00",
+    "published_at": "2026-12-21T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
     "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
     "link": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
     "description": "For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization...",
@@ -62,6 +206,16 @@
     "source_url": "https://slashdot.org/"
   },
   {
+    "title": "Git 2.98.0 released",
+    "link": "https://lwn.net/Articles/1115628/",
+    "description": "Git maintainer Junio Hamano has announced\nGit 2.98.0, which includes contributions from 161 people—83 of whom are\nfirst-time contributors. A few of the notable changes include the addition of a\nsquash subcommand for git history, a new Git tutorial written by Julia Evans, more consistent command-line\ninterfaces, and more. See the announcement for full details.\n\nAstute readers may have noticed the version bump from Git 2.56.x to\n2.98.0; the project is preparing for\nthe long-awaited 3.0 release in 2027.",
+    "guid": "https://lwn.net/Articles/1115628/",
+    "date": "Dec 21, 2026 18:07",
+    "published_at": "2026-12-21T18:07:43Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
     "title": "Capital One to Buy Online Seller Cars.com for $993 Million",
     "link": "https://tech.slashdot.org/story/26/12/21/1712237/capital-one-to-buy-online-seller-carscom-for-993-million?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Capital One has agreed to acquire Cars.com for approximately $993 million in cash, reports Bloomberg. The deal, expected to close in the first quarter of 2027, would expand Capital One's auto-lending business by giving it access to more than 24 million monthly Cars.com users. From the report: Cars.com, based in Chicago, lets shoppers search nearby auto dealers using filters such as make, model year and distance to dealership, as well as allowing them to put their cars up for sale. Buyers can also get prequalified for loans within a few minutes. Capital One already has similar tools -- Auto Navigator and Dealer Navigator -- that let people search for automobiles and receive prequalification for a loan, and help dealerships adjust financing terms in real time. \"Bringing our two businesses together will generate new growth opportunities, expand our customer and dealer franchises, deepen our dealer relationships, and create meaningful long-term value for shareholders,\" Capital One Chief Executive Officer Richard Fairbank said in the statement.\n \nFairbank said competition in auto lending has increased, likening it to the credit-card business. \"The competition is pretty intense right now,\" he said. \"It's probably not crazy, but people are stepping into this.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -71,16 +225,6 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Git 2.98 Released In Closing In On Git 3.0",
-    "link": "https://www.phoronix.com/news/Git-2.98-Released",
-    "description": "Succeeding the current Git 2.56 stable release today is now Git 2.98 in approaching the long-anticipated Git 3.0 release...",
-    "guid": "https://www.phoronix.com/news/Git-2.98-Released",
-    "date": "Dec 21, 2026 17:51",
-    "published_at": "2026-12-21T17:51:08Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
   },
   {
     "title": "Faster 4K Direct I/O Reads With Linux 7.5",
@@ -214,17 +358,6 @@
     "published_at": "2026-12-21T13:27:57Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Could This be the Future of KDE Plasma Desktop?",
-    "link": "https://feed.itsfoss.com/link/24361/17574372/kde-oxygen-labs-experiments",
-    "description": "There is this new project that is reimagning KDE Plasma and giving it a glassy look. ",
-    "guid": "6b28d529ded51a00019a7ef2",
-    "date": "Dec 21, 2026 12:57",
-    "published_at": "2026-12-21T12:57:57Z",
-    "image": "https://itsfoss.com/content/images/2026/12/kde-glassy-look-experiment.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
   },
   {
     "title": "Linux Kernel 7.4 Officially Released, This Is What’s New",
@@ -533,27 +666,6 @@
     "source_url": "https://slashdot.org/"
   },
   {
-    "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370459",
-    "description": "Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they began leveraging AI in their efforts and that seems to have helped accelerate their efforts…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370459",
-    "date": "Dec 20, 2026 22:31",
-    "published_at": "2026-12-20T22:31:25Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Dune Director, Actor Criticize AI as 'Dunesday' Smashes Box Office Records",
-    "link": "https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Deadline shares news about the director of Dune: Part Three\n:\n\nAs Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there's \"a lot of computer-generated images\" in the concluding installment of his cinematic saga, \"there's no AI in the film.\" \n\n\"I don't judge filmmakers who are using AI,\" he noted to the Los Angeles Times. \"There's no good or bad or anything. As long as it is a tool, an extension of human creativity, that's OK. But if it replaces human creativity, then there's a problem.\" \n\nVilleneuve continued, \"And I will say that, for me as a filmmaker, the thing I will remember is not watching a movie, it's making a movie. It's the idea of the process. And that's why during that process, I know that I need to improve as a filmmaker and as human. I reach my limits and I need to push those limits. If I'm in front of a computer with a prompt and write something, there's nothing there. There's no learning, there's no knowledge, there's no experience of life. It's just a regurgitation of things that have been done before.\" \nFrom the Los Angeles Times:\n\nAs an example, Villeneuve brings up the Oscar-winning actor who has appeared in all three of his Dune\" movies portraying one of Paul Atreides' most loyal followers. \"If you want to see what Javier Bardem will do next as a performer, only Javier Bardem can produce that,\" Villeneuve says. \"AI Javier Bardem will just do whatever he has done before. He will not create what Javier Bardem will do, which is something totally unseen, unpredictable and out there. The human has the capacity to step into the unknown, not AI. And that, I think, is important.\" \n\nThe article, which also interviewed Dune actress Anya Taylor-Joy, concludes that she and director Denis Villeneuve \"are still both looking to create something new, something previously unseen, something touched by magic.\" \nAnd actor Timothee Chalamet (who plays Paul Atreides in the Dune movies) shared his own thoughts on live TV last night as he ended his evening of hosting Saturday Night Live:\n\n\nTimothee Chalamet: \"I'm not trying to dampen the mood, but this is a big platform. I'm no expert on this subject, I got no moral high ground. But the people that are experts on this artificial intelligence stuff, they're saying we need guardrails. I'm no expert on this. I basically have no clue what I'm talking about. But those — but those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying. Because we don't all want to [censored] die. So please put something in. Happy holidays.\"\n \nDune: Part Three launched with $78 million, according to studio estimates cited by the Associated Press, while Marvel's Avengers: Doomsday \"shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million in U.S. and Canadian theaters.\" \n\nTogether the two films set a record for weekend moviegoing with overall sales of about $465 million, according to Rentrak. And for 2026, \"Ticket sales are up some 20% from last year. The domestic box office will cross $10 billion this year for the first time since 2019.\" (Although \"higher ticket prices and premium format showings have helped juice returns.\") Disney confirmed this week their Marvel film's post-credits scene would only be shown at screenings selling the more expensive \"InfinityVision\" tickets. \n\nThe Associated Press also notes that 2026's attendance figures \"are up from 2025, but are still well shy of 2019 or earlier eras.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 20, 2026 21:52",
-    "published_at": "2026-12-20T21:52:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
     "title": "The 7.4 kernel has been released",
     "link": "https://lwn.net/Articles/1115143/",
     "description": "Linus has released the 7.4 kernel.\n\"Ok, a pretty big final week to cap off a big release\".  This\nrelease was a record breaker on many fronts; it brought in nearly 24,000\nnon-merge changesets from nearly 3,500 contributors, over 1,000 of whom\nwere first-time contributors.\n\nSignificant changes in this release include:\na couple of new close_range()\noptions,\nsupport for lazy preemption and proxy execution in sched-ext\nschedulers,\nthe steal-time-based governor for\nvirtual-machine scheduling,\nimproved loop verification for BPF\nprograms,\nthe TCP\nROCCET congestion-control algorithm,\nand a vast number of fixes.  See the LWN merge-window summaries \n(part 1, part 2) and the KernelNewbies 7.4 page\nfor details.",
@@ -562,128 +674,5 @@
     "published_at": "2026-12-20T21:16:49Z",
     "source": "lwn.net",
     "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Unattended Agama 26 Deployments via virt-install \u0026 Generic Initrd JSON Hook V2",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370455",
-    "description": "Combining unattended Agama 26 deployments via virt-install and generic Initrd JSON hook it creates zero-touch, and highly scalable provisioning pipeline for modern SUSE and openSUSE systems without need to spread across landscape Agama 26 installation ISO image",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370455",
-    "date": "Dec 20, 2026 21:05",
-    "published_at": "2026-12-20T21:05:59Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default \u0026 New Hardware",
-    "link": "https://www.phoronix.com/news/Linux-7.4-Released",
-    "description": "As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...",
-    "guid": "https://www.phoronix.com/news/Linux-7.4-Released",
-    "date": "Dec 20, 2026 20:53",
-    "published_at": "2026-12-20T20:53:35Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "CXL 3.0's Back-Invalidate \"BI\" \u0026 HDM-DB Features Ready For Linux 7.5",
-    "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
-    "description": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
-    "guid": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
-    "date": "Dec 20, 2026 20:02",
-    "published_at": "2026-12-20T20:02:14Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "9to5Linux Weekly Roundup: December 20th, 2026",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370461",
-    "description": "9to5Linux Weekly Roundup for December 20th 2026, brings news about Linux Mint 27, BunsenLabs Carbon 2, Ubuntu Touch OTA 2.3, Alpine Linux 3.25.1, Kdenlive 26.12, Slimbook EVO Gen3, Tails 7.19.1, Agama 26, Xwayland 26.1, Wireshark 5.0.1, Calibre 9.21, QEMU 11.2, Mixxx 2.5.7, and more.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370461",
-    "date": "Dec 20, 2026 19:35",
-    "published_at": "2026-12-20T19:35:45Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "US Congress Renews Warrantless Wiretap Law - For Six Months",
-    "link": "https://news.slashdot.org/story/26/12/20/1823222/us-congress-renews-warrantless-wiretap-law---for-six-months?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "It's the U.S. law that allows wiretaps without a warrant for surveilling foreign targets. It \"technically\" lapsed in June, reports Politico, but the program continued \"under a court certification\" that lasts\nthrough March of 2027. \n\nToday America's Senators approved a six-month extension \"despite pushback from privacy hawks\" in a 73-25 vote, and without any surveillance reforms\n\n\n[In June] top members of the Senate Judiciary and Intelligence panels shelved a three-year deal after Trump named MAGA ally Bill Pulte as the acting director of national intelligence. But intelligence community allies and the White House pushed to reauthorize the program by the end of the year, arguing that dragging it into 2027 could affect the court's ability to recertify it by March... [Sunday's] deal punts the surveillance authority's expiration date to June 17 and requires the director of national intelligence to release a Foreign Intelligence Surveillance Court opinion [highlighting privacy abuses of the act] that privacy hawks believe will give Democrats greater leverage in negotiating privacy reforms next Congress. \"The release of that opinion allows us to push back on all of those that insist that there are no surveillance problems,\" Rep. Pramila Jayapal (D-Wash.) said on Wednesday. \n\nPrivacy hawks in the Senate, including Sens. Ron Wyden (D-Ore.) and Mike Lee (R-Utah), were urging their colleagues to vote against the extension ahead of the vote, arguing that the deal did not offer any meaningful reforms to prevent surveillance abuses under the spying authority... The White House also said that it would work with Lee to make sure next year's bill includes additional changes to address the concerns of privacy hawks. \"As it stands, this reauthorization still lacks these nascent and necessary reforms, so I will be voting against it,\" [Lee wrote on social media Sunday]. \"However, I look forward to supporting the version we will build over the next six months to protect the Fourth Amendment rights of all Americans.\"\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 20, 2026 19:34",
-    "published_at": "2026-12-20T19:34:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
-    "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
-    "description": "For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
-    "date": "Dec 20, 2026 18:55",
-    "published_at": "2026-12-20T18:55:57Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Iran and Iraq Ban 'Grand Theft Auto VI'. More Arab Countries Also Considering Bans",
-    "link": "https://games.slashdot.org/story/26/12/20/177244/iran-and-iraq-ban-grand-theft-auto-vi-more-arab-countries-also-considering-bans?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Today Iran banned the sale and distribution of Grand Theft Auto VI, reports CNN, following a similar move from neighboring Iraq. \n\n\nIran's gaming regulator cited numerous concerns, including violence, drug and alcohol use, nudity, sexual content, adult-oriented humor and \"unconventional relationships\"\n\n[Reza Ahmadi, deputy director of Iran's National Foundation for Computer Games] also referred to \"portrayals of criminal activity' within GTA VI. Ahmadi said these themes render the game unsuitable for children and teenagers. Due to the findings, the distribution and publication of the game in retail stores and on websites in Iran was banned, Ahmadi announced on Sunday... \n\nIraq banned the game earlier this month, citing \"scenes and content that simulate the commission of crimes, assaults, and acts of violence, as well as material that violates public morals.\" Previous versions of the game have also been prohibited in parts of the Arab world. In Saudi Arabia and the United Arab Emirates, access to Grand Theft Auto V was restricted until last year. \n\nWhile those bans were lifted, other Arab countries could follow Iran and Iraq's example. Egypt's parliament has recommended that the state block the game, and Al-Azhar — the world's leading Sunni Muslim institution — has warned of its potential impact on young people's values, state media reported.\n \n\nIraq has imposed a fine of 30 million Iraqi dinars (£15,600) for \"each documented violation\", reports the BBC:\n\n\n\nWhile the regulator reported the ban on Saturday, many Iranians have already bought the game after its release in November, paying about $100 (£78) for a copy, according to AFP news agency... Jordanian media also reported that the country's telecom regulator was moving to ban the game to protect children.\n\n\n \n\nAFP notes the game's $100 price tag \"is more than a month's minimum wage in Iran, where the rial has plunged to record lows during a US blockade on its ports, freezing exports.\" And one gamer spent 10 days downloading it on Iran's sluggish internet, \"which is frequently cut off by authorities citing security concerns... Both Play Station and Xbox's platforms are blocked in Iran due to sanctions.\" \n\nBut Iran has a surprisingly robut gamer community:\n\nIran has at least 29 million gamers, according to figures cited by the official IRNA news agency, about a third of the population. GTA and first-person shooter \"Call of Duty\" are among the most popular games... \n\n\nMany of Iran's home-grown games have sprung from real-life military operations. \"Commander of the Resistance: Amerli Battle\", released in 2022, was inspired by Revolutionary Guard commander Qasem Soleimani, killed in a US strike in Iraq two years earlier... An Iranian online app store offers \"Ramadan War\", referring to the current conflict's most intense phase, and \"The Strait Defenders\", referencing Iran's operation to choke Gulf energy exports through the Strait of Hormuz.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 20, 2026 18:34",
-    "published_at": "2026-12-20T18:34:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Can You Build a High-Speed Proxmox Cluster Without a Network Switch?",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370463",
-    "description": "Can you build a high-speed Proxmox cluster without a network switch? Explore USB4 networking, OpenFabric routing, and Ceph storage connectivity.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370463",
-    "date": "Dec 20, 2026 18:03",
-    "published_at": "2026-12-20T18:03:28Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Stable kernel for Sunday with one fix",
-    "link": "https://lwn.net/Articles/1115194/",
-    "description": "Greg Kroah-Hartman has announced the release of the 6.18.70 stable kernel update. This update reverts two\ncommits that were found to cause problems with\nping. Affected users should upgrade.",
-    "guid": "https://lwn.net/Articles/1115194/",
-    "date": "Dec 20, 2026 17:40",
-    "published_at": "2026-12-20T17:40:20Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Did US Ignore Warnings of 'Systemic, Industrial-scale Diversion' of Nvidia AI Chips to China?",
-    "link": "https://news.slashdot.org/story/26/12/20/065252/did-us-ignore-warnings-of-systemic-industrial-scale-diversion-of-nvidia-ai-chips-to-china?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"Industrial-scale\" smuggling of AI chips... That's the warning America's government received six months ago from its own State Department officials stationed in Taiwan, CBS News reports. \n\nThat warning was \"widely circulated\" and \"sent shockwaves through the upper levels of the U.S. government, a source familiar with the meetings told CBS News.\" It even included a section titled: \"No U.S. Export Control Enforcement, No Fear.\"\nIt described how checks on highly sensitive Nvidia chip exports had become so lax in the last two years that smugglers had grown emboldened and were running a \"systemic, industrial-scale diversion network.\" The State Department officials wrote that there was evidence that \"at least $1.2 billion\" worth of smuggled chips and other hardware had reached China \"through networks based in and around Taiwan\" over the preceding 18 months. It involved dozens of companies, and these officials suspected technology worth several billions more was also being routed to China. \"Taiwan has become the epicenter of a systemic, industrial-scale diversion network of advanced semiconductors and technology necessary to advancing AI development,\" the memo said... \n\n[T]he June cable prompted high-level meetings within the State Department and between agencies about how to stem the flow of powerful chips to China in the face of an allegedly intransigent Commerce Department, the source said. It detailed \"several entities\" that have been \"smuggling AI chips to China for at least two years, if not longer, and continue to do so undeterred....\" The State cable said smuggled hardware included \"core components that China needs to further advance its AI programs\" and are the \"exact technologies\" that Commerce was meant to police \"to prevent China from acquiring these capabilities....\" \n\nThe memo was sent by State officials posted to the American Institute in Taiwan, the de facto U.S. embassy in that country, and was accessible to thousands across the U.S. government. \n\nAmerica's trade blacklist added a new name on Friday when the Commerce Department included Long Wins Ltd. to its so-called Entity List. \n\nBut that company had already been identified six months ago in that State Department cable \"as the hub of an alleged $200 million Nvidia chip smuggling network,\" CBS News reported Saturday:\n\nIn that cable, the diplomats identified Long Wins as allegedly sitting at \"the center of the largest identified network and is estimated to be responsible for over $200 million of diversions including increasingly newer generation products such as the Nvidia Blackwell Ultra.\" Blackwell chips have never been legal to export to China... \n\nOver the summer, Long Wins emerged at the center of a criminal case in Taiwan over Nvidia's most advanced chips. Taiwanese prosecutors in the nation's port city of Keelung indicted nine people in August. They allege a smuggling ring used a company on Nvidia's approved-buyer list, Flying Tiger Technology, to order 130 of Nvidia's B300 servers, gave a sham data center lease and made false statements about the end users of the hardware. The case began as a drug investigation by the Taiwan Coast Guard, local media reported. Investigators reportedly said suspects were driving luxury cars and paid cash for an upscale home. They raided warehouses in May, expecting to find drugs, but instead found 50 high-powered Nvidia servers, Taiwan publication Mirror Media reported. \n\nProsecutors say the servers containing Nvidia chips came from California-based major Nvidia customer Super Micro Computer Inc., whose co-founder is facing U.S. federal charges for allegedly smuggling $2.5 billion of AI hardware. He has pleaded not guilty... Also charged in Taiwan was a manager at Nvidia's Taiwan branch, whom prosecutors describe as the key person in deciding whether the B300 chips passed on-site checks. Nvidia's spokesman has said the company will \"work with the Taiwan authorities\" to resolve the case. Two Taiwan-based employees of U.S. server maker Supermicro were also charged. \n\nTaiwanese authorities are seeking a five-year prison sentence for the head of Long Wins, who was released on bail of about $125,000, the article points out. \nHe was one of 47 companies and individuals added to America's trade blacklist on Friday:\n\nThe list includes Ubitus, a Tokyo-based cloud company that Nvidia invested in back in 2024... The federal notice said Ubitus and several others were added because they were \"involved in the diversion to unauthorized end users of advanced semiconductors and servers used to develop cutting edge super intelligence [AI] technology....\" The Commerce Department also listed Aolani Cloud, a Singapore firm that the Journal reported is building a server cluster of about 36,000 Nvidia chips in Malaysia for TikTok owner ByteDance. The Commerce listing says Aolani was providing computing power to \"remote end users of concern.\"\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 20, 2026 17:34",
-    "published_at": "2026-12-20T17:34:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Nura 26.12 Mobile Linux Distro Debuts After postmarketOS Rebrand",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370421",
-    "description": "Nura 26.12, the first release since the postmarketOS rebrand, ships with Alpine Linux 3.25, Plasma Mobile 6.8, and Phosh 0.59.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370421",
-    "date": "Dec 20, 2026 15:38",
-    "published_at": "2026-12-20T15:38:38Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "GE-Proton Creator Unveils Native Battle.net Client for Linux",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370451",
-    "description": "GE-Proton creator GloriousEggroll has unveiled OpenBattlenet, a native Linux Battle.net client written from scratch in Rust.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370451",
-    "date": "Dec 20, 2026 14:08",
-    "published_at": "2026-12-20T14:08:37Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   }
 ]
