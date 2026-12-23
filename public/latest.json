@@ -1,5 +1,160 @@
 [
   {
+    "title": "10 underrated Linux distros for 2026",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370580",
+    "description": "For the holidays, Distro of the Week takes the next two weeks off from reviewing distros to recap the year. This week, we take a look at 10 of the year's underrated Linux distros, wrapping up the year next week with the 10 best Linux distros reviewed in 2026.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370580",
+    "date": "Dec 23, 2026 02:59",
+    "published_at": "2026-12-23T02:59:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+    "description": "The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version has the potential of delivering some additional performance gains...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+    "date": "Dec 23, 2026 01:32",
+    "published_at": "2026-12-23T01:32:58Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety",
+    "link": "https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The Federal Trade Commission, alongside Pennsylvania and Utah, has sued Roblox and CEO David Baszucki for allegedly failing to protect children from sexual predators and misleading parents about the platform's safety controls. The complaint (PDF) alleges that Roblox prioritizes user engagement over child safety, leaves portions of its text and voice chat unfiltered, and fails to give parents adequate control over whom their children interact with. TechCrunch reports: \"Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,\" said FTC Chairman Andrew N. Ferguson in a press release. Additionally, the complaint says Roblox doesn't filter voice chats, notify parents, or obtain their consent before allowing younger teens to use the feature, or provide parents with a way to disable it for their children. Roblox said it disagrees \"with these flawed claims.\"\n \n\"For many years, Roblox has been certified by an FTC-approved program focused on children's online privacy, and we remain certified today,\" the statement reads. \"Roblox was also one of the first in the industry to require a real age check before users can chat, implementing the very technology the FTC has praised, and we will keep adding protections for younger users. We welcome the opportunity to work with policymakers, regulators and the wider industry on a clear safety standard.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 00:00",
+    "published_at": "2026-12-23T00:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+    "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+    "description": "One of the interesting open-source announcements out of Microsoft at the beginning of this year was LiteBox as a Rust-based, sandboxing library OS. LiteBox makes use of Linux Virtualization Based Security and allows running unmodified Linux programs on Windows while also supporting confidential computing with the likes of AMD SEV-SNP. Now in ending out the year, a new version of LiteBox is now available...",
+    "guid": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+    "date": "Dec 22, 2026 22:53",
+    "published_at": "2026-12-22T22:53:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "It’s Official: Linux Kernel 7.3 Will Be LTS, Supported Until October 2028",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370567",
+    "description": "Linux kernel 7.3 is now officially marked as LTS (Long-Term Support), the first one in the Linux 7 series, and it will be supported for two years, until October 2028.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370567",
+    "date": "Dec 22, 2026 22:16",
+    "published_at": "2026-12-22T22:16:31Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
+    "link": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Amazon has struck its first shopping partnership with an external AI platform, reversing its longstanding policy of blocking third-party AI agents from accessing its site, reports CNBC. The deal allows AI startup Instinct to display Alexa-powered product recommendations directly within its chat interface using the Model Context Protocol (MCP), though shoppers must still complete purchases through Amazon's website or app. From the report: Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November. Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window. Once a user clicks through to Amazon, the results potentially include Amazon ads.\n \nThe integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase. Instinct's agent communicates with Amazon's Alexa for Shopping bot via a model context protocol, which refers to a set of rules that dictate and streamline how agents interact with each other.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 22:00",
+    "published_at": "2026-12-22T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Unpatched vulnerability affecting Forgejo instances",
+    "link": "https://lwn.net/Articles/1115798/",
+    "description": "The Forgejo code-collaboration project has\nreported that\nthere is an unpatched vulnerability that can be exploited by logged-in users\nthrough its Forgejo\nActions continuous-integration system. There are not many details as of yet,\nbut the project recommends disabling Forgejo Actions until a fix is\navailable—it is unclear, however, when that will be.\n\n",
+    "guid": "https://lwn.net/Articles/1115798/",
+    "date": "Dec 22, 2026 21:55",
+    "published_at": "2026-12-22T21:55:36Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+    "description": "For those making use of Linux's Dynamic Debug \"dyndbg\" feature for dynamically enabling/disabling certain kernel code for additional debug information at run-time, the upcoming Linux 7.5 kernel is set to provide a significant speed boost...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+    "date": "Dec 22, 2026 21:45",
+    "published_at": "2026-12-22T21:45:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "SpaceX Starship Achieves 'Holy Grail of Rocketry' With a 'Double Catch'",
+    "link": "https://science.slashdot.org/story/26/12/22/2015200/spacex-starship-achieves-holy-grail-of-rocketry-with-a-double-catch?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "SpaceX has successfully recovered both stages of an orbital rocket during a single mission for the first time in history, achieving what the company calls the \"holy grail of rocketry.\" After catching Starship's Super Heavy booster less than seven minutes after Monday's liftoff, SpaceX used the same launch tower's mechanical \"chopsticks\" to catch the upper stage Tuesday, more than 22 hours after launch. USA Today reports: The \"double catch\" represents a pivotal step toward Musk's dream of developing a fully reusable rocket capable of transporting humans to the moon and Mars. [...] \"Recovering an entire orbital launch system has never been done, and Starship has always been designed to change that,\" SpaceX wrote on its website. \"This full recovery is often referred to as the Holy Grail of rocketry as it enables full and rapid reuse of a rocket -- opening the door to airplane-like cadence where a vehicle flies again rapidly.\"\n \nHere's a step-by-step guide for what a \"catch\" of the Starship upper stage looks like:\n- Once it deploys its payload of Starlink satellites, Ship 43 coasts in space for more than 22 hours until its orbit aligns with Starbase, according to SpaceX.\n- Firing one of its six Raptor-class engines, the vehicle then performs a maneuver known as a deorbit burn to place it on a course to reenter Earth's atmosphere at a precise point above the Pacific Ocean.\n- While still thousands of miles away from Starbase, Ship 43 then guides itself to approach SpaceX's headquarters from the west, weaving around major cities in the Rio Grande Valley and soaring to the north of South Padre Island. Its final turn over the Gulf Coast takes it south toward Starbase.\n- As it reenters, those in an around Cameron County, where Starbase is located, may hear the brief, thunder-like noises known as a sonic booms that occur when a vehicle flies faster than the speed of sound.\n- When Ship 43 is close to Starbase, it flips itself to a vertical position and carefully maneuvers itself between the mechanical arms of the tower. As the vehicle hovers in the air, the tower arms close around it to \"catch\" it before the spacecraft completely shuts down. SpaceX posted the moment Mechazilla caught Starship's upper stage on X. You can watch a recording of the full launch here.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 21:00",
+    "published_at": "2026-12-22T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Media",
+    "description": "The media subsystem changes were merged today for the Linux 7.5 kernel. To the V4L2 core code they have finally added standard HDMI/DisplayPort audio controls. Plus there are new sensor drivers, a new HDMI receiver driver, and catching my attention from this media pull is a new USB capture driver...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Media",
+    "date": "Dec 22, 2026 20:35",
+    "published_at": "2026-12-22T20:35:51Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Google Deletes Blog Post Admitting AI Search Drives 'Far Fewer' Clicks To Websites",
+    "link": "https://tech.slashdot.org/story/26/12/22/1815223/google-deletes-blog-post-admitting-ai-search-drives-far-fewer-clicks-to-websites?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Search Engine Roundtable reports that Google has removed a blog post (archived source via Wayback Machine) acknowledging that AI-powered search engines are disrupting the longstanding relationship between websites and search crawlers, with \"far fewer people click[ing] through to see the source.\" The admission appears to contradict Google's previous claims that clicks remain stable with AI Overviews. The now-deleted blog post, titled \"Is your website AI-crawler ready? How to optimize content so bots can read it,\" said: For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of how people find information, don't crawl to build an index of links. They ingest page content directly, summarize it, and hand the user one answer. Far fewer people click through to see the source. If those crawlers can't parse your page, your product or your content doesn't make it into the response. There's no ranking penalty to notice. You're just absent. A Google spokesperson told TechCrunch that the post, written by its Cloud Networking team, \"was framed too broadly and didn't reflect Google Search's guidance.\"\n \n\"This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn't reflect Google Search's guidance, the spokesperson said. \"Search drives significant traffic to millions of websites, and our Search Relations team publishes official advice for site owners. We removed the post to avoid confusion, and we're sorry for the editorial lapse.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 20:00",
+    "published_at": "2026-12-22T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Why Is Canonical Making It Hard for Ubuntu Users to Stay Secure?",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370564",
+    "description": "Ubuntu users shouldn’t have to enable testing repositories, assemble complicated commands, or wait weeks for critical kernel fixes. Yet that’s precisely what Canonical is asking them to do.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370564",
+    "date": "Dec 22, 2026 19:57",
+    "published_at": "2026-12-22T19:57:42Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Platform Profile Handling Overhauled In Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+    "description": "For several years now the Linux kernel has exposed an ACPI Platform Profile interface on capable laptops/desktops for letting the OS/user-space switch between firmware-managed power, thermal, and fan operating modes depending upon the hardware and whether the user wants to optimize their system for lowest energy use, cool operation, quiet operation, balanced mode, or concerned about maximum raw performance. The platform profile interface has been exposed via sysfs on supported hardware and convenient UI toggles have worked their way into the major desktop environments. With Linux 7.5, this Platform Profile infrastructure is being reshaped...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+    "date": "Dec 22, 2026 19:50",
+    "published_at": "2026-12-22T19:50:57Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Nintendo Releases First Trailer For 'Legend of Zelda' Movie",
+    "link": "https://games.slashdot.org/story/26/12/22/1847200/nintendo-releases-first-trailer-for-legend-of-zelda-movie?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Nintendo has released the first trailer for its live-action adaptation of The Legend of Zelda, starring Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda. \"It's the first time fans have seen director Wes Ball's version of Hyrule, the world where the games are set, and new cast details were also revealed for the first time,\" reports the BBC. Nintendo Life reports: It seems to be referencing a bunch of different games in the series, with hints of Ocarina of Time, Breath of the Wild, Tears of the Kingdom, and more. New cast members were also officially confirmed, including Uli Latukefu as Ganondorf, Dichen Lachman as Impa, Sam Neill as King Rhoam, and Simon Helberg as Beedle. The BBC adds: Fans commented that the footage, shot in New Zealand, bore a resemblance to Peter Jackson's Lord of the Rings series. But some of the locations were unmistakably taken from Zelda games, and areas clearly inspired by different titles could be seen throughout the trailer. [...]\n \nLink, the main character in most Legend of Zelda games, is a largely silent protagonist. It works well in a video game where players can project themselves on to him, but fans have wondered how the big-screen version will approach this.\n \n[...] Although the first trailer appeared to go over well with fans, one element that might take a little longer to sink in is the new appearance of some of the creatures who share the kingdom of Hyrule. Based on what was shown in the trailer, the Gorons - a jolly, mountain-dwelling race that loves to feast on rocks - has had the biggest facelift. Their rotund bodies and large heads appear to have been replaced with characters sporting scaly skin and with turtle-like facial features. Other characters like the Koroks, aquatic Zora and the bird-like Rito all appeared to stick fairly closely to their portrayal in the games. \nYou can watch the trailer on YouTube.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 19:00",
+    "published_at": "2026-12-22T19:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370538",
+    "description": "Shelly 3.4.4 graphical package manager for Arch Linux distributions is now available for download with a new look, clearer firmware upgrades, and other changes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370538",
+    "date": "Dec 22, 2026 18:42",
+    "published_at": "2026-12-22T18:42:40Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default and Initial Apple M4 Support",
     "link": "https://hardware.slashdot.org/story/26/12/22/1742201/linux-74-released-with-greater-performance-amd-hdmi-21-by-default-and-initial-apple-m4-support?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Phoronix reports that Linux 7.4 has been released as the final stable kernel of 2026, bringing HDMI 2.1 support by default for AMD GPUs, performance improvements for AMD APUs, expanded Zen 6 support, and optimizations to Btrfs and the CPU scheduler. The release also introduces preliminary support for Apple's M4 and A18 Pro chips, though both are currently limited to booting into a console. From the report: Linux 7.4 also brings the initial Device Tree for the Steam VR headset, more Snapdragon X2 laptop Device Trees, and various other new hardware driver bits. Linux 7.4 brings some nice performance gains due to a variety of optimizations from Btrfs to CPU scheduler enhancements. Comparing LTS kernels from Linux 5.10 to 7.4 show a 24% geo mean improvement at 83% the CPU power over the past few years of LTS kernels. Linux 7.4 remained a very busy kernel cycle driven by all the AI/LLM generated bug reports and patches. You can download Linux 7.4 and see the feature overview via their respective links.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -19,6 +174,17 @@
     "published_at": "2026-12-22T17:33:36Z",
     "source": "lxer.com",
     "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Infrastructure and the Practical Side of Blockchain Adoption",
+    "link": "https://www.linuxjournal.com/content/linux-infrastructure-and-practical-side-blockchain-adoption",
+    "description": "\n    \n      \n              \n      \n            by George Whittaker\n      \n            Linux has become a key environment for developers building and running blockchain-connected applications, from distributed nodes to smart contract services and cryptographic verification tools. While crypto charts remain one visible part of the digital asset ecosystem, much of the engineering behind blockchain adoption involves open-source software, infrastructure automation, and secure network operations. For Linux developers and system administrators, the more consequential questions concern deployment reliability, key management, interoperability, and the practical requirements of decentralized services. \n\nLinux and Open-Source Software in Blockchain Infrastructure \n\nBlockchain networks depend on software that communicates across distributed computers. Applications can access nodes through APIs, while client software can verify and process data from the network. These components may run in familiar Linux server environments, using standard administration tools for configuration, process management, networking, and logging. \n\nCreating an application is not the same as running a node. A node contributes to the network by validating blockchain blocks according to the protocol. A decentralized application, however, may include smart contracts and provide a service through a web or mobile front\n\nend. An existing application might also integrate blockchain verification without operating its own node. \n      \n              Go to Full Article\n\n      \n    \n  ",
+    "guid": "1341491 at https://www.linuxjournal.com",
+    "date": "Dec 22, 2026 17:00",
+    "published_at": "2026-12-22T17:00:00Z",
+    "image": "https://www.linuxjournal.com/sites/default/files/nodeimage/story/linux-infrastructure-and-the-practical-side-of-blockchain-adoption.jpg",
+    "source": "linuxjournal.com",
+    "source_url": "https://www.linuxjournal.com/"
   },
   {
     "title": "China Warns of 'Silicon Curtain' As US Moves On Export Controls",
@@ -71,6 +237,17 @@
     "published_at": "2026-12-22T15:55:27Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": " Linux 7.5 makes cheap USB flash drives up to 3x faster ",
+    "link": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
+    "description": " Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027. ",
+    "guid": "Ks6WgfAT4qPArmnDV5VDTM",
+    "date": "Dec 22, 2026 15:40",
+    "published_at": "2026-12-22T15:40:00Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/wsenVePzWYxwm5o7q2Yeza-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
   },
   {
     "title": "[$] Finding human contributors in the age of LLMs",
@@ -385,6 +562,16 @@
     "source_url": "https://slashdot.org/"
   },
   {
+    "title": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370503",
+    "description": "While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370503",
+    "date": "Dec 22, 2026 06:51",
+    "published_at": "2026-12-22T06:51:57Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Slackware-Based PorteuX 3.0 Is Out with Its Own Xfce Wayland Compositor, Linux 7.4",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370496",
     "description": "PorteuX 3.0 Linux distribution based on Slackware is now available for download with Linux kernel 7.4, Xfce Wayland compositor, new installer, and many other changes.",
@@ -407,7 +594,7 @@
   {
     "title": "SpaceX Launches Starship Aiming For First Double-Catch",
     "link": "https://science.slashdot.org/story/26/12/22/0013203/spacex-launches-starship-aiming-for-first-double-catch?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from AFP.com: SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 meters (407 feet) tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 3:00 pm (2100 GMT). Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms. The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon. Last month, SpaceX successfully caught Starship's upper stage for the first time but a fuel issue forced the Super Heavy booster to splash down in the Gulf of Mexico. Recovering both stages in a single flight would mark a major milestone toward fully reusable orbital rockets and significantly lower launch costs.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "description": "An anonymous reader quotes a report from AFP.com: SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 meters (407 feet) tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 3:00 pm (2100 GMT). Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms. The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon. Last month, SpaceX successfully caught Starship's upper stage for the first time but a fuel issue forced the Super Heavy booster to splash down in the Gulf of Mexico. Recovering both stages in a single flight would mark a major milestone toward fully reusable orbital rockets and significantly lower launch costs.\n \nUPDATE 12/22/26: SpaceX Starship Achieves 'Holy Grail of Rocketry' With a 'Double Catch'\n\n\n\n\n\nRead more of this story at Slashdot.",
     "guid": "",
     "date": "Dec 22, 2026 03:30",
     "published_at": "2026-12-22T03:30:00Z",
@@ -466,16 +653,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Linux 7.4: HDMI 2.0 scrambling, Mali GPU improvements, Rockchip USB-C \u0026 more",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370519",
-    "description": "Just in time for Christmas, Linux kernel 7.4 brings 171 patches from 14 Collabora engineers, advancing graphics and display drivers, MediaTek and Rockchip hardware support, Rust-based GPU development, and more.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370519",
-    "date": "Dec 21, 2026 23:46",
-    "published_at": "2026-12-21T23:46:22Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "'Aliens' and 'Terminator' Actor Lance Henriksen Dies At 86",
     "link": "https://entertainment.slashdot.org/story/26/12/21/1949240/aliens-and-terminator-actor-lance-henriksen-dies-at-86?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Lance Henriksen, the actor best known for playing the android Bishop in James Cameron's Aliens (1986) and Detective Vukovich in The Terminator (1984), has died at 86. Henriksen also starred in Chris Carter's supernatural crime series Millennium and appeared in Close Encounters of the Third Kind, Near Dark and Alien 3. The BBC reports: His partner, Jane Henriksen, told The Associated Press on Monday that the actor died in Washington state on Thursday and shared an obituary written by family friend and longtime collaborator Joseph Maddrey, titled \"Not Bad for a Human.\" Maddrey wrote a memoir with Henriksen under the same title in 2011. Maddrey said that growing up in New York, the young Henriksen watched a biopic that set him on a course and made him realize he wanted to live \"a thousand lifetimes\" through acting.\n \nHe described Henriksen as \"a committed film actor, an obsessive potter and a natural-born storyteller,\" emphasizing his love of \"new adventures\" and his collaboration with other artists. In a profile for The New York Times in 1996, the \"Millennium\" cinematographer described him as \"the American Max von Sydow.\" \"You don't get invited into this business,\" Henriksen told The New York Times in 1996. \"They were hiring me as a bad guy because I would take the roles. I had a choice: am I an actor who is working or am I an actor who is out of work? I'll go in there and give the character I'm doing some legitimacy, or at least try.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -497,16 +674,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Juno Tab 4 Wi-Fi Linux Tablet Is Now Officially Available for Purchase",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370509",
-    "description": "Juno Computers announces today that the latest generation of their Linux-powered tablet, Juno Tab 4 Wi-Fi, is now officially available for purchase.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370509",
-    "date": "Dec 21, 2026 22:29",
-    "published_at": "2026-12-21T22:29:07Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "Meta Launches Muse Network To Let AI Agents Talk to Each Other",
     "link": "https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Meta is rolling out Muse Network, an opt-in feature that allows users' personal AI assistants to communicate directly with one another to coordinate plans, collaborate on projects and handle follow-ups without human intervention. The Tech Buzz reports: The concept is straightforward but represents a fundamental shift in how AI assistants operate. Instead of you asking your Muse to draft a message that you send to a friend who then asks their Muse for a response, the two Muses can now negotiate directly. Planning a dinner with four friends? Your Muse checks everyone's calendars, finds overlapping availability, suggests restaurants based on collective preferences, and books a reservation. Working on a team project? The Muses can coordinate deadlines, share updates, and flag conflicts without cluttering your inbox.\n \n[...] The technical challenge here isn't trivial. Multi-agent systems need to handle authentication, privacy boundaries, conflicting instructions, and coordination failures. What happens when your Muse and your friend's Muse disagree about priorities? How much autonomy should an agent have when negotiating on your behalf? Meta hasn't detailed the guardrails, but the company is clearly positioning this as an opt-in feature where you control which contacts can connect their Muses to yours.\n \nThe feature is rolling out now to Muse users, though Meta hasn't specified availability timelines for different regions or platforms. [...] What's notably absent from the announcement is any mention of enterprise or business use cases. Meta is positioning this as a consumer feature for coordinating with friends and family, but the underlying technology has obvious applications for workplace collaboration. Whether Meta plans a separate business tier or will let organic adoption drive enterprise use remains unclear.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -518,16 +685,6 @@
     "source_url": "https://slashdot.org/"
   },
   {
-    "title": "Linux 7.4 boosts TCP performance and advances network hardware offload",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370520",
-    "description": "For networking professionals, the Linux 7.4 release integrates a series of new and enhanced capabilities that could have a significant impact on enterprise, hyperscaler and carrier operations. Linux serves as the foundation for many network operating systems that power switching and routing equipment.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370520",
-    "date": "Dec 21, 2026 21:20",
-    "published_at": "2026-12-21T21:20:12Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research",
     "link": "https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, describing them as \"smarter models for everyday coding and professional work.\" However, the biggest news surrounding the releases, reports The Verge, is the introduction of new restrictions on advanced AI research aimed at preventing what Anthropic co-founder Sam McCandlish called \"an intelligence explosion that humans can't control.\" From the report: Anthropic has Anthropic co-founder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He said the decision was to help slow down some aspects of AI R\u0026D, or the ability of AI to self-improve.\n \n\"AI is becoming better at finding algorithms that make AI more powerful,\" McCandlish wrote. \"When such algorithms are discovered, they're hard to keep under wraps. I don't want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can't control.\"\n \n[...] In an Anthropic release, the company wrote that the new safeguards would appear in the form of existing biology and cyber safeguards, as well as \"new measures to prevent cryptanalysis, and protections against advanced AI R\u0026D (Opus 5.6 only) and misuse in visual outputs.\" Security teams and life scientists, the company said, can apply for some exemptions to the safeguards via Anthropic's verification programs. The company also said that since it was \"starting out cautious,\" some \"harmless requests may be blocked\" and that the company would narrow the safeguards over time as it did with Claude Fable 5.\n \nMcCandlish wrote in his blog post, \"We expect this approach to be unpopular, and we know it's already frustrated some of our customers. But we think it's the right thing to do for safety, and an important way to reduce the risks of accelerating AI development.\" \nThe System Card for Opus 5.6 and Sonnet 5.6 can be found here (PDF).\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -537,273 +694,5 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
-    "link": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
-    "description": "For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization...",
-    "guid": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
-    "date": "Dec 21, 2026 20:06",
-    "published_at": "2026-12-21T20:06:31Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "HandBrake 1.12 Video Transcoder Released with NVIDIA NVENC H.264 10-Bit Support",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370468",
-    "description": "HandBrake 1.12 open-source video transcoder is now available for download with NVIDIA NVENC H.264 10-bit support, experimental AMD VCN hardware decoding, and many other changes.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370468",
-    "date": "Dec 21, 2026 20:03",
-    "published_at": "2026-12-21T20:03:41Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Flock To Delete Records That Show What Cops Use Flock For",
-    "link": "https://yro.slashdot.org/story/26/12/21/1737255/flock-to-delete-records-that-show-what-cops-use-flock-for?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from 404 Media: On January 1, 2027, Flock will permanently delete records from before 2025 which show what police used its automatic license plate reader cameras for. Flock says the move comes in response to different laws governing ALPR data around the U.S. These sorts of records have been vital to journalists, lawmakers, and individual communities to figure out how law enforcement have used Flock's cameras, be that looking up license plates for Immigration and Customs Enforcement (ICE), tracking a woman who self-administered an abortion, or for stalking their ex-spouses.\n \n\"Under the updated policy, LPR search and video audit logs will be automatically deleted from Flock's platform after two years. As part of this transition, audit logs dated before January 1, 2025, will be permanently deleted from Flock's platform on January 1, 2027,\" Flock's blog post announcing the change, published December 16, reads. Until now, Flock had kept the records indefinitely.\n \nIn its post, Flock points to a couple different pieces of legislation related to ALPR data retention. Virginia requires ALPR audit logs be deleted after two years, with exceptions for ongoing investigations, and Utah requires agencies to hold onto them for five years, Flock says. For agencies that require longer retention, Flock says it has made bulk export tools so law enforcement officials can download the necessary audit logs. But they won't be stored by Flock for more than two years. \"We recognize that historical audit logs can play an important role in identifying and investigating misuse,\" Flock says. A Flock spokesperson told 404 Media in an email \"This update is in response to strict legal requirements governing audit log retention that LPR vendors operating in certain states must adhere to.\"\n \n\"As state laws continue to evolve, Flock is standardizing its audit log retention period across its platform while providing agencies with the tools to preserve records as permitted or required by law,\" the spokesperson added.\n \nFurther reading: Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 21, 2026 20:00",
-    "published_at": "2026-12-21T20:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-    "link": "https://lwn.net/Articles/1115634/",
-    "description": "Version\n25.12.7 of the OpenWrt router distribution has been released. This release\naddresses a number of security problems, including a flaw in the uHTTPd web server\nthat would allow anyone who can reach the web interface to run commands as root\nwithout authentication. OpenWrt's default firewall settings block access to\nuHTTPd from the WAN, but any attacker with access to the LAN or another network\nallowed to reach the web interface could run commands as root. There are also\nfixes for vulnerabilities in several other components; see the release notes for\na full list. Updating is strongly recommended.",
-    "guid": "https://lwn.net/Articles/1115634/",
-    "date": "Dec 21, 2026 19:48",
-    "published_at": "2026-12-21T19:48:17Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Drops-OMFS",
-    "description": "Linux 7.5 has gotten rid of the Optimized MPEG File-System \"OMFS\" as a file-system for consumer multimedia hardware from more than twenty years ago...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Drops-OMFS",
-    "date": "Dec 21, 2026 19:35",
-    "published_at": "2026-12-21T19:35:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks",
-    "link": "https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Microsoft CEO Satya Nadella warned Sunday that AI-powered cyberattacks could impose a \"permanent tax on the world\" by forcing businesses to spend increasingly more just to maintain their existing level of security.\n \n\"AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed,\" Nadella wrote on LinkedIn. \"Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world.\" He is urging AI labs to give cybersecurity teams early access to their most powerful models and offer defensive tools at near-cost pricing. CNBC reports: Nadella then likened AI-powered attacks to fires that are cheap to start but costly to defend against, highlighting the urgency to build safeguards against offensive AI amid rapid developments. \"In the worst version of this, some of the most powerful tools we have to fight the fire are expensive technologies that are themselves dual use, as capable of starting fires as putting them out,\" he said. \"Right now we are losing time in a multiplicative way,\" he added. \"Each advance in offensive AI capability brings more attacks, and faster ones.\"\n \n[...] \"I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,\" Nadella said Sunday as he outlined three concrete steps to change the imbalance between AI offense and defense. Cybersecurity teams should be given early access to the most powerful AI tools, and pricing of defensive AI should be closer to what it costs to run so each new model release doesn't drive up the cost of staying secure, he said. Systems also need to be made harder to breach and faster to defend by isolating networks and using AI to respond faster without introducing new risks, he added. Further reading: Bill Gates Says Cyberattacks Will Be 'Happening Every Week' As AI Proliferates\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 21, 2026 19:00",
-    "published_at": "2026-12-21T19:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370479",
-    "description": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370479",
-    "date": "Dec 21, 2026 18:54",
-    "published_at": "2026-12-21T18:54:13Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Git 2.98.0 released",
-    "link": "https://lwn.net/Articles/1115628/",
-    "description": "Git maintainer Junio Hamano has announced\nGit 2.98.0, which includes contributions from 161 people—83 of whom are\nfirst-time contributors. A few of the notable changes include the addition of a\nsquash subcommand for git history, a new Git tutorial written by Julia Evans, more consistent command-line\ninterfaces, and more. See the announcement for full details.\n\nAstute readers may have noticed the version bump from Git 2.56.x to\n2.98.0; the project is preparing for\nthe long-awaited 3.0 release in 2027.",
-    "guid": "https://lwn.net/Articles/1115628/",
-    "date": "Dec 21, 2026 18:07",
-    "published_at": "2026-12-21T18:07:43Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Capital One to Buy Online Seller Cars.com for $993 Million",
-    "link": "https://tech.slashdot.org/story/26/12/21/1712237/capital-one-to-buy-online-seller-carscom-for-993-million?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Capital One has agreed to acquire Cars.com for approximately $993 million in cash, reports Bloomberg. The deal, expected to close in the first quarter of 2027, would expand Capital One's auto-lending business by giving it access to more than 24 million monthly Cars.com users. From the report: Cars.com, based in Chicago, lets shoppers search nearby auto dealers using filters such as make, model year and distance to dealership, as well as allowing them to put their cars up for sale. Buyers can also get prequalified for loans within a few minutes. Capital One already has similar tools -- Auto Navigator and Dealer Navigator -- that let people search for automobiles and receive prequalification for a loan, and help dealerships adjust financing terms in real time. \"Bringing our two businesses together will generate new growth opportunities, expand our customer and dealer franchises, deepen our dealer relationships, and create meaningful long-term value for shareholders,\" Capital One Chief Executive Officer Richard Fairbank said in the statement.\n \nFairbank said competition in auto lending has increased, likening it to the credit-card business. \"The competition is pretty intense right now,\" he said. \"It's probably not crazy, but people are stepping into this.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 21, 2026 18:00",
-    "published_at": "2026-12-21T18:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Faster 4K Direct I/O Reads With Linux 7.5",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
-    "description": "In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
-    "date": "Dec 21, 2026 17:39",
-    "published_at": "2026-12-21T17:39:53Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver",
-    "link": "https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion",
-    "description": "Debuting earlier this year was the open-source Vino driver as an AI-assisted, reverse-engineered driver for modern DisplayLink hardware. DisplayLink owner Synapyics then used legal threats to block this open-source driver on alleged patent infringement. That led the Vino driver developer to take a stand against the allegations by re-publishing the open-source driver code with the alleged infringing code removed while also threatening to seek opinions from the UK Intellectual Property Office (IPO) on the validity of those patents. That has now taken place...",
-    "guid": "https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion",
-    "date": "Dec 21, 2026 17:17",
-    "published_at": "2026-12-21T17:17:51Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Meta's Muse Will Use AI Convos For Ads",
-    "link": "https://slashdot.org/story/26/12/21/1649244/metas-muse-will-use-ai-convos-for-ads?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Meta is rolling out a feature called Interests that shares summaries of users' interests and shopping preferences from its Muse AI assistant with Facebook and Instagram to personalize content, recommendations and ads. The feature will be enabled by default for new Muse users with other Meta accounts, though users can review, edit or disable sharing. The Information reports: The feature is designed to make content and ads more relevant to users, the post said. Meta says highly personal information is excluded and it will not use Interests for ad personalization before March 31. The rollout will begin in the coming days across most regions.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 21, 2026 17:00",
-    "published_at": "2026-12-21T17:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "OpenAI Offers Select Firms Access To Powerful Internal AI Models",
-    "link": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from Reuters: OpenAI said on Monday it would give some companies and researchers access to its advanced, internal AI models, days after halting misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding. The initiative, called Voyager, will offer increasingly powerful models the ChatGPT creator is deploying internally for chip development and software engineering, among others, to a small group of outside organizations. Researchers and tech executives have been urging OpenAI and its rival Anthropic to make their internal models available more widely, arguing that access to cutting-edge AI could boost research on potential risks and benefits.\n \nOpenAI said GPT-Ada would be the first model to be available under Voyager. Named after 19th-century computing pioneer Ada Lovelace, the model wrote software in tests that OpenAI said delivered more output per dollar on older AI chips than newer hardware running the best public software. It can also design computer chips, control robots and build video games. \"Although we're still exploring GPT-Ada's capabilities, it has already been transformative within OpenAI,\" the company said in a blog post. \"In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.\"\n \nSeparately, Axios reported that OpenAI and Anthropic have pitched paid access to powerful unreleased AI models to potential partners -- proposals that some businesses fear are the beginning of the end for broad frontier model launches. Some of the talks involved potential nine-figure deals, although terms are tailored to each partner and how it uses the models, the report added. \"We're intentionally starting with a small number of partners and specific applications,\" said OpenAI. \"This allows us to understand how these capabilities perform in the real world, assess risks, refine our safeguards, and decide when and how to expand access.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 21, 2026 16:00",
-    "published_at": "2026-12-21T16:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "[$] Some 7.4 kernel development statistics",
-    "link": "https://lwn.net/Articles/1114209/",
-    "description": "The 7.4 kernel was released\non December 20, as expected.  This was by far the busiest development cycle\nin the kernel project's long history; by the time it concluded,\n23,816 non-merge changesets has been pulled into the mainline,\nadding a net 755,000 lines of code to the kernel.  That is a rate of\nnearly 16 patches per hour for every hour of this 63-day development\ncycle.  The time has come to look at where that work came from, with a side\ntrip into the recently concluded 5.15 and 5.10 stable kernels.",
-    "guid": "https://lwn.net/Articles/1114209/",
-    "date": "Dec 21, 2026 15:19",
-    "published_at": "2026-12-21T15:19:30Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
-    "link": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle/",
-    "description": "Another nice selection here for you in the Fanatical Bundle your own VR Unleashed Bundle. Could be a good one for the Steam Frame.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle/",
-    "date": "Dec 21, 2026 15:07",
-    "published_at": "2026-12-21T15:07:03Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/839474361id30467gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers",
-    "link": "https://www.phoronix.com/review/nvdriver-benchmarks",
-    "description": "Appearing last month was NVDRIVER as an AI generated, reverse-engineered open-source driver for NVIDIA GPUs on Linux. While there is already the upstream Nouveau open-source kernel driver reverse engineered for about the past two decades, the in-development Nova open-source upstream kernel driver being worked on by NVIDIA, and then NVIDIA's open-source out-of-tree driver the past few years, NVDRIVER aims to be yet-another-NVIDIA Linux kernel driver. It's been brought up largely via AI while in this article is an independent look at how NVDRIVER is working in relation to the Nouveau upstream driver stack and the official NVIDIA R620 Linux driver.",
-    "guid": "https://www.phoronix.com/review/nvdriver-benchmarks",
-    "date": "Dec 21, 2026 14:40",
-    "published_at": "2026-12-21T14:40:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Darktable 5.8.0 released",
-    "link": "https://lwn.net/Articles/1115620/",
-    "description": "Version\n5.8.0 of the Darktable digital\nlight table and darkroom has been released. Notable changes in this release\ninclude a analog-film simulation tone mapper to give photos the look of real\nfilm, a long list of user-experience improvements, as well as support for\nWayland's color-management\nprotocol. See the release notes for a full list of changes.\n\n",
-    "guid": "https://lwn.net/Articles/1115620/",
-    "date": "Dec 21, 2026 14:25",
-    "published_at": "2026-12-21T14:25:28Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Security updates for Monday",
-    "link": "https://lwn.net/Articles/1115619/",
-    "description": "Security updates have been issued by AlmaLinux (php, php:7.4, and php:8.3), Debian (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress), Fedora (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, nodejs-cssnano, nodejs-cssnano-preset-advanced, perl-CPAN-Meta-YAML, perl-File-Path, perl-YAML-Tiny, pie, postgresql-odbc, python-urllib3, python-zstandard, python3.14, rclone, shadow-utils, staticcheck, and valgrind), Mageia (cups, libass, nginx, packages, perl-Email-Address-XS, php8.5, php8.4, postgis, re2c, samba, shadow-utils, smb4k, suricata, tomcat, and unbound), Oracle (evince, freerdp, glibc, go-toolset:ol8, grafana, kernel, kernel-uek, libreswan, libxml2, mod_security, postgresql-odbc, thunderbird, and tigervnc), Red Hat (kernel, kernel-rt, and samba), Slackware (kernel, krb5, and proftpd), SUSE (apache2, apache2-mod_auth_mellon, appstream, aws-nitro-enclaves-binaryblobs-upstream, c-ares, ccache, chromium, chromium-builddeps-crubit-20261030,, clamav, cockpit, coredns, criu, cups-filters, dhcp, dnsdist, dnsmasq, dpkg, emacs, erlang26, expat, ffmpeg-7, firefox, fltk, fluidsynth, frr, gcc15, gdm, gh, git-annex, glib-networking, glibc, gnome-podcasts, go-containerregistry, go1.26, go1.27, google-extension-manager, google-guest-agent, google-guest-agent, govulncheck-vulndb, gpgme, grub2, hashcat, helm, hivex, ImageMagick, imagemagick, iperf, json-glib, jupyter-nbconvert, kernel, keylime, krb5, libblockdev, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmediainfo, librelp, libreoffice, libselinux, libsemanage, libsoup, libsoup2, libssh, libtirpc, libvirt, libvisio, libxfont2, libxls, libyang, mbedtls, minisat, ModemManager, net-snmp, netpbm, nginx, nm-configurator, ntfs-3g_ntfsprogs, nvidia-open-driver-g06-signed, openCryptoki, opencryptoki, openexr, openssh, openssl-3, openvpn, p11-kit, PackageKit, perl-convert-asn1, perl-cpanel-json-xs, perl-mime-tools, perl-spreadsheet-xlsx, perl-xml-libxml, php7, php8, policycoreutils, poppler, poppler, poppler-qt, poppler-qt5, postgresql-jdbc, postgresql16, postgresql17, protoc-gen-go-grpc, psqlodbc, putty, python-aiohttp, python-asyncssh, python-Authlib, python-authlib, python-configobj, python-django, python-feedparser, python-fsspec, python-graphql-core, python-httpx, python-Markdown, python-mistune, python-orjson, python-Pillow, python-pillow, python-pymongo, python-pypdf, python-reportlab, python-ruff, python-scp, python-tornado6, python-vobject, python-weasyprint, python310, python313-asyncssh, python313-nibabel, python313-PyMuPDF, python313-social-auth-core, raptor, re2c, rpm, rsyslog, rubygem-rails-html-sanitizer, samba, selinux-sandbox, shadow, shadowsocks-rust, shadowsocks-libev, spice, sqlmap, sssd, stgit, strongswan, sudo, thrift, tomcat, tomcat10, tomcat11, tree-sitter, trento and related packages, trivy, util-linux, vlc, xen, xmlgraphics-fop, xmlgraphics-batik,, xrdp, and zstd), and Ubuntu (krb5).",
-    "guid": "https://lwn.net/Articles/1115619/",
-    "date": "Dec 21, 2026 14:15",
-    "published_at": "2026-12-21T14:15:50Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
-    "description": "While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
-    "date": "Dec 21, 2026 13:27",
-    "published_at": "2026-12-21T13:27:57Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout",
-    "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
-    "description": "AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...",
-    "guid": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
-    "date": "Dec 21, 2026 12:37",
-    "published_at": "2026-12-21T12:37:32Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Why a Former Google AI Researcher Thinks Slower Development Could Help Keep AI Safe",
-    "link": "https://tech.slashdot.org/story/26/12/21/0049214/why-a-former-google-ai-researcher-thinks-slower-development-could-help-keep-ai-safe?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"'I'm resigning from Google DeepMind. We must slow AI development — now,\" engineer Neel Nanda wrote Friday in the Guardian. AI has always been \"something grown\" rather than \"something that's been designed,\" he told the Washington Post Sunday, which offers this summary of the fear he's warning the world about. \"That the industry's best technique for monitoring whether an AI model schemes or deceives — by reading how the model describes \"internal \"reasoning\" — will stop working as the technology grows more powerful.\"\n\n Neel Nanda: By an incredible stroke of good fortune, we discovered that before the model answers, you can let it kind of reason aloud in a scratch pad and figure out what it wants to say... So by reading the model's \"chain of thought,\" or essentially looking at their scratch pad, we have a pretty good at understanding why they do what they do. This has been sufficient for the past two years, but it's rapidly fading. Models are getting smarter, and smarter models can do more in their heads. The latest models can do about 10 steps of arithmetic before they say the next word, so they don't need to write down as much. \n\nThe worry is that models will want to do something dangerous, like, say, subvert our security systems or sabotage the research we're asking them to do, but they'll know that humans will see it and this will be bad, so they just do those bits in their head... \n\nI'm actually feeling way more optimistic about the field of interpretability than I did a year ago. We've got some tools that seem to be on a good trajectory. They're actually starting to add real value. Unfortunately, I've also just been very surprised by how fast AI progress is moving.... Almost every risk gets easier, if you have more time. We could get good interpretability tools that let us read the minds of the AIs and notice if they're trying to go rogue or lying to us. We could get much better at AI alignment [ensuring that AI models reliably follow their users' intent]. Sara Price, one of Anthropic's alignment leads, tweeted recently that the most valuable thing anyone could give her team is just more time. \n\nWhen you were at Google DeepMind, did you talk to your bosses, your managers or company executives about slowing down? What did they say? \nMy resignation wasn't really about secret malpractice at Google. These are endemic issues, industry-wide. A lot of people at the labs are more optimistic than I am. The incentives there are kind of broken. People generally want to be safe, and people want to avoid their systems going rogue, but they're unable to invest more in safety without risking losing the race, which, personally, I think they should just do, but I can empathize with why they don't. If you delay a model release by a few weeks, you might go from being the best in the world to second place because a competitor released a slightly better model in the meantime... \n\nI'm a scientist; I care about truth-seeking. I'm capable of updating my opinions positively and negatively. And in my professional opinion, everyone should be freaking the f--- out.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 21, 2026 12:34",
-    "published_at": "2026-12-21T12:34:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Linux 7.5 Makes It 8~21% Faster Listing Big Directories",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory",
-    "description": "Among the early pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory",
-    "date": "Dec 21, 2026 11:22",
-    "published_at": "2026-12-21T11:22:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Darktable 5.8 Released With Wayland Wide Gamut \u0026 HDR Support, MCP Server",
-    "link": "https://www.phoronix.com/news/Darktable-5.8-Released",
-    "description": "Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...",
-    "guid": "https://www.phoronix.com/news/Darktable-5.8-Released",
-    "date": "Dec 21, 2026 11:18",
-    "published_at": "2026-12-21T11:18:51Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Landlock-18x",
-    "description": "In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM)...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Landlock-18x",
-    "date": "Dec 21, 2026 11:07",
-    "published_at": "2026-12-21T11:07:20Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "First-person mystery adventure Dimhaven - The Lost Source gets a free Extended Edition",
-    "link": "https://www.gamingonlinux.com/2026/12/first-person-mystery-adventure-dimhaven-the-lost-source-gets-a-free-extended-edition/",
-    "description": "Coming from the team that made Quern, Dimhaven - The Lost Source is a first-person mystery adventure that's now bigger and better.Read the full article on GamingOnLinux.",
-    "guid": "https://www.gamingonlinux.com/2026/12/first-person-mystery-adventure-dimhaven-the-lost-source-gets-a-free-extended-edition/",
-    "date": "Dec 21, 2026 11:03",
-    "published_at": "2026-12-21T11:03:07Z",
-    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1846871801id30466gol.webp",
-    "source": "gamingonlinux.com",
-    "source_url": "https://www.gamingonlinux.com/"
-  },
-  {
-    "title": "Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production",
-    "link": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
-    "description": "Intel and the UXL Foundation today released a new version of oneDNN, their open-source library for deep learning operations focused on Intel CPUs and GPUs while also continuing to diversify the spectrum of non-Intel hardware supported too. With oneDNN 3.15, RISC-V processor support was moved from experimental to production rated...",
-    "guid": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
-    "date": "Dec 21, 2026 10:50",
-    "published_at": "2026-12-21T10:50:41Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
   }
 ]
