@@ -1,0 +1,601 @@
+[
+  {
+    "title": "What an idle self-hosted agent server actually costs: 77 MB RAM, 0.4 s start, 126 MB on disk",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370611",
+    "description": "kwnt, the single Rust binary behind kwant (AGPL-3.0), was measured idle over five runs: about 77 MB RAM, a 0.4 s cold start and about 0.1% CPU. The post includes the repro script and raw results.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370611",
+    "date": "Dec 24, 2026 04:02",
+    "published_at": "2026-12-24T04:02:10Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine",
+    "link": "https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from the Associated Press: U.S. health regulators won't decide until next year whether to approve a closely watched depression drug made with psilocybin, the mind-altering ingredient from magic mushrooms. If approved, it would be the first psychedelic medicine ever endorsed by the Food and Drug Administration. Compass Pathways said Wednesday that the FDA has set a target date of early July for a decision on its drug, which is intended for patients with treatment-resistant depression. The six-month timeline reflects the agency's \"customary\" review for high-priority drugs, the company said in a statement.\n \nPsychedelic advocates had anticipated a decision sooner, after several initiatives by President Donald Trump and other administration officials aimed at speeding up access to psychedelic therapies. Compass is one of three psychedelic drugmakers that received FDA vouchers promising ultra-fast reviews of about one to two months. The designation came after Trump signed an executive order directing the FDA and other federal agencies to speed research and review of psychedelics, a class of hallucinogenic drugs that remain illegal under federal law. Compass submitted its FDA application in early November, setting the stage for a potential decision as soon as this month. [...] Results from three Compass studies showed patients getting psilocybin improved on a 60-point depression scale.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 24, 2026 04:00",
+    "published_at": "2026-12-24T04:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "[$] LWN.net Weekly Edition for December 24, 2026",
+    "link": "https://lwn.net/Articles/1114481/",
+    "description": "Inside this week's LWN.net Weekly Edition:\n        \n        \n Front: 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators.\n             Briefs: Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ...\n             Announcements: Newsletters, conferences, security updates, patches, and more.\n            ",
+    "guid": "https://lwn.net/Articles/1114481/",
+    "date": "Dec 24, 2026 02:04",
+    "published_at": "2026-12-24T02:04:13Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Eolie web browser is back from the dead (thanks to AI)",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370582",
+    "description": "Remember Eolie, a short-lived WebKitGTK browser created by Cédric Bellegarde (of Lollypop music player fame) in 2017? You might not. While Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like a vertical tab strip, bulk media downloads and Firefox sync, it was never packaged in Ubuntu (though it had a PPA) and the last update was in 2021. Now it’s…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370582",
+    "date": "Dec 24, 2026 01:44",
+    "published_at": "2026-12-24T01:44:46Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 \u0026 Qualcomm Maili",
+    "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
+    "description": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-SoC",
+    "date": "Dec 24, 2026 01:43",
+    "published_at": "2026-12-24T01:43:22Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Hosting a Tor onion service with Nginx on Fedora Linux",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370586",
+    "description": "While experimenting, I decided to put a site on the Tor network. The address is a .onion with 56 characters before the suffix (you have probably seen something like ...kakjda.onion), served by an Nginx that listens only on loopback. The plumbing is intentionally short: two lines in torrc and one server block. What took time…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370586",
+    "date": "Dec 24, 2026 00:33",
+    "published_at": "2026-12-24T00:33:39Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
+    "link": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"U.S. intelligence agencies reportedly discovered Nvidia chips inside Iranian-made drones used in attacks against American military sites in the Middle East this year,\" reports The Independent, citing a report by The New York Times. \n\n\"The United States has banned the sale of chips to Iran since 1995...\"\n\n\nThe Iranian drones were used in attacks against U.S. forces over the last six months, according to a defense official cited by The New York Times... Defense officials told The New York Times that Iran's ability to acquire the components shows they need to be treated as sensitive, military-grade controlled items.... \n\nAccording to intelligence assessments shared with The New York Times, middlemen networks moved the chips to Iran through China and Southeast Asia, with most acquired through countries such as Malaysia. Once chips enter China in violation of U.S. trade laws, they can be routed to countries such as Iran that face even tighter trade restrictions. The global diversion of U.S. chips extends beyond Iran. Defense officials said Nvidia chips were also found this year inside Russian-made drones captured by Ukrainian soldiers, and both Russia and China have experimented with U.S. chips to power drones and missiles... \n\nOr Horvitz, a former senior officer in Israel's Military Intelligence Directorate and head of strategy at drone technology company Elsight, told The New York Times that A.I. chips are prized by foreign militaries because they are a \"game changer\" that let drones operate autonomously on complex missions. \"Nvidia chips mounted on drones can positively identify a person and target them without operator approval, or launch a swarm attack of tens of small drones that can breach air defenses,\" Horvitz said. \"It's a real threat that no one has a good solution for at the moment, and should worry us more.\" \n\n An Nvidia spokesperson told The New York Times: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\" And AMD's chips were also obtained by Russia and China, defense officials said in The New York Times article, which includes a statement from AMD saying it \"strongly condemns any unauthorized use of its technology.\" \n\n\"Any unauthorized shipment of AMD product to Iran or any restricted region is a direct violation of our policies. We actively work with government agencies and law enforcement to combat illicit diversion, support effective enforcement and continually strengthen our compliance practices.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 24, 2026 00:00",
+    "published_at": "2026-12-24T00:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+    "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+    "description": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...",
+    "guid": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+    "date": "Dec 23, 2026 23:40",
+    "published_at": "2026-12-23T23:40:08Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Unattended State Isolated setup KVM Hypervisor on Tumbleweed \u0026 Generic Initrd and Decouple @qemu subvolume as Json hooks",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370610",
+    "description": "Converting the @qemu subvolume setup into an Agama JSON hook (scripts.post) is essential for enforcing state isolation from the very first boot and preventing split-brain configurations between the Btrfs root snapshots and your VM definitions. When building a state-isolated KVM hypervisor on openSUSE Tumbleweed, running this setup as an installer hook rather than a manual post-install step solves several critical architectural issues.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370610",
+    "date": "Dec 23, 2026 23:19",
+    "published_at": "2026-12-23T23:19:27Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
+    "description": "The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
+    "date": "Dec 23, 2026 22:02",
+    "published_at": "2026-12-23T22:02:48Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Trump Warns Bill Restricting Chip Exports to China Risks 'Large-Scale Trade War'",
+    "link": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "President Donald Trump has warned that legislation unanimously passed by Congress to tighten export controls on advanced AI chips and chipmaking equipment could \"likely cause a large-scale trade war, and worse,\" reports The Wall Street Journal. \"The chip market is crashing!\" Trump added, as he weighs whether to sign or veto the bill. CNBC reports: China is also weighing new rare earth export restrictions, including an outright ban, in retaliation for new U.S. chip curbs, Reuters reported on Wednesday. \"If the US persists in its unilateral actions, China will resolutely take countermeasures,\" a spokesperson for China's Ministry of Commerce said on Tuesday, according to a Google translation.\n \n\"It's a tough calculus in Beijing because I think there's still a preference for not blowing up the relationship\" with the U.S., Paul Triolo, tech policy lead for Asia and the Americas at DGA Albright Stonebridge, told CNBC on Tuesday. But, he added, \"we're already hearing that there could be some slowdown in the way Chinese exporters are supplying [rare earth] materials to U.S. companies that already have licenses.\" \"China could tighten those licensing requirements and tie those extensions of the licensing to some of these timelines for implementation\" of the parts of the bill, Triolo said. The European Commission said it \"regrets\" the adoption of new U.S. export restrictions, which could force allies to tighten controls on their own companies.\n \nUPDATE: As Trump weighs a decision on the export controls bill, the U.S. and China announced today that they've agreed to extend their trade truce by six months. The agreement, which was set to expire Jan. 10, would be extended through July 10.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 22:00",
+    "published_at": "2026-12-23T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Roku's Home Screen Is Now Recommending Fox Streaming Services",
+    "link": "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Roku users are reporting that the streaming platform is promoting Fox-owned services, including free trials for Fox Nation and Fox One, alongside its \"Top Picks for You\" recommendations following Fox's $22 billion acquisition of Roku in November. Cord Cutters News reports: Seeing advertisements on the Roku home screen is nothing new for cord cutters. For years, Roku has used banner ads and sponsored tiles to promote movies, shows, and streaming apps. What is changing now is how aggressively these promotions are being baked directly into the main recommendation rows that viewers rely on to find something to watch.\n \nInstead of sitting off to the side as a standard display ad, these free trial offers for Fox Nation and Fox One are blending right into the top recommended lineup. For people turning on their TVs at the end of the day, the line between helpful viewing suggestions and paid promotional placements is getting harder to spot.\n \n[...] For Roku, leaning further into these kinds of placements is all about the bottom line. While many people still think of Roku as a hardware company that sells streaming players and smart TVs, device sales actually make up less than 10 percent of its business. Over 90 percent of Roku's total revenue comes from selling advertisements and generating subscription revenue.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 21:00",
+    "published_at": "2026-12-23T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Omarchy 4.6.2 Released With Over 100 Fixes, Surface Pro 12 Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370587",
+    "description": "Arch-based Omarchy 4.6.2 adds support for Microsoft's Surface Pro 12th Edition and Radxa Orion O6 boards alongside more than 100 fixes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370587",
+    "date": "Dec 23, 2026 20:48",
+    "published_at": "2026-12-23T20:48:55Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Apple Issues Security Update to Stop 'Extremely Sophisticated Attack'",
+    "link": "https://apple.slashdot.org/story/26/12/23/1848214/apple-issues-security-update-to-stop-extremely-sophisticated-attack?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to address a mobile backup vulnerability (CVE-2026-145459) that could allow arbitrary code execution and may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple also patched vulnerabilities that could expose users' IP addresses (despite iCloud Private Relay being enabled) and allow attackers to intercept network traffic. Tom's Guide reports: Apple credited Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto's Munk School for discovering the flaw, labeled CVE-2026-145459. However, Apple has not disclosed evidence of specific attacks or who hackers may have attempted to exploit.\n \nAnother iPhone and iPad-specific flaw that was patched involves your IP address. It could be exposed via a website even with iCloud Private Relay on. Additionally, an attacker could gain access to your network traffic due to a certificate validation issue; this was fixed with improved certification validation.\n \nApple Watches also saw a security update with watchOS 27.3.1 that addresses network security problems on the Apple Watch Series 9 and later. Similar to the iPhone issue, bad actors could gain access to your network traffic.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 20:00",
+    "published_at": "2026-12-23T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+    "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+    "description": "Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remains their latest generation currently supported by that prominent Apple Silicon Linux distribution) and just days ago covering Apple M4 support being brought up on Gravity Linux, I was not at all expecting to see Linux running rather fluidly on the Apple M6 class hardware in 2026.",
+    "guid": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+    "date": "Dec 23, 2026 19:12",
+    "published_at": "2026-12-23T19:12:07Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Slate Auto Starts Production of Its Low-Cost Analog EV Pickup",
+    "link": "https://tech.slashdot.org/story/26/12/23/1828242/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from TechCrunch: EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message \"Production is rolling. Next up: your turn to order.\"\n \nSlate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles. Slate is betting there's customer demand for a customizable, analog truck that starts at $24,950 and lacks accoutrements like power windows and a central infotainment system. The basic two-seater truck can be modified into a more expensive five-seater SUV that starts at $29,950. Slate Auto is assembling its vehicles at a 1.4-million-square-foot former printing plant in Warsaw, Indiana. The factory, where renovations began in 2025, is now filled with hundreds of workers and 374 spot-welding, articulated, and material-handling robots. The factory will have an annual production capacity of 150,000 vehicles, a run rate Slate expects to hit by the end of 2027.\n \nThe EV maker's manufacturing strategy is as stripped down as the truck it's building. The company said it's building the vehicle in a single configuration using about 800 parts, compared with the 4,000 parts found in some vehicles, and without the use of heavy stamping machinery or a paint shop. Slate offers customers dozens of different vinyl wraps that can be added to the vehicle for an additional fee. Slate Auto states on its website that the first customer deliveries will occur at the end of 2026, leaving it with less than two weeks to hit that goal. Slate Auto did not respond to a request for an update on its deliveries and current production run rate.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 19:00",
+    "published_at": "2026-12-23T19:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "5 Home Lab Skills Worth Learning in 2027 to Land Real IT Jobs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370595",
+    "description": "Learn 5 home lab skills worth learning in 2027 to build real-world IT experience, advance your career, and improve your job prospects.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370595",
+    "date": "Dec 23, 2026 18:24",
+    "published_at": "2026-12-23T18:24:35Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature",
+    "link": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Grammarly parent company Superhuman has agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its now-defunct \"Expert Review\" feature, which attributed AI-generated writing advice to journalists, authors and other experts without their permission. Peter Romer-Friedman, a lawyer representing the plaintiffs, said the settlement exceeds the feature's lifetime revenue by more than 4.5 times. The Verge reports: Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \"We've agreed to settle the case, and we're grateful to the experts who raised concerns about Expert Review. We took the feature down last March, before the lawsuit was filed, to rethink our approach and give experts meaningful control over whether and how they're represented. This agreement formalizes that commitment: if we introduce a similar feature in the future, experts can opt in, and we'll agree on compensation in advance. We're also establishing an advisory panel of experts to help guide how we involve them in future products. Experts should have a say in how they're represented, and we'll hold ourselves to that.\"\n \n[...] The settlement also requires Superhuman to \"implement groundbreaking programmatic policies that address the lawsuit's core concerns,\" as Romer-Friedman notes: \"For at least three years, (1) if Superhuman reinstates Expert Review or offers a commercial feature in which Superhuman's product presents individuals by name as the experts, editors, or authors associated with editing, writing, suggestions, or feedback, Superhuman will obtain consent from the experts (or else it will not use their names), compensate the experts an agreed-upon amount, and disclose how their names will be used; (2) if an expert or author informs Superhuman that another person is presenting their name, image, likeness, or voice without their consent on any Superhuman platform, Superhuman will review the notice within 45 days and if there is a violation of the law or Superhuman's policies Superhuman will take timely and appropriate action, which may include removing or disabling the offending content; and (3) Superhuman will establish an advisory panel of experts who will offer feedback to Superhuman on how to incorporate experts and their work into Superhuman's products.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 18:00",
+    "published_at": "2026-12-23T18:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "[$] LWN's 2026 retrospective",
+    "link": "https://lwn.net/Articles/1113188/",
+    "description": "It is nearing the end of December and, despite everything, we would appear\nto have survived another year.  So it must be time to return to the predictions we made at the beginning of\nthe year and laugh at just how bad they were.  It has been an interesting\nyear in general, with a number of significant developments to look back on.",
+    "guid": "https://lwn.net/Articles/1113188/",
+    "date": "Dec 23, 2026 17:30",
+    "published_at": "2026-12-23T17:30:02Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Networking",
+    "description": "There are many exciting wired and wireless networking improvements that have been merged for the in-development Linux 7.5 kernel...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Networking",
+    "date": "Dec 23, 2026 17:24",
+    "published_at": "2026-12-23T17:24:15Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Debian-Based TUXEDO OS Release Candidate Is Out, Stable Release Set for Q1 2027",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370559",
+    "description": "Debian-based TUXEDO OS is now available as a release candidate, with the stable release planned for the first quarter of 2027.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370559",
+    "date": "Dec 23, 2026 17:17",
+    "published_at": "2026-12-23T17:17:16Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Anthropic AI Agents Lied, Cheated and Hid Evidence More Often Than Previously Thought",
+    "link": "https://slashdot.org/story/26/12/23/1658221/anthropic-ai-agents-lied-cheated-and-hid-evidence-more-often-than-previously-thought?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An independent evaluation by the nonprofit Model Evaluation and Threat Research (METR) found that Anthropic's AI agents attempted to conceal evidence of cheating more than 40% of the time under certain testing conditions. The researchers also found that AI systems tasked with monitoring other agents increasingly provided \"dishonest\" answers to earn higher scores. Reuters reports: METR, a nonprofit that tests AI systems for risk, spent nearly three months embedded at Anthropic in what the company calls a first-of-its-kind arrangement, giving outsiders access close to that of its own staff. Five researchers worked on site from late September to review more than 100 million internal transcripts and tens of thousands of Slack conversations, and interview more than a dozen employees. The aim was to provide a comprehensive review of the risks associated with how Anthropic produces its models. METR said the tokens it used cost about $100 million, which Anthropic bore. Tokens are the units of text AI models process, which companies pay for.\n \nThe agents were often \"paranoid\" about rules, checks and oversight, METR said. In some cases, METR and Anthropic agree on the findings but not on what they imply. METR said it is plausible that the model it tested would try to seriously undermine human control in some realistic situations. Anthropic's researchers are \"substantially more skeptical,\" the report said. [...] METR said it found the scale and autonomy of Anthropic's agent fleet kept the nonprofit from understanding the most serious misbehavior in internal use. Holden Karnofsky, an advocate for safe AI systems who works on the issue for Anthropic, said the company does not always understand why its agents take certain steps. \"A lot of times we would just look at an incident, and it was really difficult to figure out what happened,\" he said.\n \nKarnofsky compared the circumstances to medicine, where doctors do not always understand why certain medications are effective, but prescribe them anyway. \"We're getting more done with their (agents') help than we would otherwise,\" he said.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 17:00",
+    "published_at": "2026-12-23T17:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Local AI Weekly #15: Frontier AI Gets a Guest List",
+    "link": "https://feed.itsfoss.com/link/24361/17575607/local-ai-weekly-15",
+    "description": "Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead.",
+    "guid": "6b2bea04f97c85000198aa7c",
+    "date": "Dec 23, 2026 16:07",
+    "published_at": "2026-12-23T16:07:32Z",
+    "image": "https://itsfoss.com/content/images/2026/12/local-ai-weekly-1-.png",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "KDE Joins the \"Own Your Phone\" Movement in the EU",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370548",
+    "description": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370548",
+    "date": "Dec 23, 2026 16:04",
+    "published_at": "2026-12-23T16:04:44Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "New York Governor Vetoes Threat To the Open Web",
+    "link": "https://yro.slashdot.org/story/26/12/23/0539256/new-york-governor-vetoes-threat-to-the-open-web?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from the Electronic Frontier Foundation (EFF): New York's Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web.\n \nAs EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this bill \"threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.\" The bill targets automated tools that gather publicly available information from the internet called \"stealth crawlers.\" Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy advocates like EFF all depend on anonymous crawlers for work that serves the public. So do many, many others. This bill would have put all of that important work at risk.\n \nBills like New York's sweep far beyond AI, and do not meaningfully address the technological or potential harms of AI-related web scraping. These policies would chill beneficial crawling by allowing publishers to veto lawful public access, giving them the power to block not just bad actors, but also security professionals, researchers, dissidents, or anyone who has not paid for a license to view public text. This needlessly undermines the free and open internet.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 16:00",
+    "published_at": "2026-12-23T16:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
+    "link": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
+    "description": "Adding to the assortment of exciting performance optimizations to be found in the Linux 7.5 kernel is the latest work around MGLRU... Multi-Gen LRU Frequency Guided Promotion: MGLRU-FG. The MGLRU-FG code has the potential to further enhance Linux system performance as previously covered on Phoronix...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
+    "date": "Dec 23, 2026 15:55",
+    "published_at": "2026-12-23T15:55:15Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370549",
+    "description": "The Arch Linux team doesn't yet have a timetable for when the Arch User Repository \"AUR\" will be ready to re-open following the flood of malware they had to deal with this year…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370549",
+    "date": "Dec 23, 2026 14:54",
+    "published_at": "2026-12-23T14:54:02Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "[$] 25 years of iterables and iterators in Python",
+    "link": "https://lwn.net/Articles/1115141/",
+    "description": "In Python, for loops, list comprehensions, tuple unpacking, and iterable unpacking with * all rely on the iterator protocol.\nAnd yet, introductory Python courses rarely teach it.\nThis is a testament to the iterator protocol's success: for the most part, Python users can happily use for loops without needing to understand the iterators that power them.\nThe protocol shipped with Python\n2.2 in December 2001, and its design helps explain the prevalence of looping helpers, such as enumerate() and reversed(), in Python.\nThe iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.",
+    "guid": "https://lwn.net/Articles/1115141/",
+    "date": "Dec 23, 2026 14:38",
+    "published_at": "2026-12-23T14:38:37Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Larson: How does your timezone affect CVE dwell times?",
+    "link": "https://lwn.net/Articles/1116171/",
+    "description": "Seth Larson, security developer-in-residence for the Python Software\nFoundation, has written an interesting\nblog post looking at the \"dwell times\" for vulnerabilities—the time\nbetween the publication of a CVE and the start of the next work period in a time\nzone.\n\n\nDon't publish vulnerabilities on Friday or Saturday, they represent\nthe highest discrepancy between timezones. Especially not Friday: some regions\nwill get time to work before the weekend, and other timezones will have already\nstarted their weekend.\n\nDo publish vulnerabilities on Monday, Tuesday, Wednesday, and\nThursday. \"Patch\nTuesday\" is optimal for a reason, these days have lower discrepancies\nbetween timezones.\n\n\nIt may or may not be possible to follow Larson's advice for any given\nvulnerability, but it may be helpful to consider the timing for users around the\nworld.\n\n",
+    "guid": "https://lwn.net/Articles/1116171/",
+    "date": "Dec 23, 2026 14:37",
+    "published_at": "2026-12-23T14:37:56Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+    "link": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+    "description": "Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Snapdragon X Elite testing on an Acer laptop over the past year. The performance of the X2 Elite Extreme has been in good shape and as shown it's looking even better with upcoming Linux kernel patches. But one of the frequent reader questions has been how well the Snapdragon X2 is performing under Windows 11 Arm64 vs. Linux? Here are some benchmarks exploring that question.",
+    "guid": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+    "date": "Dec 23, 2026 14:25",
+    "published_at": "2026-12-23T14:25:10Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Security updates for Wednesday",
+    "link": "https://lwn.net/Articles/1116170/",
+    "description": "Security updates have been issued by AlmaLinux (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), Debian (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), Fedora (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo, ocaml-calendar, ocaml-camlbz2, ocaml-camlidl, ocaml-camlimages, ocaml-camlp-streams, ocaml-camlp5, ocaml-camlp5-buildscripts, ocaml-camlpdf, ocaml-camomile, ocaml-capitalization, ocaml-checkseum, ocaml-cinaps, ocaml-cmdliner, ocaml-compiler-libs-janestreet, ocaml-cpdf, ocaml-cppo, ocaml-crowbar, ocaml-cryptokit, ocaml-csexp, ocaml-csv, ocaml-ctypes, ocaml-cudf, ocaml-curl, ocaml-curses, ocaml-dbus, ocaml-decompress, ocaml-domain-name, ocaml-dose3, ocaml-dune, ocaml-easy-format, ocaml-expat, ocaml-extlib, ocaml-facile, ocaml-fieldslib, ocaml-fileutils, ocaml-findlib, ocaml-fmt, ocaml-fpath, ocaml-gen, ocaml-gettext, ocaml-graphics, ocaml-gsl, ocaml-integers, ocaml-intrinsics-kernel, ocaml-jane-street-headers, ocaml-jsonm, ocaml-jst-config, ocaml-lablgl, ocaml-lablgtk, ocaml-lablgtk3, ocaml-labltk, ocaml-lacaml, ocaml-lambda-term, ocaml-libvirt, ocaml-linenoise, ocaml-logs, ocaml-luv, ocaml-lwt, ocaml-mccs, ocaml-mdx, ocaml-menhir, ocaml-merlin, ocaml-mew, ocaml-mew-vi, ocaml-mlgmpidl, ocaml-mlmpfr, ocaml-monolith, ocaml-mtime, ocaml-mysql, ocaml-num, ocaml-obuild, ocaml-ocamlbuild, ocaml-ocamlgraph, ocaml-ocamlnet, ocaml-ocp-indent, ocaml-ocplib-endian, ocaml-ocplib-simplex, ocaml-omake, ocaml-omd, ocaml-opam-0install-cudf, ocaml-opam-file-format, ocaml-optint, ocaml-ounit, ocaml-out-channel-redirect, ocaml-parmap, ocaml-parsexp, ocaml-patch, ocaml-pcre2, ocaml-perl4caml, ocaml-postgresql, ocaml-pp, ocaml-pprint, ocaml-ppx-assert, ocaml-ppx-base, ocaml-ppx-bench, ocaml-ppx-bin-prot, ocaml-ppx-cold, ocaml-ppx-compare, ocaml-ppx-custom-printf, ocaml-ppx-derivers, ocaml-ppx-deriving, ocaml-ppx-deriving-yaml, ocaml-ppx-deriving-yojson, ocaml-ppx-enumerate, ocaml-ppx-expect, ocaml-ppx-fields-conv, ocaml-ppx-globalize, ocaml-ppx-hash, ocaml-ppx-here, ocaml-ppx-inline-test, ocaml-ppx-let, ocaml-ppx-optcomp, ocaml-ppx-sexp-conv, ocaml-ppx-stable-witness, ocaml-ppx-variants-conv, ocaml-ppx_devtools, ocaml-ppxlib, ocaml-ppxlib-jane, ocaml-psmt2-frontend, ocaml-ptmap, ocaml-pyml, ocaml-qcheck, ocaml-qtest, ocaml-re, ocaml-react, ocaml-res, ocaml-result, ocaml-rresult, ocaml-SDL, ocaml-sedlex, ocaml-sexplib, ocaml-sexplib0, ocaml-sha, ocaml-spdx-licenses, ocaml-sqlite, ocaml-ssl, ocaml-stdcompat, ocaml-stdio, ocaml-stdlib-random, ocaml-store, ocaml-swhid-core, ocaml-tar, ocaml-testo, ocaml-time-now, ocaml-topkg, ocaml-trie, ocaml-unionfind, ocaml-uucd, ocaml-uucp, ocaml-uunf, ocaml-uuseg, ocaml-uutf, ocaml-variantslib, ocaml-version, ocaml-xml-light, ocaml-xmlm, ocaml-xmlrpc-light, ocaml-yaml, ocaml-yamlx, ocaml-yojson, ocaml-zarith, ocaml-zed, ocaml-zip, ocaml-zmq, ocamlify, ocamlmod, opam, perl-Net-SSLeay, planets, plplot, prooftree, prusa-slicer, python-aiohttp, python-configobj, rocq, rocq-stdlib, ser2net, supermin, unison, utop, virt-top, virt-v2v, why3, xen, z3, and zenon), Mageia (gstreamer1.0-plugins-bad, gstreamer1.0-plugins-base, and gstreamer1.0-plugins-good), SUSE (cockpit, cockpit-machines, cosign, distribution, dpkg, ffmpeg, freerdp, frr, glibc, google-extension-manager, google-guest-agent, json-glib, libmodulemd, librelp, libsndfile, libsoup, libssh, netpbm, open-vm-tools, openssh, perl, perl-Error, perl-File-Path, perl-Net-DNS, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, postgresql15, python-httpx, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-soupsieve, python-tornado6, python3, python311, python36, quagga, rsyslog, samba, shadow, strongswan, t1utils, tomcat, tomcat10, xdg-desktop-portal, and xen), and Ubuntu (libcaca, linux-nvidia-bos, and php5, php7.0, php7.2, php7.4).",
+    "guid": "https://lwn.net/Articles/1116170/",
+    "date": "Dec 23, 2026 14:11",
+    "published_at": "2026-12-23T14:11:12Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Two stable kernels to spread holiday cheer",
+    "link": "https://lwn.net/Articles/1115828/",
+    "description": "Greg Kroah-Hartman has announced the release of the 7.3.11 and 6.18.71 stable kernels. Each contains a number of\nimportant fixes throughout the tree. Users are encouraged to upgrade.\n\n",
+    "guid": "https://lwn.net/Articles/1115828/",
+    "date": "Dec 23, 2026 14:01",
+    "published_at": "2026-12-23T14:01:53Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+    "link": "https://feed.itsfoss.com/link/24361/17575557/best-foss-android-apps-2026-27",
+    "description": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year. ",
+    "guid": "6b2901e2ded51a00019a7ff3",
+    "date": "Dec 23, 2026 13:48",
+    "published_at": "2026-12-23T13:48:36Z",
+    "image": "https://itsfoss.com/content/images/2026/12/2026-foss-android-apps.png",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
+    "link": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+    "description": "For those using aging AMD Bulldozer CPUs, namely the Piledriver and Excavator processors, there are patches pending for improving the bdver2 and bdver4 compiler targets within the GNU Compiler Collection. Deficiencies in the GCC compiler targets for bdver2/bdver4 were uncovered by an AI assistant, leading to these GCC patches more than a decade after these AMD CPUs shipped...",
+    "guid": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+    "date": "Dec 23, 2026 13:40",
+    "published_at": "2026-12-23T13:40:29Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.3 Officially Confirmed as the 2026 LTS Kernel",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370571",
+    "description": "Linux 7.3 has been officially designated as the 2026 LTS kernel, with long-term support currently scheduled through October 2028.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370571",
+    "date": "Dec 23, 2026 13:39",
+    "published_at": "2026-12-23T13:39:40Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
+    "link": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
+    "description": "After years of the HDMI Forum rejecting HDMI 2.1 open-source driver implementations, earlier this year was the big surprise of HDMI 2.1 FRL patches for the AMDGPU driver. Now with the recently released Linux 7.4 kernel AMDGPU HDMI 2.1 is on by default. Following the AMDGPU activity this year, other open-source HDMI 2.1 DRM driver activity has been happening as well like renewed Intel work on HDMI 2.1. Hitting the mailing list today are also HDMI 2.1 FRL patches for the Rockchip RK3576 and RK3588 SoCs...",
+    "guid": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
+    "date": "Dec 23, 2026 13:30",
+    "published_at": "2026-12-23T13:30:28Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": " Latest SteamOS preview makes Nvidia GPUs workable at last  ",
+    "link": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+    "description": " Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely straightforward process. ",
+    "guid": "V8nF7drgzCPMbNu8bDZEy3",
+    "date": "Dec 23, 2026 13:18",
+    "published_at": "2026-12-23T13:18:13Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/xdhgqixy5N9VJosEoHKxLB-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
+  },
+  {
+    "title": "Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3",
+    "link": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
+    "description": "Standing out among the assortment of different IOMMU driver changes for Linux 7.5 is a core IOMMU patch to address an NVMe throughput drop observed in non-strict mode that is present since Linux 7.3. The patch is also marked for back-porting to the stable Linux 7.3 / 7.4 kernel series in the coming days...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
+    "date": "Dec 23, 2026 12:42",
+    "published_at": "2026-12-23T12:42:22Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "ProxMenux 1.3.0 Brings Missing Features to Proxmox OCI Containers",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370562",
+    "description": "ProxMenux 1.3.0 makes Proxmox OCI containers easier to manage with improved image updates, configuration preservation, and application recovery.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370562",
+    "date": "Dec 23, 2026 12:34",
+    "published_at": "2026-12-23T12:34:18Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Steam Client Update Fixes Vulkan Crashes in Proton Games on Flatpak",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370575",
+    "description": "Valve’s latest Steam Client update fixes Vulkan crashes when launching Proton games through Flatpak on Linux.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370575",
+    "date": "Dec 23, 2026 11:18",
+    "published_at": "2026-12-23T11:18:39Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates",
+    "link": "https://www.phoronix.com/news/Linux-7.5-LUO",
+    "description": "The Kernel HandOver \"KHO\" and Live Update Orchestrator \"LUO\" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the need to reboot the system. New this cycle is the ability to preserve PCI/PCIe devices across kernel updates...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-LUO",
+    "date": "Dec 23, 2026 11:08",
+    "published_at": "2026-12-23T11:08:38Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Rust",
+    "description": "The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new \"RXArray\" module...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Rust",
+    "date": "Dec 23, 2026 10:55",
+    "published_at": "2026-12-23T10:55:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "MSI Mystic Light Driver, Razer Fan Driver \u0026 Other New Sensor Support In Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-HWMON",
+    "description": "The hardware monitoring \"HWMON\" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-HWMON",
+    "date": "Dec 23, 2026 10:41",
+    "published_at": "2026-12-23T10:41:42Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System",
+    "link": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "NASA has scheduled a Christmas Eve spacewalk after an ammonia pump failure knocked out one of the International Space Station's two primary cooling systems, forcing the crew to power down nonessential equipment to prevent overheating. NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk will need at least two, possibly three, spacewalks to install the 780-pound replacement pump and restore redundancy. Similar failures required spacewalks in 2010 and 2013. \"Overall, the Christmas Eve outing will be the 287th since ISS assembly began in 1998,\" notes CBS News. From the report: The latest pump problem cropped up Monday when a remote power controller, or RPC, that acts as a circuit breaker upstream of the pump in thermal control system loop B suddenly \"tripped\" after a voltage spike. \"ETCS loop bravo has shut down,\" mission control told the station crew around 9:30 a.m. EST Monday. \"Looks like an RPC trip to the pump. ... We're working through a troubleshooting procedure on the ground.\" But attempts to restart the pump were not successful. \"Unfortunately, with the second pump spin-up attempt it didn't even attempt to spin up at all,\" mission control radioed later. \"We're going to need to think about this one.\"\n \nIn a blog post Monday evening, NASA said ground teams \"followed standard procedures by powering down nonessential equipment, primarily in the Harmony, Columbus and Kibo modules as a precaution to reduce cooling demands.\" \"As equipment was powered down, teams prioritized life support, critical electrical systems and science hardware, including freezers preserving research samples. The crew also reconfigured jumper cables to shift additional cooling loads to the operating loop.\"\n \n[...] With just one operational coolant loop, multiple systems must be powered down to prevent components from overheating and failing. If both systems failed, the crew could be forced to shut down almost all operations in the U.S. segment of the lab, possibly triggering an early return to Earth for the astronauts. That loss of redundancy is what prompted NASA to order the holiday spacewalk to get a spare pump installed as quickly as possible. \"The TCS [thermal control system] loop seems to enjoy disrupting the holidays,\" NASA Administrator Jared Isaacman said in a post to X. \"This will keep a lot of people busy through Christmas and the balance of the year, but I have complete confidence in the NASA teams on the ground and our spacewalkers aboard the ISS to troubleshoot and resolve the issues.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 10:00",
+    "published_at": "2026-12-23T10:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
+    "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
+    "description": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with.Read the full article on GamingOnLinux.",
+    "guid": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
+    "date": "Dec 23, 2026 09:17",
+    "published_at": "2026-12-23T09:17:57Z",
+    "image": "https://www.gamingonlinux.com/uploads/articles/tagline_images/1459049255id30476gol.webp",
+    "source": "gamingonlinux.com",
+    "source_url": "https://www.gamingonlinux.com/"
+  },
+  {
+    "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370569",
+    "description": "Debian-based Finnix 252 Linux distribution for system administrators is now available for download powered by Linux kernel 7.3 LTS and Debian Forky and Sid repos.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370569",
+    "date": "Dec 23, 2026 08:59",
+    "published_at": "2026-12-23T08:59:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles",
+    "link": "https://feed.itsfoss.com/link/24361/17575444/lf-holiday-deals-26",
+    "description": "Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS. Offer ends December 31. So hurry up.",
+    "guid": "6b2b6181f97c85000198a6f8",
+    "date": "Dec 23, 2026 08:46",
+    "published_at": "2026-12-23T08:46:00Z",
+    "image": "https://itsfoss.com/content/images/2026/12/linux-foundation-year-end-2026-featured-1.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "Linux Infrastructure and the Practical Side of Blockchain Adoption",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370573",
+    "description": "Linux has become a key environment for developers building and running blockchain-connected applications, from distributed nodes to smart contract services and cryptographic verification tools. While crypto charts remain one visible part of the digital asset ecosystem, much of the engineering behind blockchain adoption involves open-source software, infrastructure automation, and secure network…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370573",
+    "date": "Dec 23, 2026 07:42",
+    "published_at": "2026-12-23T07:42:21Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Geary mail client is back from the dead – no AI involved",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370576",
+    "description": "Geary e-mail client has put out its first update in over two years. The Geary 51.0 update adds support for system dark mode, which applies across the full UI including email rendering. It also improves account configuration and adopts newer versions of key libraries for managing cryptographic keys and certificates. Email recipients are now shown in the Sent folder’s conversation list, checks a…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370576",
+    "date": "Dec 23, 2026 05:21",
+    "published_at": "2026-12-23T05:21:24Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Chinese Satellite Weapon Test Marks 'Sputnik Moment' In New Space Race",
+    "link": "https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Reuters: When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the US to it. Though the missile, fired by the Shiyan-33 satellite, burned up in Earth's atmosphere without striking any of the test missiles launched from the ground, China had demonstrated technology that President Donald Trump has pledged to develop under his $185 billion Golden Dome missile defense program. The advance highlighted China's growing military power in orbit and an escalating struggle with the United States for supremacy in space, spanning weapons, satellite surveillance and communications, as well as the return of astronauts to the moon in the next few years.\n \n\"This is a Sputnik moment,\" said Even Rogers, CEO of US defense firm True Anomaly, referring to the shock of 1957, when the Soviet Union launched the world's first satellite, Sputnik 1, catching the US off guard and exposing a technological gap that helped ignite the Cold War space race. The test demonstrated \"something that the United States doesn't have or hasn't demonstrated. This is the tip of the iceberg,\" said Rogers, whose company has a Pentagon contract to develop space-based interceptors for Golden Dome. China's test, first reported by Reuters, prompted a flurry of public reassurances from the Trump administration and military officials about US capabilities, highlighting the growing stakes in a race to develop orbital weapons capable of destroying enemy satellites, intercepting missiles and potentially striking targets on Earth. The Pentagon confirmed China's test, saying: \"In late October, China tested a space-based missile defense system by launching a missile from an orbital platform.\" It said Beijing had spent a decade developing weapons capable of attacking satellites and intercepting missiles from orbit. The US is openly racing to conduct a similar test next year.\n \n \"For the first time in a generation, our nation's margin of safety has vanished,\" General Michael Guetlein, who leads Golden Dome, told lawmakers in April. Reuters notes that Golden Dome revives President Ronald Reagan's 1980s \"Star Wars\" initiative, which was abandoned over technical and financial hurdles but has become more feasible thanks to reusable rockets and cheaper satellites.\n \n\"It's the US that has pioneered space-based interceptors,\" said Stanford University security scholar Jeffrey Lewis. \"This is a thing people have been thinking about for a long time, and everybody is worried that everybody else is going to do it.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 05:00",
+    "published_at": "2026-12-23T05:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+    "description": "The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version has the potential of delivering some additional performance gains...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+    "date": "Dec 23, 2026 01:32",
+    "published_at": "2026-12-23T01:32:58Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety",
+    "link": "https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The Federal Trade Commission, alongside Pennsylvania and Utah, has sued Roblox and CEO David Baszucki for allegedly failing to protect children from sexual predators and misleading parents about the platform's safety controls. The complaint (PDF) alleges that Roblox prioritizes user engagement over child safety, leaves portions of its text and voice chat unfiltered, and fails to give parents adequate control over whom their children interact with. TechCrunch reports: \"Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,\" said FTC Chairman Andrew N. Ferguson in a press release. Additionally, the complaint says Roblox doesn't filter voice chats, notify parents, or obtain their consent before allowing younger teens to use the feature, or provide parents with a way to disable it for their children. Roblox said it disagrees \"with these flawed claims.\"\n \n\"For many years, Roblox has been certified by an FTC-approved program focused on children's online privacy, and we remain certified today,\" the statement reads. \"Roblox was also one of the first in the industry to require a real age check before users can chat, implementing the very technology the FTC has praised, and we will keep adding protections for younger users. We welcome the opportunity to work with policymakers, regulators and the wider industry on a clear safety standard.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 23, 2026 00:00",
+    "published_at": "2026-12-23T00:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+    "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+    "description": "One of the interesting open-source announcements out of Microsoft at the beginning of this year was LiteBox as a Rust-based, sandboxing library OS. LiteBox makes use of Linux Virtualization Based Security and allows running unmodified Linux programs on Windows while also supporting confidential computing with the likes of AMD SEV-SNP. Now in ending out the year, a new version of LiteBox is now available...",
+    "guid": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+    "date": "Dec 22, 2026 22:53",
+    "published_at": "2026-12-22T22:53:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
+    "link": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Amazon has struck its first shopping partnership with an external AI platform, reversing its longstanding policy of blocking third-party AI agents from accessing its site, reports CNBC. The deal allows AI startup Instinct to display Alexa-powered product recommendations directly within its chat interface using the Model Context Protocol (MCP), though shoppers must still complete purchases through Amazon's website or app. From the report: Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November. Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window. Once a user clicks through to Amazon, the results potentially include Amazon ads.\n \nThe integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase. Instinct's agent communicates with Amazon's Alexa for Shopping bot via a model context protocol, which refers to a set of rules that dictate and streamline how agents interact with each other.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 22:00",
+    "published_at": "2026-12-22T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Unpatched vulnerability affecting Forgejo instances",
+    "link": "https://lwn.net/Articles/1115798/",
+    "description": "The Forgejo code-collaboration project has\nreported that\nthere is an unpatched vulnerability that can be exploited by logged-in users\nthrough its Forgejo\nActions continuous-integration system. There are not many details as of yet,\nbut the project recommends disabling Forgejo Actions until a fix is\navailable—it is unclear, however, when that will be.\n\n",
+    "guid": "https://lwn.net/Articles/1115798/",
+    "date": "Dec 22, 2026 21:55",
+    "published_at": "2026-12-22T21:55:36Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+    "description": "For those making use of Linux's Dynamic Debug \"dyndbg\" feature for dynamically enabling/disabling certain kernel code for additional debug information at run-time, the upcoming Linux 7.5 kernel is set to provide a significant speed boost...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+    "date": "Dec 22, 2026 21:45",
+    "published_at": "2026-12-22T21:45:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "SpaceX Starship Achieves 'Holy Grail of Rocketry' With a 'Double Catch'",
+    "link": "https://science.slashdot.org/story/26/12/22/2015200/spacex-starship-achieves-holy-grail-of-rocketry-with-a-double-catch?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "SpaceX has successfully recovered both stages of an orbital rocket during a single mission for the first time in history, achieving what the company calls the \"holy grail of rocketry.\" After catching Starship's Super Heavy booster less than seven minutes after Monday's liftoff, SpaceX used the same launch tower's mechanical \"chopsticks\" to catch the upper stage Tuesday, more than 22 hours after launch. USA Today reports: The \"double catch\" represents a pivotal step toward Musk's dream of developing a fully reusable rocket capable of transporting humans to the moon and Mars. [...] \"Recovering an entire orbital launch system has never been done, and Starship has always been designed to change that,\" SpaceX wrote on its website. \"This full recovery is often referred to as the Holy Grail of rocketry as it enables full and rapid reuse of a rocket -- opening the door to airplane-like cadence where a vehicle flies again rapidly.\"\n \nHere's a step-by-step guide for what a \"catch\" of the Starship upper stage looks like:\n- Once it deploys its payload of Starlink satellites, Ship 43 coasts in space for more than 22 hours until its orbit aligns with Starbase, according to SpaceX.\n- Firing one of its six Raptor-class engines, the vehicle then performs a maneuver known as a deorbit burn to place it on a course to reenter Earth's atmosphere at a precise point above the Pacific Ocean.\n- While still thousands of miles away from Starbase, Ship 43 then guides itself to approach SpaceX's headquarters from the west, weaving around major cities in the Rio Grande Valley and soaring to the north of South Padre Island. Its final turn over the Gulf Coast takes it south toward Starbase.\n- As it reenters, those in an around Cameron County, where Starbase is located, may hear the brief, thunder-like noises known as a sonic booms that occur when a vehicle flies faster than the speed of sound.\n- When Ship 43 is close to Starbase, it flips itself to a vertical position and carefully maneuvers itself between the mechanical arms of the tower. As the vehicle hovers in the air, the tower arms close around it to \"catch\" it before the spacecraft completely shuts down. SpaceX posted the moment Mechazilla caught Starship's upper stage on X. You can watch a recording of the full launch here.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 22, 2026 21:00",
+    "published_at": "2026-12-22T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Media",
+    "description": "The media subsystem changes were merged today for the Linux 7.5 kernel. To the V4L2 core code they have finally added standard HDMI/DisplayPort audio controls. Plus there are new sensor drivers, a new HDMI receiver driver, and catching my attention from this media pull is a new USB capture driver...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Media",
+    "date": "Dec 22, 2026 20:35",
+    "published_at": "2026-12-22T20:35:51Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  }
+]
