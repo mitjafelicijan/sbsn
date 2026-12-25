@@ -1,5 +1,199 @@
 [
   {
+    "title": "PlayStation Celebrates Physical Games In Deleted Christmas Post Despite Ending PS5 Disc Sales",
+    "link": "https://games.slashdot.org/story/26/12/21/173238/playstation-celebrates-physical-games-in-deleted-christmas-post-despite-ending-ps5-disc-sales?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "PlayStation Germany deleted a social media post asking gamers which unforgettable game they remember finding under the Christmas tree after critics pointed out that Sony plans to end PS5 disc production in early 2028, reports Notebookcheck. From the report: The message drew the ire of one of the most vocal opponents of digital games, Does it play?: \"You really must be out of your minds if you're posting stuff like this while planning to destroy that very experience starting in 2028.\"\n \nThe impending death of PS5 discs will challenge holiday shoppers. PlayStation Store sales can't be easily transferred to other PSN accounts. That leaves gift cards as one of the few remaining options. Friends or family members can redeem the code in their wallets and buy any item in the catalog. Nevertheless, the experience lacks the charm of opening a parcel to discover a retail case and Blu-ray inside. Further reading: Xbox's New Disc-to-Digital Program Gives Physical Games a Digital Future\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 25, 2026 18:00",
+    "published_at": "2026-12-25T18:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Ruby 4.1 released",
+    "link": "https://lwn.net/Articles/1116502/",
+    "description": "As is customary, the Ruby project\nhas made its annual Christmas release. Version 4.1.0\nof Ruby is now available. Notable changes in this release include reduced memory\nusage, post-quantum cryptography (PQC) support, better parallel execution, and\nperformance improvements for ZJIT, the just-in-time compiler that was introduced\nin Ruby 4.0 as the next generation of YJIT. See the NEWS file\nfor full details.\n\n",
+    "guid": "https://lwn.net/Articles/1116502/",
+    "date": "Dec 25, 2026 17:25",
+    "published_at": "2026-12-25T17:25:31Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Anacron backdoor discovered in Debian",
+    "link": "https://lwn.net/Articles/1116500/",
+    "description": "Charlie Schaezlein reported\na backdoor in anacron in Debian packages, affecting versions 2.3-46\nthrough 2.3-53, that was added\nin December 2025 as a bug\nfix. His announcement contains details on the backdoor and a Python script\nto check if anacron is vulnerable.\n\nThere is an updated\npackage for Ubuntu, but no Debian Security Advisory (DSA)\nor updated package for Debian as of yet.\n\n",
+    "guid": "https://lwn.net/Articles/1116500/",
+    "date": "Dec 25, 2026 17:18",
+    "published_at": "2026-12-25T17:18:31Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+    "link": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+    "description": "Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4's in-tree EXT4, F2FS, Btrfs, and XFS file-systems.",
+    "guid": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+    "date": "Dec 25, 2026 15:28",
+    "published_at": "2026-12-25T15:28:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Security updates for Friday",
+    "link": "https://lwn.net/Articles/1116495/",
+    "description": "Security updates have been issued by Debian (c-ares), Fedora (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), Mageia (hivex), SUSE (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (expat).",
+    "guid": "https://lwn.net/Articles/1116495/",
+    "date": "Dec 25, 2026 14:24",
+    "published_at": "2026-12-25T14:24:02Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use \u0026 PQC",
+    "link": "https://www.phoronix.com/news/Ruby-4.1-Released",
+    "description": "The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year's Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support...",
+    "guid": "https://www.phoronix.com/news/Ruby-4.1-Released",
+    "date": "Dec 25, 2026 14:00",
+    "published_at": "2026-12-25T14:00:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
+    "description": "The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased size of TDX modules...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
+    "date": "Dec 25, 2026 13:29",
+    "published_at": "2026-12-25T13:29:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370653",
+    "description": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here’s what’s new!",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370653",
+    "date": "Dec 25, 2026 13:23",
+    "published_at": "2026-12-25T13:23:03Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support",
+    "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
+    "description": "The RISC-V changes for Linux 7.5 finally make it easy to see if your system/CPU supports the RVA23 profile or future RISC-V profiles...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
+    "date": "Dec 25, 2026 13:08",
+    "published_at": "2026-12-25T13:08:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Scientists Make Recyclable Plastic From CO2 In Double Advance",
+    "link": "https://science.slashdot.org/story/26/12/22/004239/scientists-make-recyclable-plastic-from-co2-in-double-advance?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from The Guardian: Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temperatures, under atmospheric pressure and without a catalyst. The study published this week marks \"a truly exciting discovery,\" according to Bert Meijer, a professor of organic chemistry at the Eindhoven University of Technology in the Netherlands.\n \n[...] Asahi Kasei, a Japanese chemical company, has been selling plastic made from CO2 for about two decades. Researchers at the University of Oxford in the UK and Cornell University in the US have made strides in their labs. Most traditional methods use a chemical process called covalent polymerization. What makes the new study \"particularly remarkable\", Meijer said, is that the resulting plastic is \"supramolecular\" in nature. Yang Hong, the first author of the paper, published this week in the academic journal Science, said: \"You can think of conventional covalent polymerization as welding pieces of metal together. Once welded, they are difficult to separate.\"\n \nBut supramolecular ionic polymerization -- the method Hong and his colleagues used -- is \"like connecting magnets through their attractive forces. These connections can be very strong, yet reversible,\" Hong said. This means the resulting plastic can be recycled relatively easily. When put in a solution, the plastic breaks down its original chemical building blocks. The CO2 will not be released back into the atmosphere in the process because it remains in the form of calcium carbonate, a substance that can be reused to make new products such as paint and other building materials, said Hong, who is based at the Riken Centre. The research team plans to scale up the production of the plastic and develop a series of potential products, such as knee pads and shin guards, over the next three to five years. The report notes that this new plastic faces significant commercialization hurdles, as it could cost several times more than conventional alternatives. Scaling production enough to replace a meaningful share of existing plastics would also be challenging.\n \n\"A realistic question to ask is whether the public would be willing to pay a lot more money for the same products made of this plastic,\" said Jia Li, a professor at Lingnan University in Hong Kong who specializes in carbon capture, utilization and storage.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 25, 2026 13:00",
+    "published_at": "2026-12-25T13:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Check out 5 Popular Self-Hosted Apps People Are Replacing In Home Labs in 2027",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370631",
+    "description": "Learn about 5 popular home lab tools people are replacing going into 2027, why they are switching, and which self-hosted alternatives are worth trying.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370631",
+    "date": "Dec 25, 2026 11:50",
+    "published_at": "2026-12-25T11:50:13Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370643",
+    "description": "Kali Linux 2026.4 ethical hacking and penetration testing distribution is now available for download with Linux kernel 7.2, new tools, Kali NetHunter updates, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370643",
+    "date": "Dec 25, 2026 10:19",
+    "published_at": "2026-12-25T10:19:28Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+    "link": "https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026",
+    "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+    "guid": "6b2ba1aff97c85000198a951",
+    "date": "Dec 25, 2026 09:12",
+    "published_at": "2026-12-25T09:12:00Z",
+    "image": "https://itsfoss.com/content/images/2026/12/linux-open-source-trends-2026.png",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "EFF's New Browser Extension Strips Google and Bing Down To Just the Links",
+    "link": "https://news.slashdot.org/story/26/12/23/0526221/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Longtime Slashdot reader couchslug shares a report from Ars Technica: The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top. The extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo. The extension is free and open source, and it's available now from EFF's GitHub.\n \nWith the extension activated, AI search summaries and answers are automatically filtered out of your search results. The extension can't filter out AI-created web results, but it does provide direct links to other websites rather than just feeding you what the machine decides. [...] The extension supports Firefox, Chrome, Safari, Vivaldi, Brave, and Edge on desktop PCs, as well as Firefox on Android and Safari on iOS. \"The project has really resonated with people -- seeing a flood of positive reviews and testimonials online touting it as restoring the 'old Internet,'\" said EFF Director of Open Access and Tech Community Engagement Roy Mir. \"We've also heard from schools and libraries already installing the extension on managed devices, covering the people we were most eager to support with this work.\"\n \nFurther reading: Google To Let Schools Opt Out of AI Mode\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 25, 2026 08:00",
+    "published_at": "2026-12-25T08:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370644",
+    "description": "Arch Linux will remove gcc-libs with the next GCC release, urging users to check installed AUR packages for outdated dependencies.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370644",
+    "date": "Dec 25, 2026 07:16",
+    "published_at": "2026-12-25T07:16:34Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+    "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
+    "description": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
+    "guid": "https://www.phoronix.com/news/SVT-AV2-0.1",
+    "date": "Dec 25, 2026 07:00",
+    "published_at": "2026-12-25T07:00:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Happy Holidays 2026",
+    "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "description": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+    "guid": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "date": "Dec 25, 2026 05:00",
+    "published_at": "2026-12-25T05:00:01Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Distrobox 2.0 Released Following Rewrite In Go",
+    "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "description": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...",
+    "guid": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "date": "Dec 25, 2026 05:00",
+    "published_at": "2026-12-25T05:00:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Fix Overlapping Blur in Utterly Sweet Window Decoration | KDE Plasma 6",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370650",
+    "description": "This tutorial introduces Utterly Round Dark Fix, a custom Aurorae Window Decoration created to address the overlapping blur issue found when using the Utterly Sweet theme on KDE Plasma 6. Previously, I relied on Better Blur to resolve this visual issue. However, it sometimes stopped working after system package updates, making it inconvenient to maintain. To provide an alternative, I created a custom Window Decoration that fixes the issue without relying on Better Blur. The tutorial covers downloading the decoration from the KDE Store, installing it manually, and applying it through KDE Plasma's System Settings. This is a simple alternative for users who want to keep using the Utterly Sweet theme without the unwanted overlapping blur effect.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370650",
+    "date": "Dec 25, 2026 04:26",
+    "published_at": "2026-12-25T04:26:53Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
     "link": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "An anonymous reader quotes a report from ProPublica: Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration. Trump's financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket. The records, a trail of public crypto transactions, detail when investments in World Liberty reached digital accounts ProPublica linked to the Trumps and reveal how the company worked almost like a Venmo account for the president and his sons. Until now, it has been impossible to track how the timing of the payouts aligned with the president's public statements and actions.\n \nOne example: The records show that three days after an account associated with an obscure fund based in the United Arab Emirates completed an $80 million investment in World Liberty last year, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. While the fund's investment was announced at the time, the digital records appear to now reveal that a cut was quickly delivered to Trump. In another instance, a crypto billionaire being sued for fraud by the Securities and Exchange Commission invested $45 million into World Liberty in late 2024 and early 2025. Two weeks after completing the deal, accounts linked to Trump received large transfers from World Liberty. Three weeks after that, the SEC asked a judge to pause the litigation.\n \nIn at least two cases, the Trumps talked up a particular cryptocurrency soon after the records show they were paid in it. In February 2025, less than two hours after the Trumps appear to have been paid nearly $200 million worth of one type of digital coin, Eric Trump praised the same coin on social media, telling his followers it was \"a great time\" to buy. A month later, the president professed his love for the coin as he announced plans to add it to his proposed national crypto reserve, a kind of digital Fort Knox. Its value spiked briefly after the announcement. The transactions also show that some of World Liberty's public statements around the same time may have been misleading, according to experts. On two occasions, the company posted on social media that it was moving funds to maintain a \"strong, secure, and efficient treasury.\" Very soon after, the transactions show, World Liberty made massive payments to the accounts associated with the Trumps, draining the firm's main account. Cryptocurrency adviser Austin Campbell called the messaging \"deeply misleading and unethical conduct,\" though World Liberty maintained that it had always disclosed how proceeds could be distributed.\n \nWithin hours of the final February payment, which brought that month's Ether transfers to Trump family-linked wallets to $186 million, Eric Trump tweeted, \"In my opinion, its a great time to add $ETH. You can thank me later,\" later deleting the last sentence. The following month, President Trump declared that Bitcoin and Ether \"will be the heart of the Reserve,\" sending Ether's value soaring long before he publicly disclosed his holdings.\n \nMeanwhile, token buyers were barred from selling until September 2025, when they could unload just 20% of their holdings. World Liberty's token has since fallen roughly 60% below its lowest public offering price.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -110,6 +304,16 @@
     "published_at": "2026-12-24T18:41:19Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370615",
+    "description": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370615",
+    "date": "Dec 24, 2026 18:19",
+    "published_at": "2026-12-24T18:19:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
   },
   {
     "title": "Surprise! Your Work Includes AI-Generated Output You Didn't Ask For",
@@ -275,16 +479,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Firefox is crashing on launch in Ubuntu",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370616",
-    "description": "Firefox and web browsers based are crashing on launch on Ubuntu 26.10, with users reporting issues began after installing a recent kernel update. An usability to run Firefox, Zen Browser and LibreWolf only occurs if booting Linux kernel 7.3.0-23-generic. All three are said to work fine if booting into an earlier kernel update, e.g., 7.3.0-15-generic. The crashes appear to be caused by a…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370616",
-    "date": "Dec 24, 2026 12:23",
-    "published_at": "2026-12-24T12:23:31Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
     "link": "https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52",
     "description": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
@@ -294,16 +488,6 @@
     "image": "https://itsfoss.com/content/images/2026/12/foss-weekly-christmas.webp",
     "source": "itsfoss.com",
     "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "How to Find and List the Largest Files in Your Linux System",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370619",
-    "description": "In this article, you will learn multiple ways to search for the largest files and directories in your Linux system that are consuming the most disk space.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370619",
-    "date": "Dec 24, 2026 11:16",
-    "published_at": "2026-12-24T11:16:00Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   },
   {
     "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
@@ -334,161 +518,5 @@
     "published_at": "2026-12-24T10:51:01Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Claude Code Creator Says We're Entering 'the Software Singularity'",
-    "link": "https://developers.slashdot.org/story/26/12/24/0058243/claude-code-creator-says-were-entering-the-software-singularity?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Claude Code creator Boris Cherny says we're entering the \"software singularity,\" a point at which \"software becomes faster to build than to plan.\" Cherny said his team at Anthropic has \"given up on long-term roadmapping\" after completing successive six-month roadmaps in four to six months, two to three months, and eventually just one month. He argues that the primary bottleneck in software development is increasingly deciding what to build and articulating how it should work. Business Insider reports: Cherny said that this moment is narrower than the broader concept of the technological singularity, the theoretical -- and highly debated -- point at which AI surpasses human capabilities. Software singularity \"doesn't require machines smarter than we are, only ones that can turn an idea into working software faster than we can decide what comes next,\" he wrote. [...] \"I am increasingly finding that most of the work it takes to build software is no longer the coding; rather, it is articulating what should be built: the product problem, the high level system design, the process for verifying assumptions,\" Cherny wrote. \"Once we can clearly state these, we hand off execution to Claude to build while we dream up the next big idea.\"\n \nCherny -- who it's worth noting has a vested interest in selling Claude products to consumers and the enterprise -- argues that AI is dramatically reducing what he calls \"friction,\" the effort required to turn an idea into working software. The bar is so low now, he wrote, that \"the time it takes to complete work is collapsing.\" \"In the past, I worked on software projects that were measured in weeks, months, and years,\" he wrote. \"Large new products, major infrastructure migrations and new systems -- these sometimes took hundreds or thousands of engineers many years to complete. Now, it is vanishingly rare for a project to take this long.\"\n \nThere are still limitations. Cherny said that \"large infrastructure projects\" still take many months. Those projects in particular require \"significant human effort to steer the model,\" which he expects to decrease as models advance. As for the rest of us, Cherny said that the higher-level language for expressing code is now language itself, a leap into what he sees as the third era of software programming.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 24, 2026 09:00",
-    "published_at": "2026-12-24T09:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
-    "link": "https://feed.itsfoss.com/link/24361/17576377/aare-android-auto-alternative",
-    "description": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
-    "guid": "6b2b4eb8f97c85000198a6d3",
-    "date": "Dec 24, 2026 08:52",
-    "published_at": "2026-12-24T08:52:00Z",
-    "image": "https://itsfoss.com/content/images/2026/12/aare-banner.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "How to Use AppImage in Linux (A Complete Beginner's Guide)",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370585",
-    "description": "Discover how AppImage simplifies Linux software distribution, eliminating the need for daemons and ensuring compatibility across various distributions, making it a developer-friendly choice.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370585",
-    "date": "Dec 24, 2026 08:45",
-    "published_at": "2026-12-24T08:45:16Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Linux Kernel 7.4 Released: Best New Features",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370605",
-    "description": "Linus Torvalds released Linux Kernel 7.4 on December 20, 2026, marking the final mainline kernel release of the year. Overall, this is a massive release in terms of lines of code merged – the largest in kernel history by commit count – focused on newer hardware and performance, with Linus noting there was “nothing particularly scary, just ‘more of the same’, so no reason to delay the 7.4 release.”",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370605",
-    "date": "Dec 24, 2026 07:35",
-    "published_at": "2026-12-24T07:35:39Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "GNU Screen 5.0.4 Brings OSC 52 Clipboard Support and a ‘nethack’ Revival",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370609",
-    "description": "Less than a month after 5.0.3, the long-running terminal multiplexer adds clipboard access, a seconds escape and a rewritten escape-sequences code base.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370609",
-    "date": "Dec 24, 2026 06:26",
-    "published_at": "2026-12-24T06:26:10Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "$99 Violet Phone Ditches Android for AI-Built Apps",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370608",
-    "description": "The $99 Violet Phone lets users build apps with AI instead of relying on Android. See what the experimental phone can do, what it lacks, and what you need.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370608",
-    "date": "Dec 24, 2026 05:16",
-    "published_at": "2026-12-24T05:16:27Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "What an idle self-hosted agent server actually costs: 77 MB RAM, 0.4 s start, 126 MB on disk",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370611",
-    "description": "kwnt, the single Rust binary behind kwant (AGPL-3.0), was measured idle over five runs: about 77 MB RAM, a 0.4 s cold start and about 0.1% CPU. The post includes the repro script and raw results.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370611",
-    "date": "Dec 24, 2026 04:02",
-    "published_at": "2026-12-24T04:02:10Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "FDA Will Decide Next Year Whether To Approve the First Psychedelic Medicine",
-    "link": "https://science.slashdot.org/story/26/12/24/016256/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from the Associated Press: U.S. health regulators won't decide until next year whether to approve a closely watched depression drug made with psilocybin, the mind-altering ingredient from magic mushrooms. If approved, it would be the first psychedelic medicine ever endorsed by the Food and Drug Administration. Compass Pathways said Wednesday that the FDA has set a target date of early July for a decision on its drug, which is intended for patients with treatment-resistant depression. The six-month timeline reflects the agency's \"customary\" review for high-priority drugs, the company said in a statement.\n \nPsychedelic advocates had anticipated a decision sooner, after several initiatives by President Donald Trump and other administration officials aimed at speeding up access to psychedelic therapies. Compass is one of three psychedelic drugmakers that received FDA vouchers promising ultra-fast reviews of about one to two months. The designation came after Trump signed an executive order directing the FDA and other federal agencies to speed research and review of psychedelics, a class of hallucinogenic drugs that remain illegal under federal law. Compass submitted its FDA application in early November, setting the stage for a potential decision as soon as this month. [...] Results from three Compass studies showed patients getting psilocybin improved on a 60-point depression scale.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 24, 2026 04:00",
-    "published_at": "2026-12-24T04:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "[$] LWN.net Weekly Edition for December 24, 2026",
-    "link": "https://lwn.net/Articles/1114481/",
-    "description": "Inside this week's LWN.net Weekly Edition:\n        \n        \n Front: 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators.\n             Briefs: Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ...\n             Announcements: Newsletters, conferences, security updates, patches, and more.\n            ",
-    "guid": "https://lwn.net/Articles/1114481/",
-    "date": "Dec 24, 2026 02:04",
-    "published_at": "2026-12-24T02:04:13Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 \u0026 Qualcomm Maili",
-    "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
-    "description": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-SoC",
-    "date": "Dec 24, 2026 01:43",
-    "published_at": "2026-12-24T01:43:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
-    "link": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"U.S. intelligence agencies reportedly discovered Nvidia chips inside Iranian-made drones used in attacks against American military sites in the Middle East this year,\" reports The Independent, citing a report by The New York Times. \n\n\"The United States has banned the sale of chips to Iran since 1995...\"\n\n\nThe Iranian drones were used in attacks against U.S. forces over the last six months, according to a defense official cited by The New York Times... Defense officials told The New York Times that Iran's ability to acquire the components shows they need to be treated as sensitive, military-grade controlled items.... \n\nAccording to intelligence assessments shared with The New York Times, middlemen networks moved the chips to Iran through China and Southeast Asia, with most acquired through countries such as Malaysia. Once chips enter China in violation of U.S. trade laws, they can be routed to countries such as Iran that face even tighter trade restrictions. The global diversion of U.S. chips extends beyond Iran. Defense officials said Nvidia chips were also found this year inside Russian-made drones captured by Ukrainian soldiers, and both Russia and China have experimented with U.S. chips to power drones and missiles... \n\nOr Horvitz, a former senior officer in Israel's Military Intelligence Directorate and head of strategy at drone technology company Elsight, told The New York Times that A.I. chips are prized by foreign militaries because they are a \"game changer\" that let drones operate autonomously on complex missions. \"Nvidia chips mounted on drones can positively identify a person and target them without operator approval, or launch a swarm attack of tens of small drones that can breach air defenses,\" Horvitz said. \"It's a real threat that no one has a good solution for at the moment, and should worry us more.\" \n\n An Nvidia spokesperson told The New York Times: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\" And AMD's chips were also obtained by Russia and China, defense officials said in The New York Times article, which includes a statement from AMD saying it \"strongly condemns any unauthorized use of its technology.\" \n\n\"Any unauthorized shipment of AMD product to Iran or any restricted region is a direct violation of our policies. We actively work with government agencies and law enforcement to combat illicit diversion, support effective enforcement and continually strengthen our compliance practices.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 24, 2026 00:00",
-    "published_at": "2026-12-24T00:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
-    "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
-    "description": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...",
-    "guid": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
-    "date": "Dec 23, 2026 23:40",
-    "published_at": "2026-12-23T23:40:08Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
-    "description": "The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
-    "date": "Dec 23, 2026 22:02",
-    "published_at": "2026-12-23T22:02:48Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Trump Warns Bill Restricting Chip Exports to China Risks 'Large-Scale Trade War'",
-    "link": "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "President Donald Trump has warned that legislation unanimously passed by Congress to tighten export controls on advanced AI chips and chipmaking equipment could \"likely cause a large-scale trade war, and worse,\" reports The Wall Street Journal. \"The chip market is crashing!\" Trump added, as he weighs whether to sign or veto the bill. CNBC reports: China is also weighing new rare earth export restrictions, including an outright ban, in retaliation for new U.S. chip curbs, Reuters reported on Wednesday. \"If the US persists in its unilateral actions, China will resolutely take countermeasures,\" a spokesperson for China's Ministry of Commerce said on Tuesday, according to a Google translation.\n \n\"It's a tough calculus in Beijing because I think there's still a preference for not blowing up the relationship\" with the U.S., Paul Triolo, tech policy lead for Asia and the Americas at DGA Albright Stonebridge, told CNBC on Tuesday. But, he added, \"we're already hearing that there could be some slowdown in the way Chinese exporters are supplying [rare earth] materials to U.S. companies that already have licenses.\" \"China could tighten those licensing requirements and tie those extensions of the licensing to some of these timelines for implementation\" of the parts of the bill, Triolo said. The European Commission said it \"regrets\" the adoption of new U.S. export restrictions, which could force allies to tighten controls on their own companies.\n \nUPDATE: As Trump weighs a decision on the export controls bill, the U.S. and China announced today that they've agreed to extend their trade truce by six months. The agreement, which was set to expire Jan. 10, would be extended through July 10.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 23, 2026 22:00",
-    "published_at": "2026-12-23T22:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Roku's Home Screen Is Now Recommending Fox Streaming Services",
-    "link": "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Roku users are reporting that the streaming platform is promoting Fox-owned services, including free trials for Fox Nation and Fox One, alongside its \"Top Picks for You\" recommendations following Fox's $22 billion acquisition of Roku in November. Cord Cutters News reports: Seeing advertisements on the Roku home screen is nothing new for cord cutters. For years, Roku has used banner ads and sponsored tiles to promote movies, shows, and streaming apps. What is changing now is how aggressively these promotions are being baked directly into the main recommendation rows that viewers rely on to find something to watch.\n \nInstead of sitting off to the side as a standard display ad, these free trial offers for Fox Nation and Fox One are blending right into the top recommended lineup. For people turning on their TVs at the end of the day, the line between helpful viewing suggestions and paid promotional placements is getting harder to spot.\n \n[...] For Roku, leaning further into these kinds of placements is all about the bottom line. While many people still think of Roku as a hardware company that sells streaming players and smart TVs, device sales actually make up less than 10 percent of its business. Over 90 percent of Roku's total revenue comes from selling advertisements and generating subscription revenue.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 23, 2026 21:00",
-    "published_at": "2026-12-23T21:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
   }
 ]
