@@ -1,5 +1,97 @@
 [
   {
+    "title": "Ruby 4.1 Released With Production-Ready ZJIT, Lower Memory Usage",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370682",
+    "description": "Ruby 4.1 makes the ZJIT compiler production-ready, reduces memory usage, improves parallel execution, and expands post-quantum cryptography support.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370682",
+    "date": "Dec 26, 2026 03:10",
+    "published_at": "2026-12-26T03:10:39Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
+    "link": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Axios reports:\n\n\n\nAnthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to the industry leader told Axios. Insiders say the company's high-profile promise to \"pace the frontier\" by delaying model training is largely hollow. That's because Anthropic is continuing advanced AI research that will supercharge its next generation of models. \n\nMonday Anthropic announced its first results for a 14-day waiting period it's testing for\ncapabilities research using new models, calling it \"a small step toward a 'speed limit' on using AI to build more advanced AI\". Axios writes:\n\nThat test is part of a broader push the company announced last month to slow its AI work. That included shifting more than 100 staffers to safety and security teams and delaying a pre-training run for an upcoming model by at least six weeks. CEO Dario Amodei called the move \"very substantial,\" framing it as a difficult trade-off in a close race where rivals are weeks or months apart, and warning that \"no one should trust\" the companies to self-regulate. \n\nBut Anthropic has continued work on AI research and development, a far more important way of advancing the frontier than pre-training a new model, sources told Axios... \n\n\nAnthropic co-founder and chief architect Sam McCandlish said on X that \"models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\" Algorithmic improvements that make existing computing resources more effective can lead to spikes in upcoming model capabilities once pre-training runs are restarted. These jumps in model capabilities could be \"too large for safety systems to handle,\" Sam Marks, scalable oversight lead at Anthropic, wrote in a blog post. He argued for model input controls that could slow the pace of AI development and has asked for government intervention... \n\nAmodei himself has acknowledged that delaying pre-training runs won't solve pacing challenges. \"It could make sense to pause all internal R\u0026D rather than just frontier training, in order to avoid an overhang of compute multipliers,\" Amodei wrote in his latest pacing essay. \n\nThe bottom line: Pausing a portion of AI model development won't meaningfully pace the frontier, according to AI development experts. \n\nAnother Axios scoop this week: \"OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 26, 2026 03:00",
+    "published_at": "2026-12-26T03:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "ESP32-S3 smart glasses from LILYGO gain camera and LoRa connectivity",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370678",
+    "description": "LILYGO’s T-Glass V3 updates the company’s wearable development platform with a 2MP camera, dual microphones, an integrated speaker, and LoRa connectivity. Based on the ESP32-S3 microcontroller, the device retains the 1.1-inch AMOLED display of its predecessor and targets wearable IoT and embedded AI applications. The device is powered by an Espressif ESP32-S3 FN4R2 microcontroller featuring…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370678",
+    "date": "Dec 26, 2026 01:56",
+    "published_at": "2026-12-26T01:56:18Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Sound",
+    "description": "The Linux sound subsystem changes were merged this week for the ongoing v7.5 kernel. As with recent kernel versions, the sound subsystem continues seeing a lot of code churn as a result of 2026's AI/LLM activity...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Sound",
+    "date": "Dec 26, 2026 01:38",
+    "published_at": "2026-12-26T01:38:36Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Former Acorn Bigwig On Taking the BBC Micro to Market",
+    "link": "https://hardware.slashdot.org/story/26/12/23/1744222/former-acorn-bigwig-on-taking-the-bbc-micro-to-market?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Forty-five years after the BBC Micro's debut, former Acorn Computers marketing chief John Caswell spoke with The Register about the challenges of selling home computers to a public that barely understood what they were. Despite launching in December 1981 before it was ready for mass production, the BBC Micro went on to sell more than 1.5 million units and became a fixture in British classrooms, thanks in large part to the BBC's Computer Literacy Project. \"It was fascinating, because nobody really knew what a microcomputer was,\" Caswell recalled. From the article: It was December 1981. The place was the Langham, a smart building in London which at the time was owned by the BBC, but is now an upscale hotel. The event was the unveiling of the BBC Microcomputer, a device put together in record time and one that wouldn't ship in any meaningful quantity until the following year. \"It wasn't production ready at that time,\" recalls Caswell. But \"the BBC needed it to launch. We needed it to launch...\" and so a working unit was presented to the invited press, \"and we got away with it.\"\n \n\"Although things weren't quite ready for a full production run,\" says Caswell, \"I can't imagine any company, other than probably Apple, these days who magically make it happen perfectly every time, where they've got stocks built up, all tested, ready to rock, give a launch date, and then they surprise their customers with happiness by delivering four or five days early. \"This was the absolute opposite of that, because everything was having to be built new.\"\n \n[...] Marketing the technology was very much a learning process for Caswell and others at the time. Caswell paid tribute to the \"colossal achievement\" of the team that wrote the software, got the hardware working, and packaged it into the now-familiar case, and recalls the problem of getting the general public to understand the product: \"It was fascinating, because nobody really knew what a microcomputer was.\" \"It was such a revelation to people to see things happening on a screen ... everything was new. Everything was like 'wow, this is just so incredible.'\" And, in Caswell's words, the BBC connection was \"the big cherry on the cake.\"\n \nSpeaking about Acorn Computers' rival Sinclair Research, Caswell says: \"Had Sinclair got it, then there would have been a Sinclair revolution.\" But Acorn won the day. The system was strong but, \"without that television series, it would have been a very different matter.\" However, the BBC connection only went so far, which is where the marketing kicked in...\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 25, 2026 22:00",
+    "published_at": "2026-12-25T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Distrobox 2.0 is officially released with a complete Go rewrite, better GPU support, and new subcommands. Explore the top features and install tips.",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370677",
+    "description": "Distrobox 2.0 is officially released with a complete Go rewrite, better GPU support, and new subcommands. Explore the top features and install tips.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370677",
+    "date": "Dec 25, 2026 21:32",
+    "published_at": "2026-12-25T21:32:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+    "link": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+    "description": "A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it's been removed for the next major Mesa release...",
+    "guid": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+    "date": "Dec 25, 2026 20:45",
+    "published_at": "2026-12-25T20:45:15Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370681",
+    "description": "Designed for autonomous machines and industrial robotics, Axiomtek’s AIE901 is an embedded Linux system based on the NVIDIA Jetson Thor platform. Hardware highlights include up to 128GB of LPDDR5X memory, 2070 TFLOPS of sparse FP4 AI computing performance, quad 25GbE connectivity through a QSFP28 interface, and optional eight-channel GMSL camera connectivity. The AIE901 is primarily…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370681",
+    "date": "Dec 25, 2026 20:03",
+    "published_at": "2026-12-25T20:03:05Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
+    "link": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
+    "description": "The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection \"ESMTP\" for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place...",
+    "guid": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
+    "date": "Dec 25, 2026 18:35",
+    "published_at": "2026-12-25T18:35:51Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
     "title": "PlayStation Celebrates Physical Games In Deleted Christmas Post Despite Ending PS5 Disc Sales",
     "link": "https://games.slashdot.org/story/26/12/21/173238/playstation-celebrates-physical-games-in-deleted-christmas-post-despite-ending-ps5-disc-sales?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "PlayStation Germany deleted a social media post asking gamers which unforgettable game they remember finding under the Christmas tree after critics pointed out that Sony plans to end PS5 disc production in early 2028, reports Notebookcheck. From the report: The message drew the ire of one of the most vocal opponents of digital games, Does it play?: \"You really must be out of your minds if you're posting stuff like this while planning to destroy that very experience starting in 2028.\"\n \nThe impending death of PS5 discs will challenge holiday shoppers. PlayStation Store sales can't be easily transferred to other PSN accounts. That leaves gift cards as one of the few remaining options. Friends or family members can redeem the code in their wallets and buy any item in the catalog. Nevertheless, the experience lacks the charm of opening a parcel to discover a retail case and Blu-ray inside. Further reading: Xbox's New Disc-to-Digital Program Gives Physical Games a Digital Future\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -57,6 +149,16 @@
     "guid": "https://www.phoronix.com/news/Ruby-4.1-Released",
     "date": "Dec 25, 2026 14:00",
     "published_at": "2026-12-25T14:00:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Happy Holidays 2026",
+    "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "description": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+    "guid": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "date": "Dec 25, 2026 13:45",
+    "published_at": "2026-12-25T13:45:01Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
   },
@@ -164,16 +266,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Happy Holidays 2026",
-    "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
-    "description": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
-    "guid": "https://www.phoronix.com/news/Happy-Holidays-2026",
-    "date": "Dec 25, 2026 05:00",
-    "published_at": "2026-12-25T05:00:01Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
     "title": "Distrobox 2.0 Released Following Rewrite In Go",
     "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
     "description": "It's been a while since having any news to report on Distrobox for this software that makes it easy to \"use any Linux distribution inside your terminal\" but in time for Christmas is the Distrobox 2.0 release. With Distrobox 2.0 is a rewrite of the software in the Go programming language...",
@@ -235,6 +327,26 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
+    "title": "Rust 1.101 Released With Per-Function Optimization Controls",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370635",
+    "description": "Rust 1.101 adds per-function optimization controls, configurable Cargo build profiles, and path trimming for more reproducible builds.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370635",
+    "date": "Dec 25, 2026 00:11",
+    "published_at": "2026-12-25T00:11:32Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux 7.5 Power Supply Code Introduces Liquid Detection",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370627",
+    "description": "It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn't had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370627",
+    "date": "Dec 24, 2026 23:01",
+    "published_at": "2026-12-24T23:01:53Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 \u0026 Older",
     "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
     "description": "There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...",
@@ -276,246 +388,22 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
+    "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370640",
+    "description": "Arch Linux based CachyOS this week rolled out its new Linux 7.4 based kernel that in addition to re-basing against the newest upstream kernel version now has a new AutoFDO profile, added in the MGLRU-FG patches, EEVDF optimizations, and other improvements to their distribution's kernel build. Curious about the performance impact, here is a look at how the CachyOS performance has evolved over the…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370640",
+    "date": "Dec 24, 2026 20:43",
+    "published_at": "2026-12-24T20:43:34Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
     "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
     "description": "As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...",
     "guid": "https://www.phoronix.com/news/Coreboot-26.12-Released",
     "date": "Dec 24, 2026 20:35",
     "published_at": "2026-12-24T20:35:27Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Mixxx 2.6 Open-Source DJ App Released with STEM File and AppImage Support",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370625",
-    "description": "Mixxx 2.6 open-source virtual DJ software for performing live mixes is now available for download as a major update that brings many new features and improvements.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370625",
-    "date": "Dec 24, 2026 19:24",
-    "published_at": "2026-12-24T19:24:05Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "New ARM/ARM64 CRC Optimizations Merged For Linux 7.5",
-    "link": "https://www.phoronix.com/news/Linux-7.5-CRC",
-    "description": "The CRC updates merged for Linux 7.5 bring some new ARM and ARM64 performance optimizations...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-CRC",
-    "date": "Dec 24, 2026 18:41",
-    "published_at": "2026-12-24T18:41:19Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370615",
-    "description": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370615",
-    "date": "Dec 24, 2026 18:19",
-    "published_at": "2026-12-24T18:19:37Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Surprise! Your Work Includes AI-Generated Output You Didn't Ask For",
-    "link": "https://slashdot.org/story/26/12/22/2231212/surprise-your-work-includes-ai-generated-output-you-didnt-ask-for?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An 8-year-old's drawing for a family Christmas card was printed with new details added by AI, reports CNN. New details were drawn in by an integrated AI processing system that, according to VistaPrint's privacy policy, is used \"to assist, support and enhance the quality and efficiency of our Vista Services\" (though it's meant to correct margin or image resolution issues). Though the family received a refund, CNN says \"more and more people are discovering generative AI being used on their behalf, whether they asked for it or not.\" \n\nAnother example? A nonprofit says they'd used design platform Canva to create visuals for an Instagram post, only to find Instagram flagged their post as AI-generated because \"two little doodled figures\" they'd used from Canva's design library were AI-generated.\n\nWhen someone uses generative AI to create or change an image or video, a piece of metadata is appended to the file which can trigger AI detectors on platforms like Instagram and TikTok... [Canva] recently gave customers the ability to turn off generative AI features completely and is \"exploring more ways to help people anticipate if a design may trigger AI flags on social media....\" \n\nIn November, a fantasy romance author who writes under the name R.L. Caulder posted an image on Threads of custom boxes that she'd ordered for sending out copies of her latest book, \"Last Call, Vampire.\" The title of the book and her name were accompanied by smaller lettering featuring the name of the book series, \"Creature Comforts,\" and identifying her as \"USA Today Bestselling Author.\" On the printed boxes, the smaller text had been replaced with an illegible muck of bleary letters mixed with eldritch quasi-letterforms from no known language — the sort of text-like objects that generative AI tends to produce when images include signs or labels. \"It appears it was altered by AI before printing, bypassing my original approval and design,\" Caulder wrote... \n\n[A company executive told CNN they \"inform customers\" about their automated processes.] That information isn't exactly front and center, though. The disclosure about AI use is buried in VistaPrint's Privacy and Cookie Notice page, and it makes no direct reference to \"generative AI\" at all.... \"These things are starting to bleed into products without proactive communication from the companies themselves,\" said Santiago Lyon, a former director of photography at the Associated Press who also held several positions at Adobe. Lyon said that there's a sense that the continued integration of AI is going to start \"muddying the waters\" for people who don't want to use the technology for any number of reasons. \n\nCNN shares this reaction Angelina Katsanis, a photographer who'd received a November email from the New York Times warning its freelancers not to use Adobe's newest software because it had used generative AI \"in ways that may not be apparent.\"\n\nKatsanis, who no longer uses Adobe products for her photojournalism work, said that part of her frustration is that it feels increasingly like AI is being integrated into people's lives whether they like it not. Google's Gemini summaries are now the search giant's default result, and Apple did away with the ability to turn off all of its AI features in the iPhone's most recent software update. \"I know a lot of people that are choosing not to use these tools that can be really harmful for a variety of reasons,\" she said. \"It feels violating when that ability to consent is taken away.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 24, 2026 18:00",
-    "published_at": "2026-12-24T18:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370621",
-    "description": "Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here's what you can win by building something over the holidays.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370621",
-    "date": "Dec 24, 2026 17:05",
-    "published_at": "2026-12-24T17:05:33Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Rust version 1.101.0 released",
-    "link": "https://lwn.net/Articles/1116414/",
-    "description": "\nThe Rust project has announced version 1.101.0 of the language. Notable changes include \n\nnew annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the cargo build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.\n",
-    "guid": "https://lwn.net/Articles/1116414/",
-    "date": "Dec 24, 2026 16:03",
-    "published_at": "2026-12-24T16:03:22Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "CachyOS Quietly Releases Its First Server Edition Images",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370633",
-    "description": "A year after announcing its plans, Arch-based CachyOS releases its first Server Edition images for cloud deployments, virtual machines, and containers.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370633",
-    "date": "Dec 24, 2026 15:55",
-    "published_at": "2026-12-24T15:55:14Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
-    "link": "https://www.phoronix.com/review/cachyos-december-2026",
-    "description": "Arch Linux based CachyOS this week rolled out its new Linux 7.4 based kernel that in addition to re-basing against the newest upstream kernel version now has a new AutoFDO profile, added in the MGLRU-FG patches, EEVDF optimizations, and other improvements to their distribution's kernel build. Curious about the performance impact, here is a look at how the CachyOS performance has evolved over the past month.",
-    "guid": "https://www.phoronix.com/review/cachyos-december-2026",
-    "date": "Dec 24, 2026 15:18",
-    "published_at": "2026-12-24T15:18:15Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370597",
-    "description": "After years of the HDMI Forum rejecting HDMI 2.1 open-source driver implementations, earlier this year was the big surprise of HDMI 2.1 FRL patches for the AMDGPU driver. Now with the recently released Linux 7.4 kernel AMDGPU HDMI 2.1 is on by default. Following the AMDGPU activity this year, other open-source HDMI 2.1 DRM driver activity has been happening as well like renewed Intel work on HDMI…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370597",
-    "date": "Dec 24, 2026 14:40",
-    "published_at": "2026-12-24T14:40:30Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "[$] The beginning of the 7.5 merge window",
-    "link": "https://lwn.net/Articles/1115624/",
-    "description": "In the 7.4 kernel release announcement,\nLinus Torvalds said, with regard to the next development cycle: \"I've\ngot about a hundred pull requests already pending in my mailbox, but I'll\nbe merging them randomly\".  In this case, \"randomly\" appears to mean\nmerging nearly 16,000 commits over the course of about 36 hours.  In\nother words, the 7.5 merge window is off to a running start.  As to be\nexpected, those commits include a huge number of fixes for problems large\nand small, but there are a lot of other changes going in as well.",
-    "guid": "https://lwn.net/Articles/1115624/",
-    "date": "Dec 24, 2026 14:26",
-    "published_at": "2026-12-24T14:26:02Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
-    "link": "https://www.phoronix.com/news/Rust-1.101",
-    "description": "Rust 1.01 arrived this Christmas Eve as the new stable release for this popular system programming language. Exciting with Rust 1.101 is introducing per-function configurable optimizations...",
-    "guid": "https://www.phoronix.com/news/Rust-1.101",
-    "date": "Dec 24, 2026 14:25",
-    "published_at": "2026-12-24T14:25:48Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "GNU coreutils 9.13 released",
-    "link": "https://lwn.net/Articles/1116407/",
-    "description": "Version\n9.13 of GNU coreutils has been released with 450 commits by 25 people since\nthe last release. Notable changes include performance improvements for several\nutilities, addition of a -q (quiet) option for timeout, the\nability to save and restore speeds with stty -g, and more. See the\nannouncement for a full list of changes.\n\n",
-    "guid": "https://lwn.net/Articles/1116407/",
-    "date": "Dec 24, 2026 14:25",
-    "published_at": "2026-12-24T14:25:36Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
-    "link": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
-    "description": "HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD engineers are looking at potentially contributing HIPIFY into upstream LLVM...",
-    "guid": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
-    "date": "Dec 24, 2026 14:11",
-    "published_at": "2026-12-24T14:11:22Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Security updates for Thursday",
-    "link": "https://lwn.net/Articles/1116405/",
-    "description": "Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c, nbdkit, NetworkManager-ssh, perl-Authen-WebAuthn, perl-Clone, perl-CryptX, pgadmin4, realmd, sstp-client, wasmedge, and wildmidi), Mageia (libgsasl, patool, and unshield), Oracle (container-tools:ol8, criu, glibc, grafana, grafana-pcp, grub2, gstreamer1, hplip, httpd:2.4, kernel, libtalloc, net-snmp, NetworkManager, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, nss, oci-delta, php, php8.4, php:7.4, php:8.2, php:8.3, redis, redis:6, samba, shadow-utils, speech-tools, sqlite, sssd, tuned, and valkey), SUSE (cloud-init, ffmpeg-4, gpgme, hawk-apiserver, openssl-certs, perl, perl-Error, perl-File-Path, perl-MIME-Base32, perl-URI, perl-TimeDate, prometheus-ha_cluster_exporter, python-Markdown, python-python-multipart, python312, python39.SUSE_SLE-15-SP3_Update, and xen), and Ubuntu (glibc, kernel, libheif, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-lowlatency, linux-nvidia, linux-nvidia-lowlatency, linux-oracle-6.8, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux, linux-aws-5.4, linux-aws-fips, linux-azure-5.4, linux-bluefield, linux-gcp, linux-gcp-fips, linux-iot, linux-oracle-5.4, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-fips, linux-gkeop, linux-ibm, linux-ibm-5.15, linux-lowlatency-hwe-5.15, linux-nvidia, linux-oracle, linux-oracle-5.15, linux, linux-azure, linux-gcp, linux-gcp-7.0, linux-gke, linux-oem-7.0, linux-oracle-7.0, linux, linux-gcp, linux-oem-7.3, linux-aws, linux-azure, linux-fips, linux-gcp-5.4, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-kvm, linux-oracle, linux-raspi, linux-aws, linux-azure-fde, linux-gke, linux-kvm, linux-lowlatency, linux-aws-5.15, linux-gcp-5.15, linux-hwe-5.15, linux-aws-6.8, linux-aws-fips, linux-fips, linux-ibm, linux-ibm-6.8, linux-oracle, linux-aws-fips, linux-azure, linux-azure-fips, linux-azure-7.0, linux-azure-fde, linux-azure-fde-7.0, linux-ibm, linux-azure-fde-5.15, linux-intel-iot-realtime, linux-realtime, linux-azure-fips, linux-hwe-6.8, linux-lowlatency-hwe-6.8, linux-hwe-7.0, linux-nvidia, linux-nvidia-7.0, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, linux-oracle, linux-vmware, linux-raspi, linux-realtime, linux-realtime-6.8, linux-vmware, linux-xilinx, linux-xilinx-zynqmp, and php7.0, php7.2, php7.4).",
-    "guid": "https://lwn.net/Articles/1116405/",
-    "date": "Dec 24, 2026 14:03",
-    "published_at": "2026-12-24T14:03:54Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "UK Judge Overwhelmed By AI-Generated Complaints Suggests Better Prompting",
-    "link": "https://yro.slashdot.org/story/26/12/23/2128221/uk-judge-overwhelmed-by-ai-generated-complaints-suggests-better-prompting?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Faced with a surge in lengthy, inaccurate AI-generated legal complaints, Judge Barry Clarke, president of the Employment Tribunals in England and Wales, has issued 18 pages (PDF) of guidance on using AI responsibly. Clarke's suggested chatbot instructions include \"avoid Americanisms,\" \"keep your answers short,\" and \"do not invent laws, cases, authorities, quotations, facts or events.\" Ars Technica reports: Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. Applications across Great Britain for \"interim relief,\" which is complex and rarely granted, have increased from 20 a year to \"dozens each week.\" \"Lengthy applications for reconsideration now sometimes arrive within minutes of a published judgment,\" Clarke added, \"suggesting that the judgment has not been properly read and that the application has not been carefully prepared.\"\n \nClarke noted that complaints written by AI often make claims that the claimants themselves \"cannot explain.\" And that's not even mentioning the fact that AIs \"invent authorities. They misstate the law. They describe documents wrongly. They suggest claims which Employment Tribunals cannot hear, or which are otherwise inappropriate.\" [...] For Clarke, the crucial thing isn't whether an AI is used but that it is used well. Research must be done using reliable legal websites, claimants should keep their submissions short, and -- whether or not AI drafts a document -- the claimant must actually understand the words. Responsibility for a submission cannot be outsourced to a chatbot.\n \nChatbots should also explicitly be instructed not to be so sycophantic toward users. \"You should not tell me what you think I want to hear,\" says the suggested standing instruction. \"In particular, do not assume a claim or response is strong or weak based on how I describe it. You must not provide unjustified validation or unnecessary legal jargon.\" [...] Finally, if asked about AI use, humans must be forthcoming; failure to do so can result in sanctions.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 24, 2026 14:00",
-    "published_at": "2026-12-24T14:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
-    "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-    "description": "Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-    "date": "Dec 24, 2026 13:50",
-    "published_at": "2026-12-24T13:50:36Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": " AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations ",
-    "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
-    "description": " Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs. ",
-    "guid": "LyXwd3dK7GVLgCSmrFXWfV",
-    "date": "Dec 24, 2026 13:50",
-    "published_at": "2026-12-24T13:50:00Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/F4CVwAAfSEVdnNoEJ9uqZK-1920-80.jpg",
-    "source": "tomshardware.com",
-    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
-  },
-  {
-    "title": "Giada 1.6.1 Hardcore Loop Machine Released with Faster and More Stable Audio",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370604",
-    "description": "Giada 1.6.1 open-source minimalistic and hardcore music production software has been released today as the first point release in the Giada 1.6 series with small improvements and bug fixes.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370604",
-    "date": "Dec 24, 2026 13:32",
-    "published_at": "2026-12-24T13:32:41Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
-    "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
-    "description": "Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This \"VGSP\" driver proposes a VFIO mediated device host driver that would allow multiple Linux and Windows KVM guests to share a single NVIDIA Turing and later GPU with unmodified guest drivers. Hopes for this kernel driver going upstream were quickly shot down...",
-    "guid": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
-    "date": "Dec 24, 2026 13:03",
-    "published_at": "2026-12-24T13:03:59Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
-    "link": "https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52",
-    "description": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
-    "guid": "6b2b7a26f97c85000198a80c",
-    "date": "Dec 24, 2026 12:08",
-    "published_at": "2026-12-24T12:08:00Z",
-    "image": "https://itsfoss.com/content/images/2026/12/foss-weekly-christmas.webp",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
-    "link": "https://www.phoronix.com/news/Linux-7.5-SPI",
-    "description": "In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-SPI",
-    "date": "Dec 24, 2026 11:12",
-    "published_at": "2026-12-24T11:12:57Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Mold 3.1 High Speed Linker Now Supports macOS \u0026 Windows With Very Fast Results",
-    "link": "https://www.phoronix.com/news/Mold-3.1-Linker",
-    "description": "The Mold 3 high performance linker that was rewritten in the Rust programming language is now supporting linking on Apple macOS and Microsoft Windows. The Mold performance results on Windows and macOS are pretty wild...",
-    "guid": "https://www.phoronix.com/news/Mold-3.1-Linker",
-    "date": "Dec 24, 2026 10:59",
-    "published_at": "2026-12-24T10:59:11Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5 Power Supply Code Introduces Liquid Detection",
-    "link": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
-    "description": "It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn't had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5...",
-    "guid": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
-    "date": "Dec 24, 2026 10:51",
-    "published_at": "2026-12-24T10:51:01Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
   }
