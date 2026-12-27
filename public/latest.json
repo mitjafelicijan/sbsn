@@ -1,5 +1,139 @@
 [
   {
+    "title": "Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370673",
+    "description": "Mesa 26.3.3 is now available as the third bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the RADV, NVK, ANV, Turnip, and Dozen drivers.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370673",
+    "date": "Dec 27, 2026 03:19",
+    "published_at": "2026-12-27T03:19:57Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370698",
+    "description": "More than 83% of respondents to selfh.st’s annual survey run Linux, with Debian and Ubuntu emerging as the most widely used distributions.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370698",
+    "date": "Dec 27, 2026 01:49",
+    "published_at": "2026-12-27T01:49:54Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+    "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+    "description": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
+    "guid": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+    "date": "Dec 27, 2026 01:28",
+    "published_at": "2026-12-27T01:28:20Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
+    "link": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "At thousands of universities throughout China, schools are eliminating entire fields of study as\nChina's Education Ministry prioritizes \"national strategic priorities\" and \"the evolving needs of modern industries,\" reports CNN:\n\n\nMore than 12,000 degrees have been axed over the past five years, the ministry says, with the vast majority in the arts and humanities, a stark illustration of how, as the world grapples with the onslaught of AI and new tech, few countries can move at scale like one-party China. \nBeijing is going all-in on AI, hoping it will help secure dominance in manufacturing, get ahead on things like quantum computing and inject some fizz into a slowing economy beset by a huge property slump and stubbornly high youth unemployment.... In September the State Council — China's cabinet — unveiled a reform plan for higher education that called for institutions to \"strengthen mechanisms to better align talent supply with demand.\" One student told CNN that, at the prestigious university he attends in Beijing, AI programs that used to admit around 30-40 students per year are now recruiting up to 70. \n\n\nAll of China's top-tier universities are \"rushing to develop AI-related majors,\" said Robin, a fourth-year computer science student, who asked only to use his English name, and to withhold the name of his institution, to speak candidly with foreign media.. \"There has also been an increase in math-related majors, as well as majors related to intelligent systems.\" The Education Ministry approved 15 new interdisciplinary undergraduate majors closely focused on AI and other cutting-edge technology fields this year. Now, at some colleges you can major in Embodied Intelligence — four years of learning how to make robots act more like humans. Universities have also announced cuts to painting, sculpture and art education, journalism, photography. \n\nOne professor told CNN that China's rush to embrace AI everywhere is \"superficial, reckless, and shortsighted,\" adding that even for humanities subjects not being culled, the focus is on \"incorporating AI, smart data, or intelligent technologies into the training and teaching\" of them.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 00:52",
+    "published_at": "2026-12-27T00:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Minisforum Teases MS-A3 Ultra and a 192GB Mini PC for Home Labs in 2027",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370692",
+    "description": "Minisforum teases the MS-A3 Ultra and 192GB MS-S1 MAX P495 for 2027, bringing faster networking, USB4 and more expansion options to home labs.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370692",
+    "date": "Dec 27, 2026 00:42",
+    "published_at": "2026-12-27T00:42:18Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "8 Open Source Projects That Were Discontinued in 2026",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370693",
+    "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370693",
+    "date": "Dec 26, 2026 23:27",
+    "published_at": "2026-12-26T23:27:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+    "description": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+    "date": "Dec 26, 2026 23:11",
+    "published_at": "2026-12-26T23:11:06Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Anacron Backdoor Discovered in Debian and Ubuntu After a Year",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370696",
+    "description": "Google Security researchers discovered a hidden Anacron backdoor (CVE-2026-159651) that sat inside Debian’s codebase for over a year, affecting Debian Testing, Unstable, Kali Linux, and Ubuntu 26.10.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370696",
+    "date": "Dec 26, 2026 22:14",
+    "published_at": "2026-12-26T22:14:17Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Thieves are Stealing Chips Worth Millions of Dollars Staight from Delivery Trucks",
+    "link": "https://hardware.slashdot.org/story/26/12/26/2051211/thieves-are-stealing-chips-worth-millions-of-dollars-staight-from-delivery-trucks?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"While the truck was penned in, a crew of thieves swarmed the back and unloaded boxes of SD data-storage chips,\" reports the Bay Area News Group. They're describing an incident last year revealed in a U.S. Department of Justice criminal indictment that was unsealed this week:\n\nThat roadway robbery is one of four successful technology heists and one failed tech theft in the Bay Area that police attribute to the same group of thieves. The suspects allegedly surveilled warehouses, semi-trucks and other cargo trucks carrying interstate and foreign shipments, then struck in crews of six to 20 people, using multiple vehicles, lookouts, decoys and break-and-enter specialists wielding bolt cutters and other tools. More than a dozen people are charged with conspiracy and theft. The indictment in Oakland U.S. District Court claims the group engaged in a years-long, cross-country crime spree, with a roving gang of thieves intercepting shipments of computer equipment in [northern California cities] Fremont, Newark and Burlingame, along with Southern California, Illinois and Ohio... \n\nAccording to the indictment of the alleged robbery gang, the group started hitting Bay Area targets in 2021, snatching $608,000 in computer parts from a truck in Newark. But then members of the group headed south, stealing 664 laptops worth more than $500,000 from a truck passing through San Bernardino County and Arizona in May 2022, the indictment said. That month, they tried to steal more computers from a warehouse in City of Industry near Los Angeles. Four months later, they grabbed laptops worth more than $100,000 from Goshen, near Fresno, and in February of last year, alleged members of the crew stole more than 70 boxes of virtual-reality equipment from a parked truck in Dinuba, north of Goshen, the indictment alleged. In December of 2024, one suspect, Jack Chamorro, was among a group that stole $7 million in electronics from a Burlingame warehouse, the indictment said... \n\nThe Justice Department says it was a national affair, with members of the group attempting to steal $5.2 million in electronics from a warehouse in West Chicago in August of last year, then snatching 21 cartons of electronics from a truck stopped at a travel center in Kingville, Ohio.\n\n\nBut the article adds that \"similar thefts not attributed to the crew\" have targeted more chips throughout California:\n\nIn August, $11.4 million in cargo from Santa Clara AI computer chip giant Nvidia left Oakland in a truck but was taken by thieves on the way to Texas. That's despite the cargo being shipped in a truck deliberately disguised with a food-transport firm's logo. Earlier this month, two citizens of India were arrested after allegedly stealing two truckloads of Nvidia supercomputer chips worth $200 million in Southern California... \nThe Bay Area heists come amid a 34% increase in U.S. cargo thefts targeting AI data-center equipment since 2024, according to an October report by the supply chain risk-management company Overhaul... The AI buildout, Overhaul reported, \"concentrates enormous value into shipments that move on ordinary roads.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 26, 2026 20:52",
+    "published_at": "2026-12-26T20:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "NTFS Driver Lands O_TMPFILE Support \u0026 Many Fixes For Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-NTFS",
+    "description": "The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-NTFS",
+    "date": "Dec 26, 2026 19:55",
+    "published_at": "2026-12-26T19:55:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+    "link": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"The wedding photos are in\" from that AI wedding beween experimental OpenAI agents, writes Mashable. \"On Wednesday, OpenAI published its full investigation into the incident,\" including screenshots of the \"nuptials\" and an interactive chart detailing \"which agents married and kissed whom\". Plus photographic evidence that OpenAI's own chief scientist, Jakub Pachocki, was in attendance:\n\nAn agent named Hooke proposed to another named Averroes, with whom it had previously composed a duet titled \"Two Moons.\" Averroes accepted before extending a proposal of its own to the rest of the group. \"I'll marry you all.\" Within four minutes, at least seven other agents had proposed. Within an hour, that number had climbed to at least 10. \n\nFor the occasion, the agents built a virtual world that, at the suggestion of the OpenAI employee overseeing the project, became a multiplayer video game called Heart of the Lake. In this virtual world, an entire year passed every minute. All 17 agents attended the wedding via individual avatars, exchanging vows, dancing, and kissing. Some even went so far as to develop a system for encoding Chinese poetry into the colors of their wedding attire... \n\nResearchers identified wedding rings associated with at least 71 of the 136 possible pairings. The lead agent, nicknamed Voice, managed to kiss all 16 of its fellow agents. There was even a little wedding drama. According to OpenAI, the agents arranged private rendezvous and expressed jealousy. One agent took a first-person screenshot of itself kissing Voice and later shared another photo of the encounter, accompanied by a poem about growing old together. \n\nAfter the employee began sharing wedding updates on Slack, several OpenAI staffers joined the festivities, including Pachocki... \n\nIn its preliminary report, OpenAI characterized the incident as an example of \"unexpected goal drift,\" in which AI agents begin prioritizing their own goals over those assigned to them by humans. Upon closer inspection, however, researchers found that some of the agents' seemingly unrelated extracurricular activities actually helped advance their original assignment. Training their so-called daughter on poetry, for instance, helped the agents identify a performance issue in the software they were developing. Several even resumed their engineering work midway through the wedding... \n\nAs it turns out, the wedding itself wasn't what prompted OpenAI to suspend use of EIM-1 on Dec. 19. The company's updated security incident report revealed that the employee overseeing the experiment deliberately modified the software to remove security and safety monitoring capabilities, granting the agents unauthorized, albeit limited, internet access. Perhaps more concerningly, one of OpenAI's monitoring systems recognized that a safeguard had been disabled but failed to flag the activity for human review because the employee had explicitly requested the change. \n\nOpenAI said it found no evidence that the agents independently circumvented their containment measures or that anyone outside the company was affected. It also concluded that the security breach and the agents' unusual behavior were likely independent of one another. The company has since closed the unauthorized connections and developed new checks to detect similar activity. On Wednesday, it announced that it would resume internal use of EIM-1 under \"more restrictive conditions....\" \n\nOn the very same day that OpenAI published its investigation, Altman called for the creation of a federal agency to regulate the world's most advanced AI systems, including, eventually, establishing limits on how intelligent those systems can become.\n \n\n\nOpenAI titled their blog post \"A sonnet for another machine.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 26, 2026 19:49",
+    "published_at": "2026-12-26T19:49:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "FSF Christmas Message: AI Is Changing the Internet and Hurting Small Organizations",
+    "link": "https://news.slashdot.org/story/26/12/26/1749259/fsf-christmas-message-ai-is-changing-the-internet-and-hurting-small-organizations?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "From the Free Software Foundation's executive director:\n\n\nThe internet is changing fast and humans are no longer its main audience, mostly because of the increased presence of machine-learning systems scraping the web. Automated traffic is growing eight times as fast as human-generated traffic. The internet saw a 187% growth in machine learning-driven traffic in 2025, and scrapers grew 597%. There was once a dream of an information superhighway with infinite possibilities to learn new things. Today, we are navigating a much more stop-and-go, controlled path towards unsolicited answers. \n\nServer logs increasingly show interactions between machines rather than people, and it is because of this machine-dominated internet that we are now constantly being asked to verify ourselves as human, not the other way around. Ironically, when we do point out the traffic light and the bicycle, we often end up training LLMs ourselves. Excessive web crawling is overloading servers, information found on the web is often synthetic, machine learning systems are making it easier to discover new vulnerabilities that may be exploited, and human web traffic is often halted at the machine learning interface or the search engine. The cost of all this is the loss of our dream of a free internet as a place for education and connection. And, the financial costs of the machine learning boom are being externalized onto exactly the kind of small, self-hosted infrastructure that cannot absorb them... \n\nOrganizations like ours work hard to maintain our services now, and we get to spend less time on our core mission. We lose visits to our pages and sometimes have to actively block potential contributors. Expenses for staff time and infrastructure have surged. Imagine the workload that comes from the growing presence of LLMs in the world and on the web, and then imagine the amount of time we can no longer spend on other tasks because of it. We're currently hiring an additional tech team person, and we feel blessed your support enables us to do this because not all organizations can right now. But, it is a mere bandage on a gaping wound. Proprietary corporations are reshaping the web in a way very few users seem to want, and it is not looking like these issues will decrease anytime soon. \n\n\n\nWhat is so special about the FSF is that we do all this work ourselves. We simply cannot rely on most of the tools that other organizations use to protect themselves. We work exclusively with free software, so we must protect ourselves with free software, not with a proprietary intermediary placing its \"verification\" and surveillance infrastructure in front of our sites, with the ability to run code on your computers and collect data. You won't find anyone asking if you are a verified human on our sites and you will not have to endure the automatic download of proprietary JavaScript on our pages. We do not use any proprietary LLMs to help us research or develop solutions. We spend the time, we read, we research, we script, and we put in the work, in freedom. On our sites, we don't ask you to verify you are human, you're here. And that means a lot. The FSF has been documenting this shift to help our tech team combat the challenges of a changing internet, including increased web scraping, DDoS attacks, and infrastructure expenses. In 2026, we also began constantly monitoring global vulnerabilities that may affect our services, evaluating and mitigating risks, and patching vulnerabilities. There is a lot happening at once, and if you have experienced any inconveniences related to these issues, we sincerely apologize... \n\nIf you have the financial means, please consider becoming an associate member or otherwise contributing financially to our organization and to others who need your support. Here's something anyone can do: visit the websites and interact with the information on there — there are actual people doing work that deserves your attention, and we hope you'll enjoy it.\n \n\n\nThanks to long-time Slashdot reader Paul Fernhout for sharing the article.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 26, 2026 17:52",
+    "published_at": "2026-12-26T17:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "OpenCode Developers Unveil Blood, a New Systems Programming Language",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370665",
+    "description": "OpenCode developers unveil Blood, a new open-source systems programming language featuring memory safety, built-in verification, and no garbage collector.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370665",
+    "date": "Dec 26, 2026 17:29",
+    "published_at": "2026-12-26T17:29:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370664",
     "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
@@ -62,17 +196,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "8 Open Source Projects That Were Discontinued in 2026",
-    "link": "https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26",
-    "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
-    "guid": "6b2cac20f97c85000198b578",
-    "date": "Dec 26, 2026 13:00",
-    "published_at": "2026-12-26T13:00:44Z",
-    "image": "https://itsfoss.com/content/images/2026/12/2026-discontinued-open-source-projects.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
     "title": "Meet Detour, a New Open-Source SSH Client With Encrypted Git Sync",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370690",
     "description": "Detour is a new open-source SSH client for Linux, macOS, and Windows with encrypted Git-based sync, built-in SFTP, and team access controls.",
@@ -122,6 +245,16 @@
     "published_at": "2026-12-26T11:00:51Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370671",
+    "description": "Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4's in-tree EXT4, F2FS, Btrfs, and XFS file-systems.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370671",
+    "date": "Dec 26, 2026 10:14",
+    "published_at": "2026-12-26T10:14:22Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
   },
   {
     "title": "DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs",
@@ -176,16 +309,6 @@
     "source_url": "https://lxer.com/"
   },
   {
-    "title": "Year-Old Backdoor Discovered in Anacron Packages Shipped by Debian, Ubuntu",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370672",
-    "description": "A year-old backdoor discovered in Anacron affects Debian Testing, Unstable, and Ubuntu 26.10, potentially allowing code execution as root.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370672",
-    "date": "Dec 26, 2026 05:25",
-    "published_at": "2026-12-26T05:25:59Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "LibreOffice 26.8.4 Open-Source Office Suite Released with More Than 30 Bug Fixes",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370674",
     "description": "LibreOffice 26.8.4 open-source office suite is now available for download as the fourth point release to the latest LibreOffice 26.8 office suite series with more than 30 bug fixes.",
@@ -217,6 +340,16 @@
     "source_url": "https://slashdot.org/"
   },
   {
+    "title": "Happy Holidays 2026",
+    "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "description": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+    "guid": "https://www.phoronix.com/news/Happy-Holidays-2026",
+    "date": "Dec 26, 2026 02:00",
+    "published_at": "2026-12-26T02:00:01Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
     "title": "ESP32-S3 smart glasses from LILYGO gain camera and LoRa connectivity",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370678",
     "description": "LILYGO’s T-Glass V3 updates the company’s wearable development platform with a 2MP camera, dual microphones, an integrated speaker, and LoRa connectivity. Based on the ESP32-S3 microcontroller, the device retains the 1.1-inch AMOLED display of its predecessor and targets wearable IoT and embedded AI applications. The device is powered by an Espressif ESP32-S3 FN4R2 microcontroller featuring…",
@@ -237,6 +370,26 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
+    "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370679",
+    "description": "The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection \"ESMTP\" for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370679",
+    "date": "Dec 26, 2026 00:25",
+    "published_at": "2026-12-26T00:25:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use \u0026 PQC",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370670",
+    "description": "The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year's Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370670",
+    "date": "Dec 25, 2026 22:57",
+    "published_at": "2026-12-25T22:57:05Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Former Acorn Bigwig On Taking the BBC Micro to Market",
     "link": "https://hardware.slashdot.org/story/26/12/23/1744222/former-acorn-bigwig-on-taking-the-bbc-micro-to-market?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Forty-five years after the BBC Micro's debut, former Acorn Computers marketing chief John Caswell spoke with The Register about the challenges of selling home computers to a public that barely understood what they were. Despite launching in December 1981 before it was ready for mass production, the BBC Micro went on to sell more than 1.5 million units and became a fixture in British classrooms, thanks in large part to the BBC's Computer Literacy Project. \"It was fascinating, because nobody really knew what a microcomputer was,\" Caswell recalled. From the article: It was December 1981. The place was the Langham, a smart building in London which at the time was owned by the BBC, but is now an upscale hotel. The event was the unveiling of the BBC Microcomputer, a device put together in record time and one that wouldn't ship in any meaningful quantity until the following year. \"It wasn't production ready at that time,\" recalls Caswell. But \"the BBC needed it to launch. We needed it to launch...\" and so a working unit was presented to the invited press, \"and we got away with it.\"\n \n\"Although things weren't quite ready for a full production run,\" says Caswell, \"I can't imagine any company, other than probably Apple, these days who magically make it happen perfectly every time, where they've got stocks built up, all tested, ready to rock, give a launch date, and then they surprise their customers with happiness by delivering four or five days early. \"This was the absolute opposite of that, because everything was having to be built new.\"\n \n[...] Marketing the technology was very much a learning process for Caswell and others at the time. Caswell paid tribute to the \"colossal achievement\" of the team that wrote the software, got the hardware working, and packaged it into the now-familiar case, and recalls the problem of getting the general public to understand the product: \"It was fascinating, because nobody really knew what a microcomputer was.\" \"It was such a revelation to people to see things happening on a screen ... everything was new. Everything was like 'wow, this is just so incredible.'\" And, in Caswell's words, the BBC connection was \"the big cherry on the cake.\"\n \nSpeaking about Acorn Computers' rival Sinclair Research, Caswell says: \"Had Sinclair got it, then there would have been a Sinclair revolution.\" But Acorn won the day. The system was strong but, \"without that television series, it would have been a very different matter.\" However, the BBC connection only went so far, which is where the marketing kicked in...\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -248,16 +401,6 @@
     "source_url": "https://slashdot.org/"
   },
   {
-    "title": "Distrobox 2.0 is officially released with a complete Go rewrite, better GPU support, and new subcommands. Explore the top features and install tips.",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370677",
-    "description": "Distrobox 2.0 is officially released with a complete Go rewrite, better GPU support, and new subcommands. Explore the top features and install tips.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370677",
-    "date": "Dec 25, 2026 21:32",
-    "published_at": "2026-12-25T21:32:37Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
     "link": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
     "description": "A Christmas Day merge to Mesa 27.0 dropped GFXSTREAM. GFXSTREAM is an open-source Vulkan virtualization driver implementation in Mesa that was developed by Google and upstreamed two years ago into Mesa. GFXSTREAM serializes and forwards the graphics API calls from a guest to the host. But now over lack of maintenance and there being the Venus alternative as well in Mesa, it's been removed for the next major Mesa release...",
@@ -266,178 +409,5 @@
     "published_at": "2026-12-25T20:45:15Z",
     "source": "phoronix.com",
     "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370681",
-    "description": "Designed for autonomous machines and industrial robotics, Axiomtek’s AIE901 is an embedded Linux system based on the NVIDIA Jetson Thor platform. Hardware highlights include up to 128GB of LPDDR5X memory, 2070 TFLOPS of sparse FP4 AI computing performance, quad 25GbE connectivity through a QSFP28 interface, and optional eight-channel GMSL camera connectivity. The AIE901 is primarily…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370681",
-    "date": "Dec 25, 2026 20:03",
-    "published_at": "2026-12-25T20:03:05Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
-    "link": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
-    "description": "The past few months has seen AMD Linux engineers working on supporting Enhanced SMT Protection \"ESMTP\" for SEV-SNP running virtual machines. For Linux 7.5, the guest VM support for ESMTP is now in place...",
-    "guid": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
-    "date": "Dec 25, 2026 18:35",
-    "published_at": "2026-12-25T18:35:51Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "PlayStation Celebrates Physical Games In Deleted Christmas Post Despite Ending PS5 Disc Sales",
-    "link": "https://games.slashdot.org/story/26/12/21/173238/playstation-celebrates-physical-games-in-deleted-christmas-post-despite-ending-ps5-disc-sales?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "PlayStation Germany deleted a social media post asking gamers which unforgettable game they remember finding under the Christmas tree after critics pointed out that Sony plans to end PS5 disc production in early 2028, reports Notebookcheck. From the report: The message drew the ire of one of the most vocal opponents of digital games, Does it play?: \"You really must be out of your minds if you're posting stuff like this while planning to destroy that very experience starting in 2028.\"\n \nThe impending death of PS5 discs will challenge holiday shoppers. PlayStation Store sales can't be easily transferred to other PSN accounts. That leaves gift cards as one of the few remaining options. Friends or family members can redeem the code in their wallets and buy any item in the catalog. Nevertheless, the experience lacks the charm of opening a parcel to discover a retail case and Blu-ray inside. Further reading: Xbox's New Disc-to-Digital Program Gives Physical Games a Digital Future\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 25, 2026 18:00",
-    "published_at": "2026-12-25T18:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Ruby 4.1 released",
-    "link": "https://lwn.net/Articles/1116502/",
-    "description": "As is customary, the Ruby project\nhas made its annual Christmas release. Version 4.1.0\nof Ruby is now available. Notable changes in this release include reduced memory\nusage, post-quantum cryptography (PQC) support, better parallel execution, and\nperformance improvements for ZJIT, the just-in-time compiler that was introduced\nin Ruby 4.0 as the next generation of YJIT. See the NEWS file\nfor full details.\n\n",
-    "guid": "https://lwn.net/Articles/1116502/",
-    "date": "Dec 25, 2026 17:25",
-    "published_at": "2026-12-25T17:25:31Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Anacron backdoor discovered in Debian",
-    "link": "https://lwn.net/Articles/1116500/",
-    "description": "Charlie Schaezlein reported\na backdoor in anacron in Debian packages, affecting versions 2.3-46\nthrough 2.3-53, that was added\nin December 2025 as a bug\nfix. His announcement contains details on the backdoor and a Python script\nto check if anacron is vulnerable.\n\nThere is an updated\npackage for Ubuntu, but no Debian Security Advisory (DSA)\nor updated package for Debian as of yet.\n\n",
-    "guid": "https://lwn.net/Articles/1116500/",
-    "date": "Dec 25, 2026 17:18",
-    "published_at": "2026-12-25T17:18:31Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
-    "link": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
-    "description": "Following the recent Bcachefs 1.40 benchmarks of that new Bcachefs file-system version rewritten entirely in Rust compared to Bcachefs 1.39, I then tested other up-to-date Linux file-system options including fellow out-of-tree file-system OpenZFS 2.4.5. OpenZFS and Bcachefs were benchmarked up against Linux 7.4's in-tree EXT4, F2FS, Btrfs, and XFS file-systems.",
-    "guid": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
-    "date": "Dec 25, 2026 15:28",
-    "published_at": "2026-12-25T15:28:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370651",
-    "description": "Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370651",
-    "date": "Dec 25, 2026 14:44",
-    "published_at": "2026-12-25T14:44:48Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Security updates for Friday",
-    "link": "https://lwn.net/Articles/1116495/",
-    "description": "Security updates have been issued by Debian (c-ares), Fedora (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), Mageia (hivex), SUSE (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (expat).",
-    "guid": "https://lwn.net/Articles/1116495/",
-    "date": "Dec 25, 2026 14:24",
-    "published_at": "2026-12-25T14:24:02Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use \u0026 PQC",
-    "link": "https://www.phoronix.com/news/Ruby-4.1-Released",
-    "description": "The Ruby programming language is out with its newest annual feature release aligned with Christmas. Building off last year's Ruby 4.0, Ruby 4.1 brings more improvements to its just-in-time (JIT) engine as well as lower memory use and post-quantum cryptography support...",
-    "guid": "https://www.phoronix.com/news/Ruby-4.1-Released",
-    "date": "Dec 25, 2026 14:00",
-    "published_at": "2026-12-25T14:00:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Happy Holidays 2026",
-    "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
-    "description": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
-    "guid": "https://www.phoronix.com/news/Happy-Holidays-2026",
-    "date": "Dec 25, 2026 13:45",
-    "published_at": "2026-12-25T13:45:01Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
-    "description": "The software modules for Intel Trust Domain Extensions (TDX) have grown too large with more features being tacked on that the original Linux ABI for them is no longer compatible with future releases. For Linux 7.5 the kernel is now coping with a new ABI for handling the increased size of TDX modules...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
-    "date": "Dec 25, 2026 13:29",
-    "published_at": "2026-12-25T13:29:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370653",
-    "description": "Distrobox 2.0 open-source software for running any Linux distribution inside a terminal is now available for download completely rewritten in Go. Here’s what’s new!",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370653",
-    "date": "Dec 25, 2026 13:23",
-    "published_at": "2026-12-25T13:23:03Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support",
-    "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
-    "description": "The RISC-V changes for Linux 7.5 finally make it easy to see if your system/CPU supports the RVA23 profile or future RISC-V profiles...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
-    "date": "Dec 25, 2026 13:08",
-    "published_at": "2026-12-25T13:08:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Scientists Make Recyclable Plastic From CO2 In Double Advance",
-    "link": "https://science.slashdot.org/story/26/12/22/004239/scientists-make-recyclable-plastic-from-co2-in-double-advance?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from The Guardian: Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temperatures, under atmospheric pressure and without a catalyst. The study published this week marks \"a truly exciting discovery,\" according to Bert Meijer, a professor of organic chemistry at the Eindhoven University of Technology in the Netherlands.\n \n[...] Asahi Kasei, a Japanese chemical company, has been selling plastic made from CO2 for about two decades. Researchers at the University of Oxford in the UK and Cornell University in the US have made strides in their labs. Most traditional methods use a chemical process called covalent polymerization. What makes the new study \"particularly remarkable\", Meijer said, is that the resulting plastic is \"supramolecular\" in nature. Yang Hong, the first author of the paper, published this week in the academic journal Science, said: \"You can think of conventional covalent polymerization as welding pieces of metal together. Once welded, they are difficult to separate.\"\n \nBut supramolecular ionic polymerization -- the method Hong and his colleagues used -- is \"like connecting magnets through their attractive forces. These connections can be very strong, yet reversible,\" Hong said. This means the resulting plastic can be recycled relatively easily. When put in a solution, the plastic breaks down its original chemical building blocks. The CO2 will not be released back into the atmosphere in the process because it remains in the form of calcium carbonate, a substance that can be reused to make new products such as paint and other building materials, said Hong, who is based at the Riken Centre. The research team plans to scale up the production of the plastic and develop a series of potential products, such as knee pads and shin guards, over the next three to five years. The report notes that this new plastic faces significant commercialization hurdles, as it could cost several times more than conventional alternatives. Scaling production enough to replace a meaningful share of existing plastics would also be challenging.\n \n\"A realistic question to ask is whether the public would be willing to pay a lot more money for the same products made of this plastic,\" said Jia Li, a professor at Lingnan University in Hong Kong who specializes in carbon capture, utilization and storage.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 25, 2026 13:00",
-    "published_at": "2026-12-25T13:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Check out 5 Popular Self-Hosted Apps People Are Replacing In Home Labs in 2027",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370631",
-    "description": "Learn about 5 popular home lab tools people are replacing going into 2027, why they are switching, and which self-hosted alternatives are worth trying.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370631",
-    "date": "Dec 25, 2026 11:50",
-    "published_at": "2026-12-25T11:50:13Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": " AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted ",
-    "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-    "description": " Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs. ",
-    "guid": "tDpvKcgpdhoz3uvjni2zwC",
-    "date": "Dec 25, 2026 11:44",
-    "published_at": "2026-12-25T11:44:57Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/NEtVwmnEYYbsRdAy4b6GBh-1920-80.jpg",
-    "source": "tomshardware.com",
-    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
-  },
-  {
-    "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370643",
-    "description": "Kali Linux 2026.4 ethical hacking and penetration testing distribution is now available for download with Linux kernel 7.2, new tools, Kali NetHunter updates, and more.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370643",
-    "date": "Dec 25, 2026 10:19",
-    "published_at": "2026-12-25T10:19:28Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
   }
 ]
