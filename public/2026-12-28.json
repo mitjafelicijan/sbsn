@@ -1,5 +1,376 @@
 [
   {
+    "title": "Seagate Apologizes For Destroying YouTuber's Rare Cyberpunk SSD",
+    "link": "https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Seagate has apologized and offered to replace YouTuber Avrona's limited-edition Cyberpunk 2077 SSD after destroying it during a failed data recovery attempt. The company had promised to return the drive's custom RGB heatsink regardless of the outcome, but ultimately discarded both components, refused further compensation, and closed the support case. VideoCardz.com reports: Released in 2021, the Cyberpunk 2077 edition of the FireCuda 520 was limited to just 2,077 units. The 1TB PCIe 4.0 SSD featured a custom yellow heatsink with RGB lighting. Avrona originally paid over $300 for the drive, but obtaining another one today would reportedly cost around $1,000.\n \n[...] While Avrona welcomed Seagate's response, he questioned whether customers without a public platform would receive the same treatment. His original story received more than 21,000 upvotes on Reddit and attracted coverage from multiple hardware media outlets.\n \nThe YouTuber has outlined five issues with Seagate's handling of his case that he wants the company to address. According to Avrona, senior staff at Seagate are aware of the situation. Seagate's public statement confirms that a replacement drive is being arranged. However, the statement does not specify whether it will be another Cyberpunk 2077 edition with the original custom heatsink.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 21:00",
+    "published_at": "2026-12-28T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "OpenWrt and RISC-V at the core of Seeed Studio’s industrial smart goggles",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370719",
+    "description": "OpenWrt and a 64-bit RISC-V software environment underpin Seeed Studio’s reGoggles, a wearable platform currently under development for industrial AI applications. Its hardware includes a 12MP camera, three microphones, two speakers, and modular interfaces for additional cameras and sensors. The reGoggles A1011 implements a dual-chip architecture consisting of an Allwinner V881M3-WB2 application…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370719",
+    "date": "Dec 28, 2026 20:19",
+    "published_at": "2026-12-28T20:19:44Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
+    "description": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of \"low-hanging fruit\" that now calls into question the future of the staging area...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Staging",
+    "date": "Dec 28, 2026 20:15",
+    "published_at": "2026-12-28T20:15:06Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "A pause for man-pages maintenance",
+    "link": "https://lwn.net/Articles/1116771/",
+    "description": "Alejandro Colomar, the maintainer of the Linux man pages (among other\nthings), has let it be known\nthat support for this work has dried up.\n\n\n\tI'm sorry, but I cannot sustain this work economically any more,\n\tand will temporarily and indefinitely stop working on both the\n\tLinux man-pages project and the shadow project.\n\n\nHopefully some new support will come along and that important work can\ncontinue.",
+    "guid": "https://lwn.net/Articles/1116771/",
+    "date": "Dec 28, 2026 20:09",
+    "published_at": "2026-12-28T20:09:02Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Slashdot Asks: What Everyday Task Has Been Needlessly Complicated by Technology?",
+    "link": "https://ask.slashdot.org/story/26/12/28/1852215/slashdot-asks-what-everyday-task-has-been-needlessly-complicated-by-technology?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "A viral LinkedIn post seems to have struck a nerve with consumers increasingly frustrated by the number of smartphone apps, online accounts, and personal information required to perform everyday tasks that were once entirely analog. \"I don't want to 'download the app' to pay for parking,\" reads the post, shared by business executive Carl Pendragon. \"I don't want to 'create an account' to see a menu. I don't want to 'provide feedback' on a 30-second interaction. I just want to exist in the physical world without a digital leash.\"\n \n\"I YEARN for the simple, practical, logical days where not everything was a transaction paid with the currency of personal information,\" wrote one LinkedIn user.\n \n\"Surely there are more worthwhile applications for artificial intelligence than making it increasingly complicated to park a car or order lunch,\" added another. \"Progress ought to be measured by how much we improve the human condition, not simply by how much of it we digitize.\"\n \nWhat everyday task has been needlessly complicated by technology? Please take a moment to provide feedback on your experience....\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 20:00",
+    "published_at": "2026-12-28T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Optimize Zram Setup For High RAM Systems (\u003e8GB RAM)",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370720",
+    "description": "Due to recent AI development, memory hardware has become either scarce or expensive. In such a scenario we want to optimize our usage of what we actually have instead of replacing or upgrading. In this guide, we optimize our RAM capacity by upgrading the zram configuration on Fedora Linux systems by tuning it for better…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370720",
+    "date": "Dec 28, 2026 19:12",
+    "published_at": "2026-12-28T19:12:48Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
+    "link": "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Singapore has charged cloud computing firm Megaspeed International with allegedly conspiring to illegally transfer 576 servers containing Nvidia's advanced AI chips to another Singaporean company. The servers were worth $161.8 million. The Associated Press reports: The Singapore case, which has been adjourned to Feb. 22, adds to mounting legal scrutiny of Megaspeed. The company also has been named in a U.S. criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies.\n \nU.S. prosecutors earlier this month accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers. Megaspeed has not been charged in the U.S. case.\n \nMegaspeed was previously led by Alice Huang, a businessperson whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November. U.S. officials have said they believe she was a Chinese intelligence asset. He was reinstated by the company's board less than two weeks later after intervention by U.S. President Donald Trump.\n \nThe Singapore case does not involve violations of U.S. export controls. Singapore police allege Megaspeed conspired with another Singapore company, Aperia International, to illegally transfer 576 servers containing Nvidia chips to Superphi Pte. Ltd. Aperia and its related company, Aperia Cloud Services (II) Pte. Ltd., were charged earlier this year with fraud by false representation concerning false declarations made during the purchase of the servers, the statement said. Superphi, also based in Singapore, was separately charged last month over its alleged illegal acquisition of the servers from Aperia in 2024.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 19:00",
+    "published_at": "2026-12-28T19:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
+    "link": "https://slashdot.org/story/26/12/28/1758224/ai-agents-complicate-the-lives-of-human-customer-support-staff?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Personal AI agents designed to save consumers time by requesting refunds, managing subscriptions, and negotiating bills are creating new headaches for human customer service representatives, Bloomberg reports. While AI agents accounted for less than 1% of 5.7 million customer service interactions analyzed by Cresta, workers say the bots routinely struggle with identity verification, fabricate excuses, and repeatedly initiate chats when unsuccessful. Their persistence could also backfire on companies that deliberately make it difficult to cancel services, forcing them to absorb the cost of dealing with bots that never get frustrated enough to give up. From the report: This persistence is no small thing in the customer service industry, [says James Bednar, vice president of product and innovation at customer experience outsourcing firm TTEC Holdings Inc]. It's hardly a secret that some companies (though not TTEC clients, he insists) engineer friction into the process, making it deliberately difficult to cancel or change plans. And of course, many of them deploy their own frustratingly impenetrable AI systems to weed out customers' questions and complaints before they ever reach a human who can actually help them. But AI agents, Bednar says, \"will happily ride out all the friction.\" Now it's those companies who could wind up absorbing the cost of those time-sucking processes, as they pay human customer service agents to work through issues that never get resolved.\n \nAnother uncanny aspect of the job, call center workers say, is keeping up the act that they're talking to a human, even when it's clear they're not. According to Cresta's data, the vast majority of AI agents don't introduce themselves as such, and some won't cop to it even when asked. Many customer service representatives in large call centers get graded on their etiquette, and the standards are based on how they treat human customers. Straying too far from the carefully crafted guidelines can negatively impact those scores. \"There are times in which I want to be like, \"I know I'm talking to a bot. I know you're not so-and-so,' but you have to remain professional,\" [says Connor Dietrich, a TTEC \"fan support agent\"].\n \nAnd yet, companies are growing increasingly aware that all of those formalities are ultimately time wasted. \"If it reaches a scale where it becomes a significant portion of the volume, there has to be a different treatment,\" [says Mike Lytle, chief commercial officer of the Americas at TP, another global provider of customer support services]. Despite the challenges and peculiarities, there are real upsides to the arrival of AI agents in call centers. For one, they are endlessly, exceedingly polite. \"For a contact center agent that deals with frustrated customers on a regular basis, the AI agent might be a pleasant interlude in their day,\" Bednar says. Dietrich doesn't disagree: \"They always do say thank you.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 18:00",
+    "published_at": "2026-12-28T18:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "9 Events That Defined 2026 for Ubuntu",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370722",
+    "description": "Ubuntu's Year 2026 in highlight: Fiddling with AI, battling DDoS attacks and shaky community flavors.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370722",
+    "date": "Dec 28, 2026 17:54",
+    "published_at": "2026-12-28T17:54:41Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Oracle To End Support For All But One Version of Solaris",
+    "link": "https://developers.slashdot.org/story/26/12/28/1532246/oracle-to-end-support-for-all-but-one-version-of-solaris?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from The Register: Oracle is days away from supporting only one version of its venerable Solaris operating system. [...] sometime next month users of Solaris versions 10 and 11.3 will only be able to access \"sustaining support\" which includes access to existing updates but doesn't include any new software. That will leave Oracle maintaining just Solaris 11.4, for which it continues to pump out SRUs -- albeit at the slower pace of two a quarter, instead of the previous monthly cadence. The 100th Solaris 11.4 SRU should land in the second half of 2027.\n \n[Gartner VP analyst Alessandro Galimberti] thinks some users will stick around. \"Customers looking at migrating off a Solaris estate, shouldn't drink the Kool-Aid of a single SaaS vendor or default blindly to the cloud,\" he said. \"Upfront migration incentives can be tempting, but the recurring cost of keeping apps aligned with the fast lifecycle imposed by most of those platforms can break the long-term business case.\" When Oracle bought Sun Microsystems for $7.4 billion in 2009, Larry Ellison's vision was to sell customers everything from the hardware to the applications running on it. The industry largely went the way of commodity x86 hardware and Linux, but Solaris gave many of its existing customers little reason to jump ship. Its backward compatibility and Solaris Zones virtualization technology meant businesses could keep running custom applications written decades earlier.\n \nIn 2017, Oracle scrapped plans for Solaris 12 and made deep cuts to its Solaris team, opting instead to deliver monthly updates. Extended support for Solaris 10 and 11.3 runs out in January 2027, but those willing to upgrade to Solaris 11.4 have another decade of support ahead of them. The Register notes that Oracle has committed to maintaining it through 2037. Meanwhile, work continues on illumos, the open-source successor to OpenSolaris.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 17:00",
+    "published_at": "2026-12-28T17:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+    "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
+    "description": "Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6 Mac Mini while in this article are our first benchmarks of the Apple M6 on Linux.",
+    "guid": "https://www.phoronix.com/review/apple-m6-macos-linux",
+    "date": "Dec 28, 2026 16:51",
+    "published_at": "2026-12-28T16:51:43Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370727",
+    "description": "Reading about Linux and Kubernetes only takes you so far. iximiuz Labs gives you real machines to break and fix, and you have until December 31 to pay once and keep access. Highly recommended.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370727",
+    "date": "Dec 28, 2026 16:44",
+    "published_at": "2026-12-28T16:44:15Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "[$] File descriptors with strings attached",
+    "link": "https://lwn.net/Articles/1114754/",
+    "description": "A process that possesses a file descriptor can normally read from or write\nto it, depending on how the file was opened.  But holding a file descriptor\nalso enables a wide range of other actions, including reopening it with\ndifferent access modes, ioctl()\ncalls, rebinding sockets, and more.  When file descriptors are passed from\none process to another, the process that creates the descriptor may not\ntrust the recipient with all of those capabilities.  Josef Bacik has put\ntogether a proposed\nmechanism that allows the holder of a file descriptor to attach \"seals\"\nthat restrict the actions that can be performed on that descriptor.",
+    "guid": "https://lwn.net/Articles/1114754/",
+    "date": "Dec 28, 2026 16:15",
+    "published_at": "2026-12-28T16:15:06Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Trump Will Not Sign China AI Chip Bill But Will Let It Become Law",
+    "link": "https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Reuters: US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. \"That's the way it is, but somehow, I'll find a way for America to get through it -- I always do!\" Trump wrote. \"Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.\"\n \nLegislation passed by Congress can become law without a presidential signature if the president neither signs nor vetoes it within 10 days, excluding Sundays, provided Congress remains able to receive a veto. [...] Congress passed the bill last week with no opposition. Amid heightened scrutiny of Chinese access to semiconductors made by AI chip leader Nvidia, it will require companies to track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies. China's foreign ministry on Monday reiterated Beijing's pledge to take \"resolute countermeasures\" should the US legislation be implemented, and said the move would \"severely undermine bilateral relations.\" Trump reportedly warned Republican lawmakers that restricting China's access to AI chips would make a Chinese invasion of Taiwan \"inevitable.\"\n \nIn announcing his decision not to sign the bill, Trump also referred to Taiwan as part of China, contradicting longstanding U.S. policy and prompting a rebuke from Taiwan's foreign ministry. \"Remember, Taiwan, which makes virtually all Chips, Worldwide, is China,\" Trump said. He later asserted that Taiwan \"is considered by everyone to be a part of China, whether you like it or not.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 16:00",
+    "published_at": "2026-12-28T16:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": " Unreleased Nintendo Switch 2 homebrew said to put PC games on the console ",
+    "link": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+    "description": " Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers. ",
+    "guid": "o4d5UfJHzpMgXQZMwLUtb6",
+    "date": "Dec 28, 2026 15:35",
+    "published_at": "2026-12-28T15:35:12Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/7FPZ7Ej5NfEUrbJ6f3w59c-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
+  },
+  {
+    "title": "OpenSSH 10.7 Is Out with Security Fixes, Post-Quantum Cryptography Enhancements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370734",
+    "description": "OpenSSH 10.7 open-source implementation of the SSH protocol is now available for download with important security fixes, post-quantum cryptography enhancements, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370734",
+    "date": "Dec 28, 2026 15:34",
+    "published_at": "2026-12-28T15:34:36Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "OpenSSH 10.7 released",
+    "link": "https://lwn.net/Articles/1116736/",
+    "description": "OpenSSH\n10.7 has been released with \"an unprecedented number of bug\nfixes\".\n\n\n\tThis release also constitutes the OpenSSH project's initial\n\tresponse to the growing uncertainty about classical cryptography,\n\tespecially Finite Field cryptography and Elliptic Curve\n\tcryptography in 256-bit prime fields. Our focus is to facilitate\n\tthe move to post-quantum cryptography as quickly as possible, to\n\tprefer interim classical algorithms with increased security margin\n\tfor cases where this is not immediately practical and to accelerate\n\tdeprecation of classical algorithms, starting with those with the\n\tleast security margin.\n\n\nThe list of changes is long and includes some new cryptographic algorithms,\nalong with lots of fixes and general tightening of security.",
+    "guid": "https://lwn.net/Articles/1116736/",
+    "date": "Dec 28, 2026 15:12",
+    "published_at": "2026-12-28T15:12:20Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "I Made Kitty Terminal Behave Like Guake and Quake",
+    "link": "https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal",
+    "description": "Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely. ",
+    "guid": "6b2c12b7f97c85000198b338",
+    "date": "Dec 28, 2026 14:56",
+    "published_at": "2026-12-28T14:56:00Z",
+    "image": "https://itsfoss.com/content/images/2026/12/kitty-drop-down.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "Security updates for Monday",
+    "link": "https://lwn.net/Articles/1116733/",
+    "description": "Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), Slackware (bind, floppy, lz4, nethack, and stunnel), SUSE (avahi, ca-certificates-mozilla, cosign, distribution, freerdp, glibc, grub2, ImageMagick, json-glib, kernel, kubernetes, kubernetes-old, kubernetes1.23, kubernetes1.24, ldb, samba, sssd, talloc, tevent, libimobiledevice, librelp, libsndfile, libsoup, open-vm-tools, perl-Net-SSLeay, perl-XML-LibXML, psqlODBC, python-tornado, samba, sssd, talloc, tevent, shadow, spamassassin, strongswan, valkey, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (anacron, php8.1, pillow, sudo, and vim).",
+    "guid": "https://lwn.net/Articles/1116733/",
+    "date": "Dec 28, 2026 14:12",
+    "published_at": "2026-12-28T14:12:43Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+    "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+    "description": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...",
+    "guid": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+    "date": "Dec 28, 2026 14:01",
+    "published_at": "2026-12-28T14:01:48Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+    "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+    "description": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+    "date": "Dec 28, 2026 13:24",
+    "published_at": "2026-12-28T13:24:40Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Asahi Linux Gets Linux Booting on Apple M5 Macs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370703",
+    "description": "Asahi Linux reports early Apple M5 boot support, hardware-accelerated virtualization on M3 Macs, and improved MacBook trackpad handling.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370703",
+    "date": "Dec 28, 2026 13:19",
+    "published_at": "2026-12-28T13:19:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+    "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+    "description": "A few days ago I wrote about a Microsoft engineer optimizing the Linux boot process for many-core systems. That yielded some nice speed-ups for the smp_init() time for the kernel function bringing up secondary CPU cores during the system boot process. Another recently merged patch is nearly halving that SMP init time, again thanks to Microsoft...",
+    "guid": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+    "date": "Dec 28, 2026 13:05",
+    "published_at": "2026-12-28T13:05:59Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Cops Used Flock Cameras to Track a Critic, Federal Lawsuit Says",
+    "link": "https://yro.slashdot.org/story/26/12/27/0143209/cops-used-flock-cameras-to-track-a-critic-federal-lawsuit-says?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Criticizing the police is not a reason to be tracked by them,\" warns an attorney for a nonprofit civil rights group. \nSo they're suing a top police official in Dearborn, Michigan who searched a Flock database for three vehicles owned by a retired police officer and his wife. Reason reports:\n\nThose searches, which together took about a minute, would have revealed the locations of the three vehicles during the previous 30 days within an area covered by more than 96,000 Flock cameras. As the reason for the searches, [police commander Timothy] McHale typed \"in.\" — an abbreviation that implied he was conducting a legitimate police investigation. But according to a lawsuit that Douglas and Jaylien Topolski filed this week in the U.S. District Court for the Eastern District of Michigan, \"neither of them was suspected of any crime.\" McHale's actual motive, they allege, was Douglas Topolski's public criticism of the Dearborn Police Department (DPD), which they say also triggered two more ALPR searches for his truck by McHale and Police Chief Issa Shahin later that month. \n\nBy conducting those queries without a warrant, probable cause, or even reasonable suspicion, the lawsuit argues, McHale and Shahin violated the Fourth Amendment's prohibition of unreasonable searches. And because they targeted Topolski based on his constitutionally protected commentary, the complaint says, they simultaneously violated his First Amendment rights to freedom of speech and freedom of association. The plaintiffs, who are represented by the New Civil Liberties Alliance (NCLA), are seeking a permanent injunction barring the DPD from \"searching any ALPR system or database for a particular vehicle without a warrant supported by probable cause\" unless a recognized exception to that requirement applies... Topolski discovered that he and his wife had been objects of police curiosity after he looked up their license plate numbers on Have I Been Flocked?.... \n\nWhatever you make of the lawsuit's allegations, the story it tells resembles many other cases in which police officers have been accused of using ALPR databases for personal reasons, such as stalking critics, possibly unfaithful spouses, ex-girlfriends, and objects of romantic interest. The Institute for Justice has identified more than 300 incidents like those across the country. Such abuses are inevitable given the ease with which cops can access this information, subject only to lax, frequently farcical internal safeguards or statutory limits that are commonly disregarded.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 12:34",
+    "published_at": "2026-12-28T12:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "ArmSoM’s upcoming Sige8 SBC moves to Rockchip’s Armv9.2 architecture",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370718",
+    "description": "ArmSoM has outlined plans for the Sige8, a single-board computer built around Rockchip’s upcoming RK3668 application processor. The proposed 100 × 100mm board is expected to feature an eight-core Arm CPU, an NPU rated at up to 44 TOPS using sparse INT8 operations, up to 32GB of LPDDR5X memory, dual Gigabit Ethernet ports, and two…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370718",
+    "date": "Dec 28, 2026 12:09",
+    "published_at": "2026-12-28T12:09:34Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+    "link": "https://www.phoronix.com/news/AV2-Vulkan",
+    "description": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders...",
+    "guid": "https://www.phoronix.com/news/AV2-Vulkan",
+    "date": "Dec 28, 2026 11:22",
+    "published_at": "2026-12-28T11:22:35Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "LoongArch Sees New BPF JIT Features \u0026 Other Improvements For Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+    "description": "China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+    "date": "Dec 28, 2026 11:09",
+    "published_at": "2026-12-28T11:09:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370710",
+    "description": "One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370710",
+    "date": "Dec 28, 2026 10:58",
+    "published_at": "2026-12-28T10:58:01Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+    "description": "The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+    "date": "Dec 28, 2026 10:56",
+    "published_at": "2026-12-28T10:56:30Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Autoconf Archive Maintainer Is Looking for a Few Good Devs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370717",
+    "description": "With today’s release of autoconf-archive-2026.12.26, Peter Simons asks for co-maintainers to take on some, or even most, of the work.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370717",
+    "date": "Dec 28, 2026 09:42",
+    "published_at": "2026-12-28T09:42:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linuxiac Weekly Wrap-Up: Week 52, 2026 (December 21 – 27)",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370716",
+    "description": "Catch up on the latest Linux news: MX Linux 25.4, Kali 2026.4, DietPi 10.10, Ruby 4.1, Distrobox 2.0, Fish Shell 4.10, CachyOS Server Edition, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370716",
+    "date": "Dec 28, 2026 08:34",
+    "published_at": "2026-12-28T08:34:24Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Meta Ordered to Halt Sales of Its Smart Glasses in the Netherlands",
+    "link": "https://yro.slashdot.org/story/26/12/28/038253/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Reuters reports:\n\nA Dutch court on Thursday ordered U.S. tech giant Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert filming. \n\nThe interim ruling represents one of the world's most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules against Meta and its rivals as they seek to turn the technology into a mass-market product... Smart glasses face a global backlash, including a French probe into covert filming of women, scrutiny in Texas and California and a temporary ban in Pakistan's Punjab province. South Korea has introduced new privacy guidelines, while Norway has proposed restrictions in public spaces. \n\nThe civil case was brought by Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, which said the ruling set an important precedent. \"Private companies like Meta cannot be allowed to introduce a surveillance state by stealth,\" said The Firewall chairman Eric Smit. The Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands or using them to train artificial intelligence models. The company faces penalties of €100,000 ($107,000) per day, capped at €10 million, for non-compliance, starting January 18.\n \n\nMeta said it would appeal. \n\nThanks to long-time Slashdot reader dsnbaka for sharing the news.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 08:34",
+    "published_at": "2026-12-28T08:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids \u0026 Nova Lake",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370705",
+    "description": "All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370705",
+    "date": "Dec 28, 2026 07:19",
+    "published_at": "2026-12-28T07:19:20Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370707",
+    "description": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370707",
+    "date": "Dec 28, 2026 06:05",
+    "published_at": "2026-12-28T06:05:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
+    "link": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. \n\nBut they unknowingly photographed something that's been \"hiding in NASA's photographic archives for nearly six decades,\" reports the New York Post: \"what appears to be a nuclear explosion photographed from space\".\n\nIn another series of photographs, a mysterious bright flash on Earth's surface appears in one image, fades in the next, and virtually disappears in the third. Historical records show that China conducted its eighth nuclear weapons test that same day, detonating a hydrogen bomb with an estimated explosive force equivalent to three million tons of TNT. \nIf confirmed, it could be the only publicly known photograph of an atmospheric nuclear explosion taken from space. Anthropic employee Nitarshan Rajkumar shared the discovery on X Tuesday, saying he had asked the company's AI chatbot, Claude, to locate photographs of nuclear weapons tests taken from space... \n\nAI is increasingly being used to unlock what researchers call \"undiscovered public knowledge\" — existing information whose significance has gone unrecognized. \"Most of what's getting 'discovered' right now wasn't invisible because nobody cared; it was buried in datasets too noisy, fragmented, or massive for any human team to grind through in a lifetime,\" Jimmy Carter, co-founder of San Francisco-based AI startup Daemo AI, told The Post. In chemistry and environmental science, AI is accelerating research into next-generation battery materials and technologies that could remove harmful pollutants from water, according to chemical and environmental engineering professor Mika Sillanpää. \"AI models can synthesize these vast archives in hours — spotting hidden molecular interactions, catalytic pathways, and material properties that human researchers could never cross-reference manually,\" Sillanpää told The Post... \n\n\nDespite those breakthroughs, Carter said, much of the public's attention remains fixated on chatbots, deepfakes, and workplace anxieties rather than how it can expand our collective knowledge. \"The quieter, far more durable story is AI acting as a microscope and a research assistant for human knowledge,\" he said.\n \n\nThanks to long-time Slashdot reader necro81 for sharing the news.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 05:34",
+    "published_at": "2026-12-28T05:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "VideoLAN Releases dav1d 1.6 With Faster AV1 Decoding",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370708",
+    "description": "VideoLAN’s dav1d 1.6 AV1 decoder delivers up to 40% faster decoding on 64 threads and reduces peak memory usage by up to 17% at 1080p.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370708",
+    "date": "Dec 28, 2026 04:57",
+    "published_at": "2026-12-28T04:57:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "My 5 Favorite Home Lab Operating Systems going into 2027",
     "link": "https://lxer.com/module/newswire/ext_link.php?rid=370709",
     "description": "Learn my 5 favorite home lab operating systems going into 2027, including Talos Linux, NixOS, Flatcar, Proxmox VE, and Debian 13.",
@@ -41,6 +412,16 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370711",
+    "description": "While the current GCC AI policy blocks any \"legally significant\" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370711",
+    "date": "Dec 28, 2026 00:12",
+    "published_at": "2026-12-28T00:12:11Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
   },
   {
     "title": "Evidence Against Dark Matter Challenged, as Debate Rages On",
@@ -106,17 +487,6 @@
     "source_url": "https://www.phoronix.com/"
   },
   {
-    "title": "Marvel's 'Avengers: Doomsday' Earns $118M More, But Drops 68% From Last Weekend",
-    "link": "https://entertainment.slashdot.org/story/26/12/27/191217/marvels-avengers-doomsday-earns-118m-more-but-drops-68-from-last-weekend?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Marvel's Avengers: Doomsday earned $118 million more in ticket sales this weekend, reports the New York Times. \"But that was a 68% decline from its debut, the steepest second-weekend drop in the 'Avengers' franchise.\"\n\nThe four previous \"Avengers\" movies had second-weekend declines of 50 to 59 percent, including \"Avengers: Endgame,\" which opened to $357 million in 2019, or roughly $470 million after adjusting for inflation. \"Doomsday\" opened to $365 million last weekend, a series record. (Hollywood uses unadjusted figures for its record keeping.) \nA sharp fall for \"Doomsday\" was inevitable; Marvel's most devoted fans tend to show up immediately. Competition also intensified. Sony's \"Jumanji: Open World\" arrived on Christmas Day and collected an estimated $56 million, enough for second place, according to Rentrak, which compiles box office data. \"The Angry Birds Movie 3,\" \"Werwulf\" and \"Mr. Irrelevant\" also arrived over the holiday weekend, courting families with small children, horror fans and older moviegoers in search of an uplifting drama. \nPoor reviews and mixed word of mouth could also be denting demand for \"Doomsday,\" box office analysts said. The superhero blockbuster received a B grade in opening-night CinemaScore exit polls, a barometer of audience enthusiasm; the four previous \"Avengers\" movies all received an A or A-plus. Ticket sales for \"Doomsday\" are nonetheless staggering, a commercial paradox worthy of Marvel's storytelling multiverse, where vastly different realities coexist. The movie has collected about $637 million in North America since it arrived on Dec. 17 and roughly $1.54 billion worldwide... \n\nFor the weekend in North America, \"Dune: Part Three\" (Warner Bros.) was third, with ticket sales of about $39 million, a decline of 50% from its debut last weekend. \"Part Three\" has now taken in roughly $349 million worldwide.\n\n \n\nDeadline notes that Doomsday's ticket sales now make it the #3 top-grossing movie of 2026, the #5 top earner in the Marvel Cinematic Universe, and the #15 top earner ever for the world's global box office.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 19:03",
-    "published_at": "2026-12-27T19:03:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
     "title": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
     "link": "https://feed.itsfoss.com/link/24361/17577468/yourflix",
     "description": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
@@ -126,272 +496,5 @@
     "image": "https://itsfoss.com/content/images/2026/12/yourflix-home.jpg",
     "source": "itsfoss.com",
     "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
-    "link": "https://www.phoronix.com/news/APITrace-15.0-Released",
-    "description": "One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...",
-    "guid": "https://www.phoronix.com/news/APITrace-15.0-Released",
-    "date": "Dec 27, 2026 13:27",
-    "published_at": "2026-12-27T13:27:10Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Will All New Planets Be Discovered With AI?",
-    "link": "https://science.slashdot.org/story/26/12/27/0529242/will-all-new-planets-be-discovered-with-ai?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"I gave it that prompt — 'Please find Planet Nine'...\" said Nolan Koblischke, a doctoral student in astrophysics at the University of Toronto. CNN reports it made \"one of several recent AI-assisted discoveries of previously unnoticed objects in the solar system and beyond, signaling a new — potentially game-changing — trend in the field... \"\n\nThe AI model, Claude Fable 5.2 from Anthropic, had not found Planet Nine, but in five hours of computation and after writing its own code, it had discovered something else — a new dwarf planet candidate estimated to be one-third the size of Pluto... If confirmed, the new dwarf planet would add to a short list made up of five officially recognized dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris. But the last addition to that list dates back to 2008, because it's difficult to assess and trace these small objects billions of miles away from Earth... [Mike Brown, a professor of planetary astronomy at the California Institute of Technology who manages the list] is known as the \"Pluto killer\" after he and his colleagues' 2005 discovery of Eris challenged planetary definitions, which forced Pluto's demotion from ninth planet to dwarf planet... At last count, Brown's list has 1,517 objects that could possibly be dwarf planets, with sizes ranging from that of Pluto at 2,375 kilometers (1,475 miles) in diameter to around 200 kilometers (124 miles) for the smallest entries. \n\nAI agents could start adding to that list quickly, as discoveries such as Koblischke's — likely the 21st largest among the solar system's candidate dwarf planets — show how these models can wade through large data archives far faster than traditional computer software... \"All new planets will absolutely be found with AI-assisted methods going forward,\" [Brown said]. \"And then we will get to think about what it all means. I am delighted....\" \n\n\n[Mario JuriÄ, the Rubin solar system lead scientist and a professor in the department of astronomy at the University of Washington] is enthusiastic about the accelerated pace of discovery that AI tools seem to be enabling. \"We're in the 'gold rush' era right now,\" he said in an email. \"There are mountains of unexplored data that astronomers never got to, because it was hard to build and scale the software needed to search through it. AI has solved this problem: it's read all the papers on how to build search algorithms, implements them in hours rather than the months, and then runs them over the data and finds things. It's quite fascinating to see it in action....\" \n\n\n\n\nAnother group also used Claude to find two dwarf planet candidates in November. The objects already have received provisional designations from the Minor Planet Center — 2017 HT119 and 2022 TW58 — and while they are estimated to be smaller than 2010 WD81, they still rank at No. 28 and 26, respectively, on Brown's list of the largest dwarf planet candidates by size. The authors of both discoveries are software engineers Joshua Wolk and Luke Farritor, along with AI researcher Will DePue. They used Claude to analyze data from the Rubin telescope. \"I'd describe myself as a citizen scientist,\" Wolk said in an email. \"I've always been obsessed with public data, and astronomy has the richest datasets on the internet, so I figured it was the perfect field for AI discovery.\" \nWolk has since launched Skydex.org, a website for publishing, checking and sharing AI-assisted astronomical discoveries made using publicly available telescope data. \"We're going to uncover so many mysteries of the universe in the coming months,\" he added. \"There is this perfect storm of massive new datasets coming online, and huge upgrades to flagship AI models.\"\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 13:22",
-    "published_at": "2026-12-27T13:22:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
-    "link": "https://www.phoronix.com/news/GCC-LLM-Skills",
-    "description": "While the current GCC AI policy blocks any \"legally significant\" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...",
-    "guid": "https://www.phoronix.com/news/GCC-LLM-Skills",
-    "date": "Dec 27, 2026 13:17",
-    "published_at": "2026-12-27T13:17:55Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "DietPi 10.10 Released With Nine Security Fixes, Five New Software Options",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370662",
-    "description": "DietPi 10.10 patches nine security vulnerabilities, adds five software options, and improves hardware support for Orange Pi and Radxa boards.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370662",
-    "date": "Dec 27, 2026 12:18",
-    "published_at": "2026-12-27T12:18:46Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": " Developer packs entire bootable Linux and Doom into a 4.1MB PNG image ",
-    "link": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
-    "description": " Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html. ",
-    "guid": "t5CsawZEoDeJREprxmtw8c",
-    "date": "Dec 27, 2026 11:40",
-    "published_at": "2026-12-27T11:40:00Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/FHjZRuPcwHhqzbYStjBtUU-1920-80.jpg",
-    "source": "tomshardware.com",
-    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
-  },
-  {
-    "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
-    "description": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
-    "date": "Dec 27, 2026 11:37",
-    "published_at": "2026-12-27T11:37:41Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
-    "link": "https://www.phoronix.com/news/dav1d-1.6-Released",
-    "description": "As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...",
-    "guid": "https://www.phoronix.com/news/dav1d-1.6-Released",
-    "date": "Dec 27, 2026 11:18",
-    "published_at": "2026-12-27T11:18:30Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids \u0026 Nova Lake",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
-    "description": "All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
-    "date": "Dec 27, 2026 11:11",
-    "published_at": "2026-12-27T11:11:27Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
-    "link": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
-    "description": "Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...",
-    "guid": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
-    "date": "Dec 27, 2026 11:00",
-    "published_at": "2026-12-27T11:00:46Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Linux 7.5 Crypto Improvements For Modern Intel \u0026 AMD CPUs",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370694",
-    "description": "The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370694",
-    "date": "Dec 27, 2026 10:41",
-    "published_at": "2026-12-27T10:41:13Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Slackware-Based Salix Linux Gets Its First Release in Over Four Years",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370663",
-    "description": "After more than four years, Slackware-based Salix Linux returns with version 2026.12, featuring Linux kernel 6.18, Xfce 4.20, and GRUB.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370663",
-    "date": "Dec 27, 2026 09:12",
-    "published_at": "2026-12-27T09:12:11Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
-    "link": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "BleepingComputer reports:\n\nGoogle security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches. Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected. The backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25. \nAnacron is a Linux utility that runs scheduled tasks on systems that are not always powered on, allowing missed tasks to run when a computer is turned on again. \n\n SC Media writes that the backdoor \"was concealed within a code commit intended to address a legitimate bug,\" but \"enables an attacker to execute a 4 KB payload with root privileges if they can place a file in the /tmp directory that matches a specific SHA-256 hash.\"\n\nWhile the exact nature of the payload remains unknown, experts believe it functions as a stager for further malicious activity. The flaw affects various systems, including Ubuntu 26.10, and has been assigned a CVSS score of 7.0. Debian maintainers have since reverted the compromised code in version 2.3-53.1. This incident highlights ongoing risks associated with supply chain attacks, drawing comparisons to the XZ Utils backdoor. Although exploitation typically requires local access, the presence of such a vulnerability in a widely used utility underscores the potential danger of surreptitious changes introduced through trusted software development channels. \n\n\nThanks to long-time Slashdot reader AmiMoJo for sharing the news.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 08:52",
-    "published_at": "2026-12-27T08:52:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "I Became a Station Master on Linux, and the Job Includes Sweeping Platforms",
-    "link": "https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon",
-    "description": "In Train Station Tycoon, you don't just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.",
-    "guid": "6b2ce65af97c85000198b783",
-    "date": "Dec 27, 2026 07:46",
-    "published_at": "2026-12-27T07:46:19Z",
-    "image": "https://itsfoss.com/content/images/2026/12/train-station-tycoon-banner.png",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": "You Can Now Try Sinty, a New Wayland Desktop for Linux",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370699",
-    "description": "Sinty Desktop, a new Wayland desktop environment from Vanilla OS founder Mirko Brombin, is now available as a release candidate with 52 built-in apps.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370699",
-    "date": "Dec 27, 2026 06:15",
-    "published_at": "2026-12-27T06:15:09Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
-    "link": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Flock now has contracts with nearly 40% of America's law enforcement agencies, reports the Washington Post. And when a tech blog accused Flock in 2018 of working to \"privatize the surveillance state,\" Flock's CEO told an audience he was so proud he'd had the headline framed. \n\n\"130,000 license-plate readers recording 20 billion scans a month,\" all installed in America \"in less than a decade.\" \n\n\nBut it's also the result of \"a nationwide sales operation that worked with police departments to secure deals without public approval,\" the Post writes:\nWith few rules requiring disclosure, residents and local officials across the country were often unaware of the deals inked by police, even as departments funded the cameras with more than $49 million in state and federal grants, The Post found....Flock avoided the need for public debate in some cities and towns by pricing contracts just below the thresholds that would require review by city leaders... \nExecutives touted studies that they said proved Flock cameras could quickly reduce communities' crime rates, despite researchers' warnings that the claims were unsupported by evidence. In one prominent case, Flock said it could stop 60% of crime within six months based on a neighborhood near Atlanta, where car break-ins and other crimes had decreased after cameras were installed. But a Post review of more than five years of police data from the neighborhood found that the rate of several crimes there actually went up... \n\n[M]any of the company's veteran sales employees said they increasingly felt pressure from their managers to sell more cameras than they believed were necessary, including in small towns with little crime, and described how they thought the company had lost sight of its initial public safety goals in its pursuit of scale and profit.,,, Another former engineer said they remembered an internal communications staffer telling employees who were discussing a case of misuse last year on an internal \"ethics\" Slack channel: \"We do not do accountability. That is on our customers.\" Several former employees said they were similarly rejected when they proposed other ideas to firm up Flock's safety controls... \n\nBut even inside the company, there were minimal rules on how employees could use the system. Flock did not log or supervise the searches of certain technical employees who were given robust access to the system, according to three former engineers. One of the engineers said he sometimes looked up his friend's license plate just for fun. Ivan Brusic, another engineer who worked at Flock from 2022 to 2023, said the company had no measures in place to prevent employees from misusing their access. Though he never abused this access or saw any fellow engineers do so, he said, \"even engineers have exes.\" \n\nThe article describes how Flock worked with a police chief to help craft his presentation to town trustees requesting funding for Flock cameras But it also notes how Flock limited access to its data on crime to selected researchers, and in some cases \"exaggerated, misinterpreted or falsely described findings, sometimes over the researchers' objections.\"\t \n\nBut Flock also worked \"to win new customers through free-trial programs that sometimes offered access to nearby cities' camera feeds,\" the article points out. And sales representatives were aggressive in ot her ways:\n\n\nSales representatives often advised officials in online seminars to look into what they called \"creative funding\" measures, distributing tutorials for how they could cobble together money from seized assets and civil-forfeiture funds. \"Even a department's own inmate commissary fund or alcohol enforcement fees might be repurposed for technology investments,\" one Flock blog post said. Flock salespeople helped local officials apply for federal programs, state grants and other pots of public money, including funds that were meant to be used for school safety or coronavirus relief, public records show... In Massachusetts, one town spent tens of thousands of dollars in state grants meant to mitigate the harmful local impacts of casinos, The Post analysis found. And in Washington state and West Virginia, towns and counties paid for Flock contracts using tens of thousands of dollars from opioid-settlement funds designed to help people recover from the drug crisis.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 04:52",
-    "published_at": "2026-12-27T04:52:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Tokamak Style: A Stunning New Design System Proposed for KDE Plasma",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370695",
-    "description": "KDE developer Niccolò Venerandi has proposed Tokamak style, a brand-new KDE Plasma design system featuring modern materials, dynamic lighting, and refreshed icons.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370695",
-    "date": "Dec 27, 2026 04:48",
-    "published_at": "2026-12-27T04:48:36Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370673",
-    "description": "Mesa 26.3.3 is now available as the third bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the RADV, NVK, ANV, Turnip, and Dozen drivers.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370673",
-    "date": "Dec 27, 2026 03:19",
-    "published_at": "2026-12-27T03:19:57Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370698",
-    "description": "More than 83% of respondents to selfh.st’s annual survey run Linux, with Debian and Ubuntu emerging as the most widely used distributions.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370698",
-    "date": "Dec 27, 2026 01:49",
-    "published_at": "2026-12-27T01:49:54Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
-    "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
-    "description": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
-    "guid": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
-    "date": "Dec 27, 2026 01:28",
-    "published_at": "2026-12-27T01:28:20Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
-    "link": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "At thousands of universities throughout China, schools are eliminating entire fields of study as\nChina's Education Ministry prioritizes \"national strategic priorities\" and \"the evolving needs of modern industries,\" reports CNN:\n\n\nMore than 12,000 degrees have been axed over the past five years, the ministry says, with the vast majority in the arts and humanities, a stark illustration of how, as the world grapples with the onslaught of AI and new tech, few countries can move at scale like one-party China. \nBeijing is going all-in on AI, hoping it will help secure dominance in manufacturing, get ahead on things like quantum computing and inject some fizz into a slowing economy beset by a huge property slump and stubbornly high youth unemployment.... In September the State Council — China's cabinet — unveiled a reform plan for higher education that called for institutions to \"strengthen mechanisms to better align talent supply with demand.\" One student told CNN that, at the prestigious university he attends in Beijing, AI programs that used to admit around 30-40 students per year are now recruiting up to 70. \n\n\nAll of China's top-tier universities are \"rushing to develop AI-related majors,\" said Robin, a fourth-year computer science student, who asked only to use his English name, and to withhold the name of his institution, to speak candidly with foreign media.. \"There has also been an increase in math-related majors, as well as majors related to intelligent systems.\" The Education Ministry approved 15 new interdisciplinary undergraduate majors closely focused on AI and other cutting-edge technology fields this year. Now, at some colleges you can major in Embodied Intelligence — four years of learning how to make robots act more like humans. Universities have also announced cuts to painting, sculpture and art education, journalism, photography. \n\nOne professor told CNN that China's rush to embrace AI everywhere is \"superficial, reckless, and shortsighted,\" adding that even for humanities subjects not being culled, the focus is on \"incorporating AI, smart data, or intelligent technologies into the training and teaching\" of them.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 00:52",
-    "published_at": "2026-12-27T00:52:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Minisforum Teases MS-A3 Ultra and a 192GB Mini PC for Home Labs in 2027",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370692",
-    "description": "Minisforum teases the MS-A3 Ultra and 192GB MS-S1 MAX P495 for 2027, bringing faster networking, USB4 and more expansion options to home labs.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370692",
-    "date": "Dec 27, 2026 00:42",
-    "published_at": "2026-12-27T00:42:18Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "8 Open Source Projects That Were Discontinued in 2026",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370693",
-    "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370693",
-    "date": "Dec 26, 2026 23:27",
-    "published_at": "2026-12-26T23:27:52Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-    "description": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-    "date": "Dec 26, 2026 23:11",
-    "published_at": "2026-12-26T23:11:06Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Anacron Backdoor Discovered in Debian and Ubuntu After a Year",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370696",
-    "description": "Google Security researchers discovered a hidden Anacron backdoor (CVE-2026-159651) that sat inside Debian’s codebase for over a year, affecting Debian Testing, Unstable, Kali Linux, and Ubuntu 26.10.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370696",
-    "date": "Dec 26, 2026 22:14",
-    "published_at": "2026-12-26T22:14:17Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370697",
-    "description": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370697",
-    "date": "Dec 26, 2026 21:06",
-    "published_at": "2026-12-26T21:06:11Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Thieves are Stealing Chips Worth Millions of Dollars Staight from Delivery Trucks",
-    "link": "https://hardware.slashdot.org/story/26/12/26/2051211/thieves-are-stealing-chips-worth-millions-of-dollars-staight-from-delivery-trucks?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"While the truck was penned in, a crew of thieves swarmed the back and unloaded boxes of SD data-storage chips,\" reports the Bay Area News Group. They're describing an incident last year revealed in a U.S. Department of Justice criminal indictment that was unsealed this week:\n\nThat roadway robbery is one of four successful technology heists and one failed tech theft in the Bay Area that police attribute to the same group of thieves. The suspects allegedly surveilled warehouses, semi-trucks and other cargo trucks carrying interstate and foreign shipments, then struck in crews of six to 20 people, using multiple vehicles, lookouts, decoys and break-and-enter specialists wielding bolt cutters and other tools. More than a dozen people are charged with conspiracy and theft. The indictment in Oakland U.S. District Court claims the group engaged in a years-long, cross-country crime spree, with a roving gang of thieves intercepting shipments of computer equipment in [northern California cities] Fremont, Newark and Burlingame, along with Southern California, Illinois and Ohio... \n\nAccording to the indictment of the alleged robbery gang, the group started hitting Bay Area targets in 2021, snatching $608,000 in computer parts from a truck in Newark. But then members of the group headed south, stealing 664 laptops worth more than $500,000 from a truck passing through San Bernardino County and Arizona in May 2022, the indictment said. That month, they tried to steal more computers from a warehouse in City of Industry near Los Angeles. Four months later, they grabbed laptops worth more than $100,000 from Goshen, near Fresno, and in February of last year, alleged members of the crew stole more than 70 boxes of virtual-reality equipment from a parked truck in Dinuba, north of Goshen, the indictment alleged. In December of 2024, one suspect, Jack Chamorro, was among a group that stole $7 million in electronics from a Burlingame warehouse, the indictment said... \n\nThe Justice Department says it was a national affair, with members of the group attempting to steal $5.2 million in electronics from a warehouse in West Chicago in August of last year, then snatching 21 cartons of electronics from a truck stopped at a travel center in Kingville, Ohio.\n\n\nBut the article adds that \"similar thefts not attributed to the crew\" have targeted more chips throughout California:\n\nIn August, $11.4 million in cargo from Santa Clara AI computer chip giant Nvidia left Oakland in a truck but was taken by thieves on the way to Texas. That's despite the cargo being shipped in a truck deliberately disguised with a food-transport firm's logo. Earlier this month, two citizens of India were arrested after allegedly stealing two truckloads of Nvidia supercomputer chips worth $200 million in Southern California... \nThe Bay Area heists come amid a 34% increase in U.S. cargo thefts targeting AI data-center equipment since 2024, according to an October report by the supply chain risk-management company Overhaul... The AI buildout, Overhaul reported, \"concentrates enormous value into shipments that move on ordinary roads.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 26, 2026 20:52",
-    "published_at": "2026-12-26T20:52:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
   }
 ]
