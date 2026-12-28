@@ -1,0 +1,397 @@
+[
+  {
+    "title": "My 5 Favorite Home Lab Operating Systems going into 2027",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370709",
+    "description": "Learn my 5 favorite home lab operating systems going into 2027, including Talos Linux, NixOS, Flatcar, Proxmox VE, and Debian 13.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370709",
+    "date": "Dec 28, 2026 03:46",
+    "published_at": "2026-12-28T03:46:56Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "After 26 Years, Freenet 1.0 Released",
+    "link": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Ian Clarke answered questions from Slashdot's readers in 2000, the year the Freenet project was first announced. And 26 years later, Clarke (aka Sanity — Slashdot reader #1,431) returned to share this announcement:\n\n\n\nOn Christmas Day we released Freenet 1.0, a decentralized replacement for the World Wide Web.\n\n Since Slashdot covered the network's launch in March, developers have built decentralized forums, imageboards, multiplayer games, microblogging, search, and encrypted file sharing. There are now over 180 entries in Atlas, Freenet's decentralized application directory.\n\n Application logic is compiled to WebAssembly and executed by the peer-to-peer network. There's no server to rent, and as more people use an application, more peers host it, so capacity grows with demand.\n\n You can download and run your own node or browse the source code. \n\n\n\n\"Today we're releasing Freenet 1.0,\" read their Christmas Day announcement:\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application's creator, inherent control over its users. \n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet's API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand. \n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas, a discovery directory built on Freenet. \n\nThe network has now been up and running for a year. We've spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions. \n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we'd like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven't discovered yet. I think we're ready for a larger audience, though. In fact, we need one: some things you can't learn about a decentralized network until enough people are using it. If that exposes problems we haven't anticipated, we'll fix them. \n1.0 is a commitment to backwards compatibility for applications. We'll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves. \nTo read more about the design, see the Freenet whitepaper, or check out the Quickstart, Tutorial, and Manual to get started... \n\n\nMerry Christmas! \n\nIan Clarke\nFounder, Freenet\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 02:57",
+    "published_at": "2026-12-28T02:57:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Khan Academy Retiring Social Features, Deleting Over a Decade of Content",
+    "link": "https://news.slashdot.org/story/26/12/28/0147258/khan-academy-retiring-social-features-deleting-over-a-decade-of-content?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Khan Academy is planning to shut its social features down,\" writes long-time Slashdot reader lamber45. It's going \"read-only\" on January 6, with discussions, program galleries, voting and bios removed and posts permanently deleted on February 24. \n\n\"Questions, Tips \u0026 Thanks, and Help Requests will not be getting ported over to the new design,\" the Khan Academy announced earlier this month, writing that even Contests and Hotlist feature are retiring:\n\nDiscussions have been part of Khan Academy from its early years, and have supported countless helpful conversations. It often showcased the best of our community. However, these kinds of peer-to-peer conversations no longer fit with Khan Academy's development direction... \n\nWhy we're doing this... \nKhan Academy supports learners of all ages. For an educational platform focused on producing free, high-quality, educational content, the risks and costs involved in having social networking features don't make sense to continue to incur... \n\nKhan Academy was founded with a focus on independent learners, but has since branched out into supporting classrooms, districts, and families as well. Khan Academy's social features make less sense in the context of this strategic direction... \n\nWhen discussions were originally launched, someone could watch a video, still have questions, and the best place to ask was right underneath it. Today there are many more places to get that answer, including AI tools, and use of content discussions has steadily declined. While there's still a core of engaged users, discussions isn't widely used for content help anymore. \n\nKeeping these features running takes real time and money, for a small share of learners. We'd rather apply those resources to features that have potential for a larger educational impact.\n \n\nTheir announcement calls it \"a hard decision\" to remove features connecdting their community, but \"Our videos, articles, exercises, and programming courses stay free for every learner.\"\n\nAnyone with the link can still open, run and spin off a program, so links in portfolios, resumes, and class projects keep working. What goes away is social browsing: the Hotlist, votes, and other people seeing the list of programs on your profile. You'll still see all of your own programs on your profile... \n\nWe're making significant investments in the practice experience over the coming months. Learners will see a range of new features and improved accessibility, all built around the same content library and course structure they use today. The new practice pages don't include discussions, which is part of why we're making these other changes now.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 01:57",
+    "published_at": "2026-12-28T01:57:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+    "link": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Today Google announced it's adding new guardrails to Gemini as a result of \"extensive discussions with defenders and engagement with the U.S. government,\" reports TechCrunch:\n\n\nGoogle said it's taking steps to prevent its latest Gemini AI models from being used to \"break widely used cryptographic schemes\"... That includes updating the company's generative AI policy to \"make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.\" But the company isn't just changing its policies. Google also said it's updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to \"break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography....\" \n\nFor its part, Google said its new restrictions should only \"affect a limited number of very specific requests.\" For example, Gemini users should still be able \"to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.\" \n\n\"We know how important it is for developers and researchers to have uninterrupted access to Gemini,\" the company said. \"That's why we've taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.\" Google acknowledged that Gemini may offer some \"unnecessary refusals,\" but it said it will be \"continuously refining our safeguards to reduce false positives.\"\n\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 00:57",
+    "published_at": "2026-12-28T00:57:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Evidence Against Dark Matter Challenged, as Debate Rages On",
+    "link": "https://science.slashdot.org/story/26/12/27/2347241/evidence-against-dark-matter-challenged-as-debate-rages-on?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"The strongest evidence against dark matter just evaporated,\" says a new article at Big Think. \n\n\nThe cosmos just doesn't add up... By adding dark matter, all of these puzzles evaporate, and observations fall into line with what's predicted, from the fluctuations in the cosmic microwave background to observations of internal motions of galaxies and everything in between. Most scientists have moved on from asking if dark matter is real to asking the deeper questions about dark matter's nature. \n\nHowever, there are those who remain unconvinced about dark matter's existence, and they devote themselves toward pushing an alternative approach: where the laws of gravity are modified instead. One particular modification, MOND (MOdified Newtonian Dynamics), has been very successful at explaining the internal motions of galaxies, although additional modifications are needed to explain what occurs on larger cosmic scales. Recently, MOND supporters have pointed to the gravitational effects on the extreme outskirts of isolated galaxies as evidence for MOND and against dark matter: a bold assertion that would be profound if it were true. However, a new analysis has just demonstrated a fatal flaw with that work, causing what some have been promoting as the strongest evidence against dark matter to simply evaporate. Here's what the science is all about.\n\n \n\nIn short, \"For the past few years, dark matter contrarians, supporting the alternative MOND hypothesis, have pointed to isolated galaxies having apparently flat rotation curves out to more than 3 million light-years away as an observation that defies dark matter's predictions. Theoretically, isolated galaxies should have their rotation curves fall off at large distances. \n\n\"Does this disfavor dark matter? A new study shows that many of these galaxies aren't isolated at all. When only the correct ones are included, dark matter's predictions hold up.\" \n\n\nLast week the New York Times published a profile of dark matter skeptic, Stacy McGaugh, director of astronomy at Case Western Reserve University, and his belief that \"the triumphs of general relativity are not enough to dismiss the growing predictive power of MOND.\"\n\n\nThis month, he and dozens of colleagues published a 347-page report detailing its successes, failures and ambiguities. His view has come at a cost. Studying MOND is somewhat taboo among physicists; Dr. McGaugh is considered, at best, a well-meaning but misguided scientist and, at worst, \"a crackpot,\" he said. He has been accused of \"cheating\" by painting the existence of dark matter as debatable rather than as settled science.... \nDr. McGaugh has responded with his own cutting remarks about the ignorance of the scientific community. But he empathizes, too. \"The hardest thing I have ever done, really, is to admit that I was wrong to be so sure it had to be dark matter,\" he said. MOND was never meant to become the theme of his career. \n\"I wish it weren't,\" he said. \"Because people hate me.\"\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 23:49",
+    "published_at": "2026-12-27T23:49:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Home Assistant Gets an Official Cross-Platform Installer",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370714",
+    "description": "Home Assistant launches a free, open-source installer for Linux, Windows, and macOS, simplifying setup on Raspberry Pi, mini PCs, and Proxmox.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370714",
+    "date": "Dec 27, 2026 22:23",
+    "published_at": "2026-12-27T22:23:01Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
+    "link": "https://hardware.slashdot.org/story/26/12/27/2115238/tonga-bets-on-new-electricity-source-underwater-volcano-power?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The Pacific Island nation of Tonga is considering an underwater power plant to harness heat from an undersea volcano. IEEE Spectrum reports:\n\nThe proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator [where it will heat pressurized CO2 that spins a turbine, generationg electricity] which travels to shore via an undersea cable... \n\nIn late 2027, [Seattle-based startup Endurance Energy] plans to install a 2-megawatt system 40 to 50 kilometers from Tonga's main island of Tongatapu, in the Tonga Volcanic Arc. If all goes well, the group will install up to six of these systems over the next few years with a total capacity of up to 12 MW — enough to cover around 80% of the peak electricity demand of the 74,000 inhabitants on Tongatapu. But first the company must work through an engineering setback: A September test of Endurance's largest pilot project, a 100-kilowatt system off the coast of Oregon, stopped producing power just seconds after it started due to multiple component failures... a software bug triggered the system's battery to shut down. Then, during a reboot, a small defect in the insulation of one cable let seawater in, shorting two wires. \n\nThe article notes that an undersea power plant \"comes with risks of its own, such as destruction by an undersea volcanic eruption.\" And even some experts doubt undersea power plants can be cost-competitive.\n\n\nStill, other groups have been exploring the idea of offshore geothermal. A 2023 assessment found geothermal potential along the United Kingdom Continental Shelf in the North Sea. And in 2024, the U.K.-based petroleum producer EnQuest found that its Magnus drilling platform in the same region could be reconfigured for geothermal.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 21:36",
+    "published_at": "2026-12-27T21:36:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "9to5Linux Weekly Roundup: December 27th, 2026",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370713",
+    "description": "9to5Linux Weekly Roundup for December 27th 2026, brings news about Linux 7.4, MX Linux 25.4, HandBrake 1.12, PorteuX 3.0, Darktable 5.8, SparkyLinux 8.5, GNU Linux-libre 7.4, Finnix 252, Mixxx 2.6, Kali Linux 2026.4, Mesa 26.3.3, Distrobox 2.0, DietPi 10.10, LibreOffice 26.8.4, qBittorrent 5.3.2, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370713",
+    "date": "Dec 27, 2026 20:56",
+    "published_at": "2026-12-27T20:56:41Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s",
+    "link": "https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"The Windows 3.1 source code has been leaked,\" reports Tom's Hardware, \"and is available for anyone to download and pore over after grabbing it via archive.org.\" \n\nThe 647.2 megabyte file of the 1990s-era operating system is a CD image in a .zip container described as a \"raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.\"\n\nWe also noticed some jokes about the very public sex life of Donald Trump, and a swipe at [Microsoft developer/Valve cofounder] Gabe Newell for being \"sneaky....\" There are remarks about \"Magic sh*t\" in LIBINIT.ASM, and some blurb about being \"as sneaky as gaben\" in a clipboard routine in Write.\nProbably the most unhinged thing found so far is the LUNCH.N test data file for WinHelp. It is 158,000+ characters full of gibberish, jokes, and profanity. It includes rambling sections about Donald Trump sex scandals, suggests there is evidence showing Elvis is alive, and jokes about \"BillG's love child.\" Thus, this source code isn't just of interest to developers and retro enthusiasts; it is a social document, a raw capture of a geek's stream of consciousness encapsulating February 1992. \n\nIf you aren't of a certain age, you may be wondering why Windows 3.1 is on an IBM OS/2 CD image. It is there because Microsoft and IBM were partners at the time, with the latter licensing Windows code to provide that all-important app compatibility within OS/2. However, we don't know much about the source of this archive.org CD which seems to contain a largely unmodified Windows 3.1 source tree from March 1992, preserved in 1997. It clearly wasn't an ordinary OS/2 CD, but likely a developer copy.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 20:36",
+    "published_at": "2026-12-27T20:36:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+    "link": "https://www.phoronix.com/review/intel-jay-linux",
+    "description": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
+    "guid": "https://www.phoronix.com/review/intel-jay-linux",
+    "date": "Dec 27, 2026 20:09",
+    "published_at": "2026-12-27T20:09:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Marvel's 'Avengers: Doomsday' Earns $118M More, But Drops 68% From Last Weekend",
+    "link": "https://entertainment.slashdot.org/story/26/12/27/191217/marvels-avengers-doomsday-earns-118m-more-but-drops-68-from-last-weekend?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Marvel's Avengers: Doomsday earned $118 million more in ticket sales this weekend, reports the New York Times. \"But that was a 68% decline from its debut, the steepest second-weekend drop in the 'Avengers' franchise.\"\n\nThe four previous \"Avengers\" movies had second-weekend declines of 50 to 59 percent, including \"Avengers: Endgame,\" which opened to $357 million in 2019, or roughly $470 million after adjusting for inflation. \"Doomsday\" opened to $365 million last weekend, a series record. (Hollywood uses unadjusted figures for its record keeping.) \nA sharp fall for \"Doomsday\" was inevitable; Marvel's most devoted fans tend to show up immediately. Competition also intensified. Sony's \"Jumanji: Open World\" arrived on Christmas Day and collected an estimated $56 million, enough for second place, according to Rentrak, which compiles box office data. \"The Angry Birds Movie 3,\" \"Werwulf\" and \"Mr. Irrelevant\" also arrived over the holiday weekend, courting families with small children, horror fans and older moviegoers in search of an uplifting drama. \nPoor reviews and mixed word of mouth could also be denting demand for \"Doomsday,\" box office analysts said. The superhero blockbuster received a B grade in opening-night CinemaScore exit polls, a barometer of audience enthusiasm; the four previous \"Avengers\" movies all received an A or A-plus. Ticket sales for \"Doomsday\" are nonetheless staggering, a commercial paradox worthy of Marvel's storytelling multiverse, where vastly different realities coexist. The movie has collected about $637 million in North America since it arrived on Dec. 17 and roughly $1.54 billion worldwide... \n\nFor the weekend in North America, \"Dune: Part Three\" (Warner Bros.) was third, with ticket sales of about $39 million, a decline of 50% from its debut last weekend. \"Part Three\" has now taken in roughly $349 million worldwide.\n\n \n\nDeadline notes that Doomsday's ticket sales now make it the #3 top-grossing movie of 2026, the #5 top earner in the Marvel Cinematic Universe, and the #15 top earner ever for the world's global box office.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 19:03",
+    "published_at": "2026-12-27T19:03:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
+    "link": "https://feed.itsfoss.com/link/24361/17577468/yourflix",
+    "description": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
+    "guid": "6b312530f97c850001997dce",
+    "date": "Dec 27, 2026 17:01",
+    "published_at": "2026-12-27T17:01:12Z",
+    "image": "https://itsfoss.com/content/images/2026/12/yourflix-home.jpg",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+    "link": "https://www.phoronix.com/news/APITrace-15.0-Released",
+    "description": "One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...",
+    "guid": "https://www.phoronix.com/news/APITrace-15.0-Released",
+    "date": "Dec 27, 2026 13:27",
+    "published_at": "2026-12-27T13:27:10Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Will All New Planets Be Discovered With AI?",
+    "link": "https://science.slashdot.org/story/26/12/27/0529242/will-all-new-planets-be-discovered-with-ai?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"I gave it that prompt — 'Please find Planet Nine'...\" said Nolan Koblischke, a doctoral student in astrophysics at the University of Toronto. CNN reports it made \"one of several recent AI-assisted discoveries of previously unnoticed objects in the solar system and beyond, signaling a new — potentially game-changing — trend in the field... \"\n\nThe AI model, Claude Fable 5.2 from Anthropic, had not found Planet Nine, but in five hours of computation and after writing its own code, it had discovered something else — a new dwarf planet candidate estimated to be one-third the size of Pluto... If confirmed, the new dwarf planet would add to a short list made up of five officially recognized dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris. But the last addition to that list dates back to 2008, because it's difficult to assess and trace these small objects billions of miles away from Earth... [Mike Brown, a professor of planetary astronomy at the California Institute of Technology who manages the list] is known as the \"Pluto killer\" after he and his colleagues' 2005 discovery of Eris challenged planetary definitions, which forced Pluto's demotion from ninth planet to dwarf planet... At last count, Brown's list has 1,517 objects that could possibly be dwarf planets, with sizes ranging from that of Pluto at 2,375 kilometers (1,475 miles) in diameter to around 200 kilometers (124 miles) for the smallest entries. \n\nAI agents could start adding to that list quickly, as discoveries such as Koblischke's — likely the 21st largest among the solar system's candidate dwarf planets — show how these models can wade through large data archives far faster than traditional computer software... \"All new planets will absolutely be found with AI-assisted methods going forward,\" [Brown said]. \"And then we will get to think about what it all means. I am delighted....\" \n\n\n[Mario JuriÄ, the Rubin solar system lead scientist and a professor in the department of astronomy at the University of Washington] is enthusiastic about the accelerated pace of discovery that AI tools seem to be enabling. \"We're in the 'gold rush' era right now,\" he said in an email. \"There are mountains of unexplored data that astronomers never got to, because it was hard to build and scale the software needed to search through it. AI has solved this problem: it's read all the papers on how to build search algorithms, implements them in hours rather than the months, and then runs them over the data and finds things. It's quite fascinating to see it in action....\" \n\n\n\n\nAnother group also used Claude to find two dwarf planet candidates in November. The objects already have received provisional designations from the Minor Planet Center — 2017 HT119 and 2022 TW58 — and while they are estimated to be smaller than 2010 WD81, they still rank at No. 28 and 26, respectively, on Brown's list of the largest dwarf planet candidates by size. The authors of both discoveries are software engineers Joshua Wolk and Luke Farritor, along with AI researcher Will DePue. They used Claude to analyze data from the Rubin telescope. \"I'd describe myself as a citizen scientist,\" Wolk said in an email. \"I've always been obsessed with public data, and astronomy has the richest datasets on the internet, so I figured it was the perfect field for AI discovery.\" \nWolk has since launched Skydex.org, a website for publishing, checking and sharing AI-assisted astronomical discoveries made using publicly available telescope data. \"We're going to uncover so many mysteries of the universe in the coming months,\" he added. \"There is this perfect storm of massive new datasets coming online, and huge upgrades to flagship AI models.\"\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 13:22",
+    "published_at": "2026-12-27T13:22:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
+    "link": "https://www.phoronix.com/news/GCC-LLM-Skills",
+    "description": "While the current GCC AI policy blocks any \"legally significant\" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...",
+    "guid": "https://www.phoronix.com/news/GCC-LLM-Skills",
+    "date": "Dec 27, 2026 13:17",
+    "published_at": "2026-12-27T13:17:55Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "DietPi 10.10 Released With Nine Security Fixes, Five New Software Options",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370662",
+    "description": "DietPi 10.10 patches nine security vulnerabilities, adds five software options, and improves hardware support for Orange Pi and Radxa boards.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370662",
+    "date": "Dec 27, 2026 12:18",
+    "published_at": "2026-12-27T12:18:46Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": " Developer packs entire bootable Linux and Doom into a 4.1MB PNG image ",
+    "link": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+    "description": " Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html. ",
+    "guid": "t5CsawZEoDeJREprxmtw8c",
+    "date": "Dec 27, 2026 11:40",
+    "published_at": "2026-12-27T11:40:00Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/FHjZRuPcwHhqzbYStjBtUU-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
+  },
+  {
+    "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+    "description": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+    "date": "Dec 27, 2026 11:37",
+    "published_at": "2026-12-27T11:37:41Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+    "link": "https://www.phoronix.com/news/dav1d-1.6-Released",
+    "description": "As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...",
+    "guid": "https://www.phoronix.com/news/dav1d-1.6-Released",
+    "date": "Dec 27, 2026 11:18",
+    "published_at": "2026-12-27T11:18:30Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids \u0026 Nova Lake",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
+    "description": "All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
+    "date": "Dec 27, 2026 11:11",
+    "published_at": "2026-12-27T11:11:27Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
+    "link": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+    "description": "Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...",
+    "guid": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+    "date": "Dec 27, 2026 11:00",
+    "published_at": "2026-12-27T11:00:46Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Linux 7.5 Crypto Improvements For Modern Intel \u0026 AMD CPUs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370694",
+    "description": "The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370694",
+    "date": "Dec 27, 2026 10:41",
+    "published_at": "2026-12-27T10:41:13Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Slackware-Based Salix Linux Gets Its First Release in Over Four Years",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370663",
+    "description": "After more than four years, Slackware-based Salix Linux returns with version 2026.12, featuring Linux kernel 6.18, Xfce 4.20, and GRUB.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370663",
+    "date": "Dec 27, 2026 09:12",
+    "published_at": "2026-12-27T09:12:11Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
+    "link": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "BleepingComputer reports:\n\nGoogle security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches. Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected. The backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25. \nAnacron is a Linux utility that runs scheduled tasks on systems that are not always powered on, allowing missed tasks to run when a computer is turned on again. \n\n SC Media writes that the backdoor \"was concealed within a code commit intended to address a legitimate bug,\" but \"enables an attacker to execute a 4 KB payload with root privileges if they can place a file in the /tmp directory that matches a specific SHA-256 hash.\"\n\nWhile the exact nature of the payload remains unknown, experts believe it functions as a stager for further malicious activity. The flaw affects various systems, including Ubuntu 26.10, and has been assigned a CVSS score of 7.0. Debian maintainers have since reverted the compromised code in version 2.3-53.1. This incident highlights ongoing risks associated with supply chain attacks, drawing comparisons to the XZ Utils backdoor. Although exploitation typically requires local access, the presence of such a vulnerability in a widely used utility underscores the potential danger of surreptitious changes introduced through trusted software development channels. \n\n\nThanks to long-time Slashdot reader AmiMoJo for sharing the news.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 08:52",
+    "published_at": "2026-12-27T08:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "I Became a Station Master on Linux, and the Job Includes Sweeping Platforms",
+    "link": "https://feed.itsfoss.com/link/24361/17577347/train-station-tycoon",
+    "description": "In Train Station Tycoon, you don't just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.",
+    "guid": "6b2ce65af97c85000198b783",
+    "date": "Dec 27, 2026 07:46",
+    "published_at": "2026-12-27T07:46:19Z",
+    "image": "https://itsfoss.com/content/images/2026/12/train-station-tycoon-banner.png",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": "You Can Now Try Sinty, a New Wayland Desktop for Linux",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370699",
+    "description": "Sinty Desktop, a new Wayland desktop environment from Vanilla OS founder Mirko Brombin, is now available as a release candidate with 52 built-in apps.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370699",
+    "date": "Dec 27, 2026 06:15",
+    "published_at": "2026-12-27T06:15:09Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
+    "link": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Flock now has contracts with nearly 40% of America's law enforcement agencies, reports the Washington Post. And when a tech blog accused Flock in 2018 of working to \"privatize the surveillance state,\" Flock's CEO told an audience he was so proud he'd had the headline framed. \n\n\"130,000 license-plate readers recording 20 billion scans a month,\" all installed in America \"in less than a decade.\" \n\n\nBut it's also the result of \"a nationwide sales operation that worked with police departments to secure deals without public approval,\" the Post writes:\nWith few rules requiring disclosure, residents and local officials across the country were often unaware of the deals inked by police, even as departments funded the cameras with more than $49 million in state and federal grants, The Post found....Flock avoided the need for public debate in some cities and towns by pricing contracts just below the thresholds that would require review by city leaders... \nExecutives touted studies that they said proved Flock cameras could quickly reduce communities' crime rates, despite researchers' warnings that the claims were unsupported by evidence. In one prominent case, Flock said it could stop 60% of crime within six months based on a neighborhood near Atlanta, where car break-ins and other crimes had decreased after cameras were installed. But a Post review of more than five years of police data from the neighborhood found that the rate of several crimes there actually went up... \n\n[M]any of the company's veteran sales employees said they increasingly felt pressure from their managers to sell more cameras than they believed were necessary, including in small towns with little crime, and described how they thought the company had lost sight of its initial public safety goals in its pursuit of scale and profit.,,, Another former engineer said they remembered an internal communications staffer telling employees who were discussing a case of misuse last year on an internal \"ethics\" Slack channel: \"We do not do accountability. That is on our customers.\" Several former employees said they were similarly rejected when they proposed other ideas to firm up Flock's safety controls... \n\nBut even inside the company, there were minimal rules on how employees could use the system. Flock did not log or supervise the searches of certain technical employees who were given robust access to the system, according to three former engineers. One of the engineers said he sometimes looked up his friend's license plate just for fun. Ivan Brusic, another engineer who worked at Flock from 2022 to 2023, said the company had no measures in place to prevent employees from misusing their access. Though he never abused this access or saw any fellow engineers do so, he said, \"even engineers have exes.\" \n\nThe article describes how Flock worked with a police chief to help craft his presentation to town trustees requesting funding for Flock cameras But it also notes how Flock limited access to its data on crime to selected researchers, and in some cases \"exaggerated, misinterpreted or falsely described findings, sometimes over the researchers' objections.\"\t \n\nBut Flock also worked \"to win new customers through free-trial programs that sometimes offered access to nearby cities' camera feeds,\" the article points out. And sales representatives were aggressive in ot her ways:\n\n\nSales representatives often advised officials in online seminars to look into what they called \"creative funding\" measures, distributing tutorials for how they could cobble together money from seized assets and civil-forfeiture funds. \"Even a department's own inmate commissary fund or alcohol enforcement fees might be repurposed for technology investments,\" one Flock blog post said. Flock salespeople helped local officials apply for federal programs, state grants and other pots of public money, including funds that were meant to be used for school safety or coronavirus relief, public records show... In Massachusetts, one town spent tens of thousands of dollars in state grants meant to mitigate the harmful local impacts of casinos, The Post analysis found. And in Washington state and West Virginia, towns and counties paid for Flock contracts using tens of thousands of dollars from opioid-settlement funds designed to help people recover from the drug crisis.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 04:52",
+    "published_at": "2026-12-27T04:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Tokamak Style: A Stunning New Design System Proposed for KDE Plasma",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370695",
+    "description": "KDE developer Niccolò Venerandi has proposed Tokamak style, a brand-new KDE Plasma design system featuring modern materials, dynamic lighting, and refreshed icons.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370695",
+    "date": "Dec 27, 2026 04:48",
+    "published_at": "2026-12-27T04:48:36Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Mesa 26.3.3 Open-Source Graphics Stack Released with RADV, NVK, and ANV Fixes",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370673",
+    "description": "Mesa 26.3.3 is now available as the third bugfix update to the latest Mesa 26.3 stable series, bringing various improvements to the RADV, NVK, ANV, Turnip, and Dozen drivers.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370673",
+    "date": "Dec 27, 2026 03:19",
+    "published_at": "2026-12-27T03:19:57Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370698",
+    "description": "More than 83% of respondents to selfh.st’s annual survey run Linux, with Debian and Ubuntu emerging as the most widely used distributions.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370698",
+    "date": "Dec 27, 2026 01:49",
+    "published_at": "2026-12-27T01:49:54Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+    "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+    "description": "Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...",
+    "guid": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+    "date": "Dec 27, 2026 01:28",
+    "published_at": "2026-12-27T01:28:20Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
+    "link": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "At thousands of universities throughout China, schools are eliminating entire fields of study as\nChina's Education Ministry prioritizes \"national strategic priorities\" and \"the evolving needs of modern industries,\" reports CNN:\n\n\nMore than 12,000 degrees have been axed over the past five years, the ministry says, with the vast majority in the arts and humanities, a stark illustration of how, as the world grapples with the onslaught of AI and new tech, few countries can move at scale like one-party China. \nBeijing is going all-in on AI, hoping it will help secure dominance in manufacturing, get ahead on things like quantum computing and inject some fizz into a slowing economy beset by a huge property slump and stubbornly high youth unemployment.... In September the State Council — China's cabinet — unveiled a reform plan for higher education that called for institutions to \"strengthen mechanisms to better align talent supply with demand.\" One student told CNN that, at the prestigious university he attends in Beijing, AI programs that used to admit around 30-40 students per year are now recruiting up to 70. \n\n\nAll of China's top-tier universities are \"rushing to develop AI-related majors,\" said Robin, a fourth-year computer science student, who asked only to use his English name, and to withhold the name of his institution, to speak candidly with foreign media.. \"There has also been an increase in math-related majors, as well as majors related to intelligent systems.\" The Education Ministry approved 15 new interdisciplinary undergraduate majors closely focused on AI and other cutting-edge technology fields this year. Now, at some colleges you can major in Embodied Intelligence — four years of learning how to make robots act more like humans. Universities have also announced cuts to painting, sculpture and art education, journalism, photography. \n\nOne professor told CNN that China's rush to embrace AI everywhere is \"superficial, reckless, and shortsighted,\" adding that even for humanities subjects not being culled, the focus is on \"incorporating AI, smart data, or intelligent technologies into the training and teaching\" of them.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 27, 2026 00:52",
+    "published_at": "2026-12-27T00:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Minisforum Teases MS-A3 Ultra and a 192GB Mini PC for Home Labs in 2027",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370692",
+    "description": "Minisforum teases the MS-A3 Ultra and 192GB MS-S1 MAX P495 for 2027, bringing faster networking, USB4 and more expansion options to home labs.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370692",
+    "date": "Dec 27, 2026 00:42",
+    "published_at": "2026-12-27T00:42:18Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "8 Open Source Projects That Were Discontinued in 2026",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370693",
+    "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370693",
+    "date": "Dec 26, 2026 23:27",
+    "published_at": "2026-12-26T23:27:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+    "description": "Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+    "date": "Dec 26, 2026 23:11",
+    "published_at": "2026-12-26T23:11:06Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Anacron Backdoor Discovered in Debian and Ubuntu After a Year",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370696",
+    "description": "Google Security researchers discovered a hidden Anacron backdoor (CVE-2026-159651) that sat inside Debian’s codebase for over a year, affecting Debian Testing, Unstable, Kali Linux, and Ubuntu 26.10.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370696",
+    "date": "Dec 26, 2026 22:14",
+    "published_at": "2026-12-26T22:14:17Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370697",
+    "description": "One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370697",
+    "date": "Dec 26, 2026 21:06",
+    "published_at": "2026-12-26T21:06:11Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Thieves are Stealing Chips Worth Millions of Dollars Staight from Delivery Trucks",
+    "link": "https://hardware.slashdot.org/story/26/12/26/2051211/thieves-are-stealing-chips-worth-millions-of-dollars-staight-from-delivery-trucks?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"While the truck was penned in, a crew of thieves swarmed the back and unloaded boxes of SD data-storage chips,\" reports the Bay Area News Group. They're describing an incident last year revealed in a U.S. Department of Justice criminal indictment that was unsealed this week:\n\nThat roadway robbery is one of four successful technology heists and one failed tech theft in the Bay Area that police attribute to the same group of thieves. The suspects allegedly surveilled warehouses, semi-trucks and other cargo trucks carrying interstate and foreign shipments, then struck in crews of six to 20 people, using multiple vehicles, lookouts, decoys and break-and-enter specialists wielding bolt cutters and other tools. More than a dozen people are charged with conspiracy and theft. The indictment in Oakland U.S. District Court claims the group engaged in a years-long, cross-country crime spree, with a roving gang of thieves intercepting shipments of computer equipment in [northern California cities] Fremont, Newark and Burlingame, along with Southern California, Illinois and Ohio... \n\nAccording to the indictment of the alleged robbery gang, the group started hitting Bay Area targets in 2021, snatching $608,000 in computer parts from a truck in Newark. But then members of the group headed south, stealing 664 laptops worth more than $500,000 from a truck passing through San Bernardino County and Arizona in May 2022, the indictment said. That month, they tried to steal more computers from a warehouse in City of Industry near Los Angeles. Four months later, they grabbed laptops worth more than $100,000 from Goshen, near Fresno, and in February of last year, alleged members of the crew stole more than 70 boxes of virtual-reality equipment from a parked truck in Dinuba, north of Goshen, the indictment alleged. In December of 2024, one suspect, Jack Chamorro, was among a group that stole $7 million in electronics from a Burlingame warehouse, the indictment said... \n\nThe Justice Department says it was a national affair, with members of the group attempting to steal $5.2 million in electronics from a warehouse in West Chicago in August of last year, then snatching 21 cartons of electronics from a truck stopped at a travel center in Kingville, Ohio.\n\n\nBut the article adds that \"similar thefts not attributed to the crew\" have targeted more chips throughout California:\n\nIn August, $11.4 million in cargo from Santa Clara AI computer chip giant Nvidia left Oakland in a truck but was taken by thieves on the way to Texas. That's despite the cargo being shipped in a truck deliberately disguised with a food-transport firm's logo. Earlier this month, two citizens of India were arrested after allegedly stealing two truckloads of Nvidia supercomputer chips worth $200 million in Southern California... \nThe Bay Area heists come amid a 34% increase in U.S. cargo thefts targeting AI data-center equipment since 2024, according to an October report by the supply chain risk-management company Overhaul... The AI buildout, Overhaul reported, \"concentrates enormous value into shipments that move on ordinary roads.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 26, 2026 20:52",
+    "published_at": "2026-12-26T20:52:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  }
+]
