@@ -1,0 +1,500 @@
+[
+  {
+    "title": "Rsync 3.5.3 Released With Security Fixes, SHA-3 Checksum Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370741",
+    "description": "Rsync 3.5.3 fixes two daemon security vulnerabilities, addresses multiple data loss bugs, and adds SHA-256 and SHA-3 transfer checksums.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370741",
+    "date": "Dec 29, 2026 04:51",
+    "published_at": "2026-12-29T04:51:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident",
+    "link": "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Ars Technica: Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly branded \"503 Service Unavailable\" message from the site's Fastly content delivery network saying \"Backend is unhealthy.\" (This is the CDN telling visitors that its connectivity health check to Springer-Nature's origin server or servers is failing, which is what would happen if the origin is offline.)\n \nA statement on the company's LinkedIn page is slightly more forthcoming. \"Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident,\" it reads. \"The team has proactively suspended some systems for security reasons while they investigate.\" By \"some systems,\" they apparently mean anything involving serving web pages. The suspension has not only taken down the journal content, but also the systems that researchers use to submit papers and handle their peer review, which will presumably create a considerable hiccup in the publishing pipeline. (The site that provides the press with embargoed early access to publications is also down.) There's no word on when service might be restored. An automated response from Nature's press office indicated staff wouldn't return until January 4.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 03:30",
+    "published_at": "2026-12-29T03:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Classic Linux app CoverGloobus is back as a GNOME extension",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370742",
+    "description": "Remember CoverGloobus, the themeable music widget that put album art, player controls and track info on your Linux desktop back in the early 2010s? Well, it’s back – kinda. Platter revives CoverGloobus as a GNOME Shell extension, complete with 82 classic themes bundled inside (including a couple that I made back in 2009 – not that I was asked if it was okay to redistribute them, tsk). The…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370742",
+    "date": "Dec 29, 2026 03:17",
+    "published_at": "2026-12-29T03:17:14Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+    "link": "https://www.phoronix.com/news/Linux-7.5-USB",
+    "description": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-USB",
+    "date": "Dec 29, 2026 01:47",
+    "published_at": "2026-12-29T01:47:58Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+    "link": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Anthropic's Addy Osmani, who works on Claude Code, has confirmed that the company quietly shipped a device inspection module called \"Umber Finch\" to some Claude Desktop users to help \"catch account farms and people who resell access to Claude.\" Osmani said the module doesn't read users' Claude conversations and has since been disabled, adding that the company would disclose more about how it works if it moves beyond the testing phase. Neowin reports: In an analysis of Umber Finch conducted by X user WildVariable01, the module performed 153 system queries and generated a report containing 136 fields. It collects tons of information about your system, including location and language settings, unique device identifiers, computer hardware information, network and proxy information, user activity, Windows system and security status, virtual machine and cloud server environments, client and runtime environment, and Claude Code CLI information.\n \nThe Umber Finch module was uncovered using LiteLoaderCC, a tool created by a Chinese user (likely WildVariable01) who faced multiple account bans by Anthropic. The tool allows users to run plugins like Anti-Check, which detects things like Umber Finch and tells you what is being sent off to Anthropic.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 00:00",
+    "published_at": "2026-12-29T00:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
+    "link": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, allowing users to describe an app in ChatGPT, test it, and request changes without ever touching a Mac. 9to5Mac reports: \"Add backflips to my iOS game\" is the prompt in OpenAI's demo. Codex edits Tricks.swift and adds a Flip button to a snowboarding game called Powderline. The player takes over, steers the snowboarder up a ramp, and taps Flip in midair. That's good for 500 points. If the button is a stretch for your thumb, you can ask Codex to move it and try the jump again.\n \nAccording to OpenAI's support document, the preview runs in a browser and supports a subset of Apple's SwiftUI. Opening the private link in your chat won't install the app on your iPhone. You'll still need a Mac running Xcode to build, sign, and install the native app. Apple added Codex to Xcode back in February.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 23:00",
+    "published_at": "2026-12-28T23:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370737",
+    "description": "Salix 2026.12 distribution is now available for download as a major release that comes with Xfce 4.20, Linux kernel 6.18 LTS, GRUB bootloader, and a more streamlined installation.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370737",
+    "date": "Dec 28, 2026 22:38",
+    "published_at": "2026-12-28T22:38:56Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives",
+    "link": "https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Windows Central: Microsoft CEO Satya Nadella has published an article that questions whether the ongoing AI revolution is actually improving the lives of every day people. Using an elaborate Renaissance analogy, Nadella admits he's not sure that the ongoing advancements in AI technology is going to leave people better off. \"I've been reading Ada Palmer's Inventing the Renaissance: The Myth of a Golden Age,\" Nadella opens with. \"It has me reflecting on how the age of AI will be remembered and, more importantly, how it is being lived.\"\n \nHe continues: \"I'll admit now that my own account of this AI moment changes by the day. While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether any of this will actually leave people better off.\" AI is becoming more capable with every passing day, but Nadella says that doesn't automatically mean people today are benefitting from it. \"Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.\" Nadella argued that realizing AI's benefits will require rethinking how work gets done and measuring progress against \"the real challenges facing people and planet.\"\n \nHe cautioned against the belief that \"pouring fortunes into more capable models alone will produce better societies,\" urging companies to treat AI models and agents as \"insider risks\" with limited permissions, audit trails, and emergency shutoff mechanisms.\n \n\"We can't outsource responsibility for what intelligence does on our behalf,\" Nadella wrote, calling for greater international cooperation and institutions that learn from AI incidents. \"We can't govern by prophecy or panic.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 22:00",
+    "published_at": "2026-12-28T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Seagate Apologizes For Destroying YouTuber's Rare Cyberpunk SSD",
+    "link": "https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Seagate has apologized and offered to replace YouTuber Avrona's limited-edition Cyberpunk 2077 SSD after destroying it during a failed data recovery attempt. The company had promised to return the drive's custom RGB heatsink regardless of the outcome, but ultimately discarded both components, refused further compensation, and closed the support case. VideoCardz.com reports: Released in 2021, the Cyberpunk 2077 edition of the FireCuda 520 was limited to just 2,077 units. The 1TB PCIe 4.0 SSD featured a custom yellow heatsink with RGB lighting. Avrona originally paid over $300 for the drive, but obtaining another one today would reportedly cost around $1,000.\n \n[...] While Avrona welcomed Seagate's response, he questioned whether customers without a public platform would receive the same treatment. His original story received more than 21,000 upvotes on Reddit and attracted coverage from multiple hardware media outlets.\n \nThe YouTuber has outlined five issues with Seagate's handling of his case that he wants the company to address. According to Avrona, senior staff at Seagate are aware of the situation. Seagate's public statement confirms that a replacement drive is being arranged. However, the statement does not specify whether it will be another Cyberpunk 2077 edition with the original custom heatsink.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 21:00",
+    "published_at": "2026-12-28T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "OpenWrt and RISC-V at the core of Seeed Studio’s industrial smart goggles",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370719",
+    "description": "OpenWrt and a 64-bit RISC-V software environment underpin Seeed Studio’s reGoggles, a wearable platform currently under development for industrial AI applications. Its hardware includes a 12MP camera, three microphones, two speakers, and modular interfaces for additional cameras and sensors. The reGoggles A1011 implements a dual-chip architecture consisting of an Allwinner V881M3-WB2 application…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370719",
+    "date": "Dec 28, 2026 20:19",
+    "published_at": "2026-12-28T20:19:44Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+    "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
+    "description": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of \"low-hanging fruit\" that now calls into question the future of the staging area...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-Staging",
+    "date": "Dec 28, 2026 20:15",
+    "published_at": "2026-12-28T20:15:06Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "A pause for man-pages maintenance",
+    "link": "https://lwn.net/Articles/1116771/",
+    "description": "Alejandro Colomar, the maintainer of the Linux man pages (among other\nthings), has let it be known\nthat support for this work has dried up.\n\n\n\tI'm sorry, but I cannot sustain this work economically any more,\n\tand will temporarily and indefinitely stop working on both the\n\tLinux man-pages project and the shadow project.\n\n\nHopefully some new support will come along and that important work can\ncontinue.",
+    "guid": "https://lwn.net/Articles/1116771/",
+    "date": "Dec 28, 2026 20:09",
+    "published_at": "2026-12-28T20:09:02Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Slashdot Asks: What Everyday Task Has Been Needlessly Complicated by Technology?",
+    "link": "https://ask.slashdot.org/story/26/12/28/1852215/slashdot-asks-what-everyday-task-has-been-needlessly-complicated-by-technology?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "A viral LinkedIn post seems to have struck a nerve with consumers increasingly frustrated by the number of smartphone apps, online accounts, and personal information required to perform everyday tasks that were once entirely analog. \"I don't want to 'download the app' to pay for parking,\" reads the post, shared by business executive Carl Pendragon. \"I don't want to 'create an account' to see a menu. I don't want to 'provide feedback' on a 30-second interaction. I just want to exist in the physical world without a digital leash.\"\n \n\"I YEARN for the simple, practical, logical days where not everything was a transaction paid with the currency of personal information,\" wrote one LinkedIn user.\n \n\"Surely there are more worthwhile applications for artificial intelligence than making it increasingly complicated to park a car or order lunch,\" added another. \"Progress ought to be measured by how much we improve the human condition, not simply by how much of it we digitize.\"\n \nWhat everyday task has been needlessly complicated by technology? Please take a moment to provide feedback on your experience....\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 20:00",
+    "published_at": "2026-12-28T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Optimize Zram Setup For High RAM Systems (\u003e8GB RAM)",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370720",
+    "description": "Due to recent AI development, memory hardware has become either scarce or expensive. In such a scenario we want to optimize our usage of what we actually have instead of replacing or upgrading. In this guide, we optimize our RAM capacity by upgrading the zram configuration on Fedora Linux systems by tuning it for better…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370720",
+    "date": "Dec 28, 2026 19:12",
+    "published_at": "2026-12-28T19:12:48Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
+    "link": "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Singapore has charged cloud computing firm Megaspeed International with allegedly conspiring to illegally transfer 576 servers containing Nvidia's advanced AI chips to another Singaporean company. The servers were worth $161.8 million. The Associated Press reports: The Singapore case, which has been adjourned to Feb. 22, adds to mounting legal scrutiny of Megaspeed. The company also has been named in a U.S. criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies.\n \nU.S. prosecutors earlier this month accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers. Megaspeed has not been charged in the U.S. case.\n \nMegaspeed was previously led by Alice Huang, a businessperson whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November. U.S. officials have said they believe she was a Chinese intelligence asset. He was reinstated by the company's board less than two weeks later after intervention by U.S. President Donald Trump.\n \nThe Singapore case does not involve violations of U.S. export controls. Singapore police allege Megaspeed conspired with another Singapore company, Aperia International, to illegally transfer 576 servers containing Nvidia chips to Superphi Pte. Ltd. Aperia and its related company, Aperia Cloud Services (II) Pte. Ltd., were charged earlier this year with fraud by false representation concerning false declarations made during the purchase of the servers, the statement said. Superphi, also based in Singapore, was separately charged last month over its alleged illegal acquisition of the servers from Aperia in 2024.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 19:00",
+    "published_at": "2026-12-28T19:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
+    "link": "https://slashdot.org/story/26/12/28/1758224/ai-agents-complicate-the-lives-of-human-customer-support-staff?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Personal AI agents designed to save consumers time by requesting refunds, managing subscriptions, and negotiating bills are creating new headaches for human customer service representatives, Bloomberg reports. While AI agents accounted for less than 1% of 5.7 million customer service interactions analyzed by Cresta, workers say the bots routinely struggle with identity verification, fabricate excuses, and repeatedly initiate chats when unsuccessful. Their persistence could also backfire on companies that deliberately make it difficult to cancel services, forcing them to absorb the cost of dealing with bots that never get frustrated enough to give up. From the report: This persistence is no small thing in the customer service industry, [says James Bednar, vice president of product and innovation at customer experience outsourcing firm TTEC Holdings Inc]. It's hardly a secret that some companies (though not TTEC clients, he insists) engineer friction into the process, making it deliberately difficult to cancel or change plans. And of course, many of them deploy their own frustratingly impenetrable AI systems to weed out customers' questions and complaints before they ever reach a human who can actually help them. But AI agents, Bednar says, \"will happily ride out all the friction.\" Now it's those companies who could wind up absorbing the cost of those time-sucking processes, as they pay human customer service agents to work through issues that never get resolved.\n \nAnother uncanny aspect of the job, call center workers say, is keeping up the act that they're talking to a human, even when it's clear they're not. According to Cresta's data, the vast majority of AI agents don't introduce themselves as such, and some won't cop to it even when asked. Many customer service representatives in large call centers get graded on their etiquette, and the standards are based on how they treat human customers. Straying too far from the carefully crafted guidelines can negatively impact those scores. \"There are times in which I want to be like, \"I know I'm talking to a bot. I know you're not so-and-so,' but you have to remain professional,\" [says Connor Dietrich, a TTEC \"fan support agent\"].\n \nAnd yet, companies are growing increasingly aware that all of those formalities are ultimately time wasted. \"If it reaches a scale where it becomes a significant portion of the volume, there has to be a different treatment,\" [says Mike Lytle, chief commercial officer of the Americas at TP, another global provider of customer support services]. Despite the challenges and peculiarities, there are real upsides to the arrival of AI agents in call centers. For one, they are endlessly, exceedingly polite. \"For a contact center agent that deals with frustrated customers on a regular basis, the AI agent might be a pleasant interlude in their day,\" Bednar says. Dietrich doesn't disagree: \"They always do say thank you.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 18:00",
+    "published_at": "2026-12-28T18:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "9 Events That Defined 2026 for Ubuntu",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370722",
+    "description": "Ubuntu's Year 2026 in highlight: Fiddling with AI, battling DDoS attacks and shaky community flavors.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370722",
+    "date": "Dec 28, 2026 17:54",
+    "published_at": "2026-12-28T17:54:41Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Oracle To End Support For All But One Version of Solaris",
+    "link": "https://developers.slashdot.org/story/26/12/28/1532246/oracle-to-end-support-for-all-but-one-version-of-solaris?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from The Register: Oracle is days away from supporting only one version of its venerable Solaris operating system. [...] sometime next month users of Solaris versions 10 and 11.3 will only be able to access \"sustaining support\" which includes access to existing updates but doesn't include any new software. That will leave Oracle maintaining just Solaris 11.4, for which it continues to pump out SRUs -- albeit at the slower pace of two a quarter, instead of the previous monthly cadence. The 100th Solaris 11.4 SRU should land in the second half of 2027.\n \n[Gartner VP analyst Alessandro Galimberti] thinks some users will stick around. \"Customers looking at migrating off a Solaris estate, shouldn't drink the Kool-Aid of a single SaaS vendor or default blindly to the cloud,\" he said. \"Upfront migration incentives can be tempting, but the recurring cost of keeping apps aligned with the fast lifecycle imposed by most of those platforms can break the long-term business case.\" When Oracle bought Sun Microsystems for $7.4 billion in 2009, Larry Ellison's vision was to sell customers everything from the hardware to the applications running on it. The industry largely went the way of commodity x86 hardware and Linux, but Solaris gave many of its existing customers little reason to jump ship. Its backward compatibility and Solaris Zones virtualization technology meant businesses could keep running custom applications written decades earlier.\n \nIn 2017, Oracle scrapped plans for Solaris 12 and made deep cuts to its Solaris team, opting instead to deliver monthly updates. Extended support for Solaris 10 and 11.3 runs out in January 2027, but those willing to upgrade to Solaris 11.4 have another decade of support ahead of them. The Register notes that Oracle has committed to maintaining it through 2037. Meanwhile, work continues on illumos, the open-source successor to OpenSolaris.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 17:00",
+    "published_at": "2026-12-28T17:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+    "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
+    "description": "Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6 Mac Mini while in this article are our first benchmarks of the Apple M6 on Linux.",
+    "guid": "https://www.phoronix.com/review/apple-m6-macos-linux",
+    "date": "Dec 28, 2026 16:51",
+    "published_at": "2026-12-28T16:51:43Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370727",
+    "description": "Reading about Linux and Kubernetes only takes you so far. iximiuz Labs gives you real machines to break and fix, and you have until December 31 to pay once and keep access. Highly recommended.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370727",
+    "date": "Dec 28, 2026 16:44",
+    "published_at": "2026-12-28T16:44:15Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "[$] File descriptors with strings attached",
+    "link": "https://lwn.net/Articles/1114754/",
+    "description": "A process that possesses a file descriptor can normally read from or write\nto it, depending on how the file was opened.  But holding a file descriptor\nalso enables a wide range of other actions, including reopening it with\ndifferent access modes, ioctl()\ncalls, rebinding sockets, and more.  When file descriptors are passed from\none process to another, the process that creates the descriptor may not\ntrust the recipient with all of those capabilities.  Josef Bacik has put\ntogether a proposed\nmechanism that allows the holder of a file descriptor to attach \"seals\"\nthat restrict the actions that can be performed on that descriptor.",
+    "guid": "https://lwn.net/Articles/1114754/",
+    "date": "Dec 28, 2026 16:15",
+    "published_at": "2026-12-28T16:15:06Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "Trump Will Not Sign China AI Chip Bill But Will Let It Become Law",
+    "link": "https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Reuters: US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. \"That's the way it is, but somehow, I'll find a way for America to get through it -- I always do!\" Trump wrote. \"Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.\"\n \nLegislation passed by Congress can become law without a presidential signature if the president neither signs nor vetoes it within 10 days, excluding Sundays, provided Congress remains able to receive a veto. [...] Congress passed the bill last week with no opposition. Amid heightened scrutiny of Chinese access to semiconductors made by AI chip leader Nvidia, it will require companies to track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies. China's foreign ministry on Monday reiterated Beijing's pledge to take \"resolute countermeasures\" should the US legislation be implemented, and said the move would \"severely undermine bilateral relations.\" Trump reportedly warned Republican lawmakers that restricting China's access to AI chips would make a Chinese invasion of Taiwan \"inevitable.\"\n \nIn announcing his decision not to sign the bill, Trump also referred to Taiwan as part of China, contradicting longstanding U.S. policy and prompting a rebuke from Taiwan's foreign ministry. \"Remember, Taiwan, which makes virtually all Chips, Worldwide, is China,\" Trump said. He later asserted that Taiwan \"is considered by everyone to be a part of China, whether you like it or not.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 16:00",
+    "published_at": "2026-12-28T16:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": " Unreleased Nintendo Switch 2 homebrew said to put PC games on the console ",
+    "link": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+    "description": " Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers. ",
+    "guid": "o4d5UfJHzpMgXQZMwLUtb6",
+    "date": "Dec 28, 2026 15:35",
+    "published_at": "2026-12-28T15:35:12Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/7FPZ7Ej5NfEUrbJ6f3w59c-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
+  },
+  {
+    "title": "OpenSSH 10.7 Is Out with Security Fixes, Post-Quantum Cryptography Enhancements",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370734",
+    "description": "OpenSSH 10.7 open-source implementation of the SSH protocol is now available for download with important security fixes, post-quantum cryptography enhancements, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370734",
+    "date": "Dec 28, 2026 15:34",
+    "published_at": "2026-12-28T15:34:36Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "OpenSSH 10.7 released",
+    "link": "https://lwn.net/Articles/1116736/",
+    "description": "OpenSSH\n10.7 has been released with \"an unprecedented number of bug\nfixes\".\n\n\n\tThis release also constitutes the OpenSSH project's initial\n\tresponse to the growing uncertainty about classical cryptography,\n\tespecially Finite Field cryptography and Elliptic Curve\n\tcryptography in 256-bit prime fields. Our focus is to facilitate\n\tthe move to post-quantum cryptography as quickly as possible, to\n\tprefer interim classical algorithms with increased security margin\n\tfor cases where this is not immediately practical and to accelerate\n\tdeprecation of classical algorithms, starting with those with the\n\tleast security margin.\n\n\nThe list of changes is long and includes some new cryptographic algorithms,\nalong with lots of fixes and general tightening of security.",
+    "guid": "https://lwn.net/Articles/1116736/",
+    "date": "Dec 28, 2026 15:12",
+    "published_at": "2026-12-28T15:12:20Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "I Made Kitty Terminal Behave Like Guake and Quake",
+    "link": "https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal",
+    "description": "Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely. ",
+    "guid": "6b2c12b7f97c85000198b338",
+    "date": "Dec 28, 2026 14:56",
+    "published_at": "2026-12-28T14:56:00Z",
+    "image": "https://itsfoss.com/content/images/2026/12/kitty-drop-down.webp",
+    "source": "itsfoss.com",
+    "source_url": "https://itsfoss.com/"
+  },
+  {
+    "title": " Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo ",
+    "link": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+    "description": " Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what. ",
+    "guid": "p8yPFU2H5KsbVBboHfhRpj",
+    "date": "Dec 28, 2026 14:50",
+    "published_at": "2026-12-28T14:50:00Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/Kb7ipLjAkMtvShGfbBHACf-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
+  },
+  {
+    "title": "Security updates for Monday",
+    "link": "https://lwn.net/Articles/1116733/",
+    "description": "Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), Slackware (bind, floppy, lz4, nethack, and stunnel), SUSE (avahi, ca-certificates-mozilla, cosign, distribution, freerdp, glibc, grub2, ImageMagick, json-glib, kernel, kubernetes, kubernetes-old, kubernetes1.23, kubernetes1.24, ldb, samba, sssd, talloc, tevent, libimobiledevice, librelp, libsndfile, libsoup, open-vm-tools, perl-Net-SSLeay, perl-XML-LibXML, psqlODBC, python-tornado, samba, sssd, talloc, tevent, shadow, spamassassin, strongswan, valkey, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (anacron, php8.1, pillow, sudo, and vim).",
+    "guid": "https://lwn.net/Articles/1116733/",
+    "date": "Dec 28, 2026 14:12",
+    "published_at": "2026-12-28T14:12:43Z",
+    "source": "lwn.net",
+    "source_url": "https://lwn.net"
+  },
+  {
+    "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+    "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+    "description": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...",
+    "guid": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+    "date": "Dec 28, 2026 14:01",
+    "published_at": "2026-12-28T14:01:48Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+    "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+    "description": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+    "date": "Dec 28, 2026 13:24",
+    "published_at": "2026-12-28T13:24:40Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Asahi Linux Gets Linux Booting on Apple M5 Macs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370703",
+    "description": "Asahi Linux reports early Apple M5 boot support, hardware-accelerated virtualization on M3 Macs, and improved MacBook trackpad handling.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370703",
+    "date": "Dec 28, 2026 13:19",
+    "published_at": "2026-12-28T13:19:08Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+    "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+    "description": "A few days ago I wrote about a Microsoft engineer optimizing the Linux boot process for many-core systems. That yielded some nice speed-ups for the smp_init() time for the kernel function bringing up secondary CPU cores during the system boot process. Another recently merged patch is nearly halving that SMP init time, again thanks to Microsoft...",
+    "guid": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+    "date": "Dec 28, 2026 13:05",
+    "published_at": "2026-12-28T13:05:59Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Cops Used Flock Cameras to Track a Critic, Federal Lawsuit Says",
+    "link": "https://yro.slashdot.org/story/26/12/27/0143209/cops-used-flock-cameras-to-track-a-critic-federal-lawsuit-says?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Criticizing the police is not a reason to be tracked by them,\" warns an attorney for a nonprofit civil rights group. \nSo they're suing a top police official in Dearborn, Michigan who searched a Flock database for three vehicles owned by a retired police officer and his wife. Reason reports:\n\nThose searches, which together took about a minute, would have revealed the locations of the three vehicles during the previous 30 days within an area covered by more than 96,000 Flock cameras. As the reason for the searches, [police commander Timothy] McHale typed \"in.\" — an abbreviation that implied he was conducting a legitimate police investigation. But according to a lawsuit that Douglas and Jaylien Topolski filed this week in the U.S. District Court for the Eastern District of Michigan, \"neither of them was suspected of any crime.\" McHale's actual motive, they allege, was Douglas Topolski's public criticism of the Dearborn Police Department (DPD), which they say also triggered two more ALPR searches for his truck by McHale and Police Chief Issa Shahin later that month. \n\nBy conducting those queries without a warrant, probable cause, or even reasonable suspicion, the lawsuit argues, McHale and Shahin violated the Fourth Amendment's prohibition of unreasonable searches. And because they targeted Topolski based on his constitutionally protected commentary, the complaint says, they simultaneously violated his First Amendment rights to freedom of speech and freedom of association. The plaintiffs, who are represented by the New Civil Liberties Alliance (NCLA), are seeking a permanent injunction barring the DPD from \"searching any ALPR system or database for a particular vehicle without a warrant supported by probable cause\" unless a recognized exception to that requirement applies... Topolski discovered that he and his wife had been objects of police curiosity after he looked up their license plate numbers on Have I Been Flocked?.... \n\nWhatever you make of the lawsuit's allegations, the story it tells resembles many other cases in which police officers have been accused of using ALPR databases for personal reasons, such as stalking critics, possibly unfaithful spouses, ex-girlfriends, and objects of romantic interest. The Institute for Justice has identified more than 300 incidents like those across the country. Such abuses are inevitable given the ease with which cops can access this information, subject only to lax, frequently farcical internal safeguards or statutory limits that are commonly disregarded.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 12:34",
+    "published_at": "2026-12-28T12:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "ArmSoM’s upcoming Sige8 SBC moves to Rockchip’s Armv9.2 architecture",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370718",
+    "description": "ArmSoM has outlined plans for the Sige8, a single-board computer built around Rockchip’s upcoming RK3668 application processor. The proposed 100 × 100mm board is expected to feature an eight-core Arm CPU, an NPU rated at up to 44 TOPS using sparse INT8 operations, up to 32GB of LPDDR5X memory, dual Gigabit Ethernet ports, and two…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370718",
+    "date": "Dec 28, 2026 12:09",
+    "published_at": "2026-12-28T12:09:34Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+    "link": "https://www.phoronix.com/news/AV2-Vulkan",
+    "description": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders...",
+    "guid": "https://www.phoronix.com/news/AV2-Vulkan",
+    "date": "Dec 28, 2026 11:22",
+    "published_at": "2026-12-28T11:22:35Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "LoongArch Sees New BPF JIT Features \u0026 Other Improvements For Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+    "description": "China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+    "date": "Dec 28, 2026 11:09",
+    "published_at": "2026-12-28T11:09:00Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370710",
+    "description": "One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370710",
+    "date": "Dec 28, 2026 10:58",
+    "published_at": "2026-12-28T10:58:01Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+    "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+    "description": "The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+    "date": "Dec 28, 2026 10:56",
+    "published_at": "2026-12-28T10:56:30Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Autoconf Archive Maintainer Is Looking for a Few Good Devs",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370717",
+    "description": "With today’s release of autoconf-archive-2026.12.26, Peter Simons asks for co-maintainers to take on some, or even most, of the work.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370717",
+    "date": "Dec 28, 2026 09:42",
+    "published_at": "2026-12-28T09:42:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Linuxiac Weekly Wrap-Up: Week 52, 2026 (December 21 – 27)",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370716",
+    "description": "Catch up on the latest Linux news: MX Linux 25.4, Kali 2026.4, DietPi 10.10, Ruby 4.1, Distrobox 2.0, Fish Shell 4.10, CachyOS Server Edition, and more.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370716",
+    "date": "Dec 28, 2026 08:34",
+    "published_at": "2026-12-28T08:34:24Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Meta Ordered to Halt Sales of Its Smart Glasses in the Netherlands",
+    "link": "https://yro.slashdot.org/story/26/12/28/038253/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Reuters reports:\n\nA Dutch court on Thursday ordered U.S. tech giant Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert filming. \n\nThe interim ruling represents one of the world's most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules against Meta and its rivals as they seek to turn the technology into a mass-market product... Smart glasses face a global backlash, including a French probe into covert filming of women, scrutiny in Texas and California and a temporary ban in Pakistan's Punjab province. South Korea has introduced new privacy guidelines, while Norway has proposed restrictions in public spaces. \n\nThe civil case was brought by Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall, which said the ruling set an important precedent. \"Private companies like Meta cannot be allowed to introduce a surveillance state by stealth,\" said The Firewall chairman Eric Smit. The Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands or using them to train artificial intelligence models. The company faces penalties of €100,000 ($107,000) per day, capped at €10 million, for non-compliance, starting January 18.\n \n\nMeta said it would appeal. \n\nThanks to long-time Slashdot reader dsnbaka for sharing the news.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 08:34",
+    "published_at": "2026-12-28T08:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids \u0026 Nova Lake",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370705",
+    "description": "All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370705",
+    "date": "Dec 28, 2026 07:19",
+    "published_at": "2026-12-28T07:19:20Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
+    "link": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. \n\nBut they unknowingly photographed something that's been \"hiding in NASA's photographic archives for nearly six decades,\" reports the New York Post: \"what appears to be a nuclear explosion photographed from space\".\n\nIn another series of photographs, a mysterious bright flash on Earth's surface appears in one image, fades in the next, and virtually disappears in the third. Historical records show that China conducted its eighth nuclear weapons test that same day, detonating a hydrogen bomb with an estimated explosive force equivalent to three million tons of TNT. \nIf confirmed, it could be the only publicly known photograph of an atmospheric nuclear explosion taken from space. Anthropic employee Nitarshan Rajkumar shared the discovery on X Tuesday, saying he had asked the company's AI chatbot, Claude, to locate photographs of nuclear weapons tests taken from space... \n\nAI is increasingly being used to unlock what researchers call \"undiscovered public knowledge\" — existing information whose significance has gone unrecognized. \"Most of what's getting 'discovered' right now wasn't invisible because nobody cared; it was buried in datasets too noisy, fragmented, or massive for any human team to grind through in a lifetime,\" Jimmy Carter, co-founder of San Francisco-based AI startup Daemo AI, told The Post. In chemistry and environmental science, AI is accelerating research into next-generation battery materials and technologies that could remove harmful pollutants from water, according to chemical and environmental engineering professor Mika Sillanpää. \"AI models can synthesize these vast archives in hours — spotting hidden molecular interactions, catalytic pathways, and material properties that human researchers could never cross-reference manually,\" Sillanpää told The Post... \n\n\nDespite those breakthroughs, Carter said, much of the public's attention remains fixated on chatbots, deepfakes, and workplace anxieties rather than how it can expand our collective knowledge. \"The quieter, far more durable story is AI acting as a microscope and a research assistant for human knowledge,\" he said.\n \n\nThanks to long-time Slashdot reader necro81 for sharing the news.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 05:34",
+    "published_at": "2026-12-28T05:34:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "VideoLAN Releases dav1d 1.6 With Faster AV1 Decoding",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370708",
+    "description": "VideoLAN’s dav1d 1.6 AV1 decoder delivers up to 40% faster decoding on 64 threads and reduces peak memory usage by up to 17% at 1080p.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370708",
+    "date": "Dec 28, 2026 04:57",
+    "published_at": "2026-12-28T04:57:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "My 5 Favorite Home Lab Operating Systems going into 2027",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370709",
+    "description": "Learn my 5 favorite home lab operating systems going into 2027, including Talos Linux, NixOS, Flatcar, Proxmox VE, and Debian 13.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370709",
+    "date": "Dec 28, 2026 03:46",
+    "published_at": "2026-12-28T03:46:56Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "After 26 Years, Freenet 1.0 Released",
+    "link": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Ian Clarke answered questions from Slashdot's readers in 2000, the year the Freenet project was first announced. And 26 years later, Clarke (aka Sanity — Slashdot reader #1,431) returned to share this announcement:\n\n\n\nOn Christmas Day we released Freenet 1.0, a decentralized replacement for the World Wide Web.\n\n Since Slashdot covered the network's launch in March, developers have built decentralized forums, imageboards, multiplayer games, microblogging, search, and encrypted file sharing. There are now over 180 entries in Atlas, Freenet's decentralized application directory.\n\n Application logic is compiled to WebAssembly and executed by the peer-to-peer network. There's no server to rent, and as more people use an application, more peers host it, so capacity grows with demand.\n\n You can download and run your own node or browse the source code. \n\n\n\n\"Today we're releasing Freenet 1.0,\" read their Christmas Day announcement:\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application's creator, inherent control over its users. \n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet's API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand. \n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas, a discovery directory built on Freenet. \n\nThe network has now been up and running for a year. We've spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions. \n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we'd like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven't discovered yet. I think we're ready for a larger audience, though. In fact, we need one: some things you can't learn about a decentralized network until enough people are using it. If that exposes problems we haven't anticipated, we'll fix them. \n1.0 is a commitment to backwards compatibility for applications. We'll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves. \nTo read more about the design, see the Freenet whitepaper, or check out the Quickstart, Tutorial, and Manual to get started... \n\n\nMerry Christmas! \n\nIan Clarke\nFounder, Freenet\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 02:57",
+    "published_at": "2026-12-28T02:57:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Khan Academy Retiring Social Features, Deleting Over a Decade of Content",
+    "link": "https://news.slashdot.org/story/26/12/28/0147258/khan-academy-retiring-social-features-deleting-over-a-decade-of-content?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "\"Khan Academy is planning to shut its social features down,\" writes long-time Slashdot reader lamber45. It's going \"read-only\" on January 6, with discussions, program galleries, voting and bios removed and posts permanently deleted on February 24. \n\n\"Questions, Tips \u0026 Thanks, and Help Requests will not be getting ported over to the new design,\" the Khan Academy announced earlier this month, writing that even Contests and Hotlist feature are retiring:\n\nDiscussions have been part of Khan Academy from its early years, and have supported countless helpful conversations. It often showcased the best of our community. However, these kinds of peer-to-peer conversations no longer fit with Khan Academy's development direction... \n\nWhy we're doing this... \nKhan Academy supports learners of all ages. For an educational platform focused on producing free, high-quality, educational content, the risks and costs involved in having social networking features don't make sense to continue to incur... \n\nKhan Academy was founded with a focus on independent learners, but has since branched out into supporting classrooms, districts, and families as well. Khan Academy's social features make less sense in the context of this strategic direction... \n\nWhen discussions were originally launched, someone could watch a video, still have questions, and the best place to ask was right underneath it. Today there are many more places to get that answer, including AI tools, and use of content discussions has steadily declined. While there's still a core of engaged users, discussions isn't widely used for content help anymore. \n\nKeeping these features running takes real time and money, for a small share of learners. We'd rather apply those resources to features that have potential for a larger educational impact.\n \n\nTheir announcement calls it \"a hard decision\" to remove features connecdting their community, but \"Our videos, articles, exercises, and programming courses stay free for every learner.\"\n\nAnyone with the link can still open, run and spin off a program, so links in portfolios, resumes, and class projects keep working. What goes away is social browsing: the Hotlist, votes, and other people seeing the list of programs on your profile. You'll still see all of your own programs on your profile... \n\nWe're making significant investments in the practice experience over the coming months. Learners will see a range of new features and improved accessibility, all built around the same content library and course structure they use today. The new practice pages don't include discussions, which is part of why we're making these other changes now.\n\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 01:57",
+    "published_at": "2026-12-28T01:57:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370715",
+    "description": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370715",
+    "date": "Dec 28, 2026 01:56",
+    "published_at": "2026-12-28T01:56:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  }
+]

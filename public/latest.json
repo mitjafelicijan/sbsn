@@ -1,5 +1,89 @@
 [
   {
+    "title": "Rsync 3.5.3 Released With Security Fixes, SHA-3 Checksum Support",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370741",
+    "description": "Rsync 3.5.3 fixes two daemon security vulnerabilities, addresses multiple data loss bugs, and adds SHA-256 and SHA-3 transfer checksums.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370741",
+    "date": "Dec 29, 2026 04:51",
+    "published_at": "2026-12-29T04:51:26Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident",
+    "link": "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Ars Technica: Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly branded \"503 Service Unavailable\" message from the site's Fastly content delivery network saying \"Backend is unhealthy.\" (This is the CDN telling visitors that its connectivity health check to Springer-Nature's origin server or servers is failing, which is what would happen if the origin is offline.)\n \nA statement on the company's LinkedIn page is slightly more forthcoming. \"Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident,\" it reads. \"The team has proactively suspended some systems for security reasons while they investigate.\" By \"some systems,\" they apparently mean anything involving serving web pages. The suspension has not only taken down the journal content, but also the systems that researchers use to submit papers and handle their peer review, which will presumably create a considerable hiccup in the publishing pipeline. (The site that provides the press with embargoed early access to publications is also down.) There's no word on when service might be restored. An automated response from Nature's press office indicated staff wouldn't return until January 4.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 03:30",
+    "published_at": "2026-12-29T03:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Classic Linux app CoverGloobus is back as a GNOME extension",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370742",
+    "description": "Remember CoverGloobus, the themeable music widget that put album art, player controls and track info on your Linux desktop back in the early 2010s? Well, it’s back – kinda. Platter revives CoverGloobus as a GNOME Shell extension, complete with 82 classic themes bundled inside (including a couple that I made back in 2009 – not that I was asked if it was okay to redistribute them, tsk). The…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370742",
+    "date": "Dec 29, 2026 03:17",
+    "published_at": "2026-12-29T03:17:14Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+    "link": "https://www.phoronix.com/news/Linux-7.5-USB",
+    "description": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+    "guid": "https://www.phoronix.com/news/Linux-7.5-USB",
+    "date": "Dec 29, 2026 01:47",
+    "published_at": "2026-12-29T01:47:58Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+    "link": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Anthropic's Addy Osmani, who works on Claude Code, has confirmed that the company quietly shipped a device inspection module called \"Umber Finch\" to some Claude Desktop users to help \"catch account farms and people who resell access to Claude.\" Osmani said the module doesn't read users' Claude conversations and has since been disabled, adding that the company would disclose more about how it works if it moves beyond the testing phase. Neowin reports: In an analysis of Umber Finch conducted by X user WildVariable01, the module performed 153 system queries and generated a report containing 136 fields. It collects tons of information about your system, including location and language settings, unique device identifiers, computer hardware information, network and proxy information, user activity, Windows system and security status, virtual machine and cloud server environments, client and runtime environment, and Claude Code CLI information.\n \nThe Umber Finch module was uncovered using LiteLoaderCC, a tool created by a Chinese user (likely WildVariable01) who faced multiple account bans by Anthropic. The tool allows users to run plugins like Anti-Check, which detects things like Umber Finch and tells you what is being sent off to Anthropic.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 00:00",
+    "published_at": "2026-12-29T00:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
+    "link": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, allowing users to describe an app in ChatGPT, test it, and request changes without ever touching a Mac. 9to5Mac reports: \"Add backflips to my iOS game\" is the prompt in OpenAI's demo. Codex edits Tricks.swift and adds a Flip button to a snowboarding game called Powderline. The player takes over, steers the snowboarder up a ramp, and taps Flip in midair. That's good for 500 points. If the button is a stretch for your thumb, you can ask Codex to move it and try the jump again.\n \nAccording to OpenAI's support document, the preview runs in a browser and supports a subset of Apple's SwiftUI. Opening the private link in your chat won't install the app on your iPhone. You'll still need a Mac running Xcode to build, sign, and install the native app. Apple added Codex to Xcode back in February.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 23:00",
+    "published_at": "2026-12-28T23:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370737",
+    "description": "Salix 2026.12 distribution is now available for download as a major release that comes with Xfce 4.20, Linux kernel 6.18 LTS, GRUB bootloader, and a more streamlined installation.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370737",
+    "date": "Dec 28, 2026 22:38",
+    "published_at": "2026-12-28T22:38:56Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives",
+    "link": "https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from Windows Central: Microsoft CEO Satya Nadella has published an article that questions whether the ongoing AI revolution is actually improving the lives of every day people. Using an elaborate Renaissance analogy, Nadella admits he's not sure that the ongoing advancements in AI technology is going to leave people better off. \"I've been reading Ada Palmer's Inventing the Renaissance: The Myth of a Golden Age,\" Nadella opens with. \"It has me reflecting on how the age of AI will be remembered and, more importantly, how it is being lived.\"\n \nHe continues: \"I'll admit now that my own account of this AI moment changes by the day. While often the scaling laws feel like they're handing us superpowers, I sometimes catch myself wondering whether any of this will actually leave people better off.\" AI is becoming more capable with every passing day, but Nadella says that doesn't automatically mean people today are benefitting from it. \"Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.\" Nadella argued that realizing AI's benefits will require rethinking how work gets done and measuring progress against \"the real challenges facing people and planet.\"\n \nHe cautioned against the belief that \"pouring fortunes into more capable models alone will produce better societies,\" urging companies to treat AI models and agents as \"insider risks\" with limited permissions, audit trails, and emergency shutoff mechanisms.\n \n\"We can't outsource responsibility for what intelligence does on our behalf,\" Nadella wrote, calling for greater international cooperation and institutions that learn from AI incidents. \"We can't govern by prophecy or panic.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 28, 2026 22:00",
+    "published_at": "2026-12-28T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
     "title": "Seagate Apologizes For Destroying YouTuber's Rare Cyberpunk SSD",
     "link": "https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Seagate has apologized and offered to replace YouTuber Avrona's limited-edition Cyberpunk 2077 SSD after destroying it during a failed data recovery attempt. The company had promised to return the drive's custom RGB heatsink regardless of the outcome, but ultimately discarded both components, refused further compensation, and closed the support case. VideoCardz.com reports: Released in 2021, the Cyberpunk 2077 edition of the FireCuda 520 was limited to just 2,077 units. The 1TB PCIe 4.0 SSD featured a custom yellow heatsink with RGB lighting. Avrona originally paid over $300 for the drive, but obtaining another one today would reportedly cost around $1,000.\n \n[...] While Avrona welcomed Seagate's response, he questioned whether customers without a public platform would receive the same treatment. His original story received more than 21,000 upvotes on Reddit and attracted coverage from multiple hardware media outlets.\n \nThe YouTuber has outlined five issues with Seagate's handling of his case that he wants the company to address. According to Avrona, senior staff at Seagate are aware of the situation. Seagate's public statement confirms that a replacement drive is being arranged. However, the statement does not specify whether it will be another Cyberpunk 2077 edition with the original custom heatsink.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -188,6 +272,17 @@
     "source_url": "https://itsfoss.com/"
   },
   {
+    "title": " Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo ",
+    "link": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+    "description": " Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what. ",
+    "guid": "p8yPFU2H5KsbVBboHfhRpj",
+    "date": "Dec 28, 2026 14:50",
+    "published_at": "2026-12-28T14:50:00Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/Kb7ipLjAkMtvShGfbBHACf-1920-80.jpg",
+    "source": "tomshardware.com",
+    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
+  },
+  {
     "title": "Security updates for Monday",
     "link": "https://lwn.net/Articles/1116733/",
     "description": "Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), Slackware (bind, floppy, lz4, nethack, and stunnel), SUSE (avahi, ca-certificates-mozilla, cosign, distribution, freerdp, glibc, grub2, ImageMagick, json-glib, kernel, kubernetes, kubernetes-old, kubernetes1.23, kubernetes1.24, ldb, samba, sssd, talloc, tevent, libimobiledevice, librelp, libsndfile, libsoup, open-vm-tools, perl-Net-SSLeay, perl-XML-LibXML, psqlODBC, python-tornado, samba, sssd, talloc, tevent, shadow, spamassassin, strongswan, valkey, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (anacron, php8.1, pillow, sudo, and vim).",
@@ -340,16 +435,6 @@
     "source_url": "https://lxer.com/"
   },
   {
-    "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370707",
-    "description": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370707",
-    "date": "Dec 28, 2026 06:05",
-    "published_at": "2026-12-28T06:05:08Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
     "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
     "link": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. \n\nBut they unknowingly photographed something that's been \"hiding in NASA's photographic archives for nearly six decades,\" reports the New York Post: \"what appears to be a nuclear explosion photographed from space\".\n\nIn another series of photographs, a mysterious bright flash on Earth's surface appears in one image, fades in the next, and virtually disappears in the third. Historical records show that China conducted its eighth nuclear weapons test that same day, detonating a hydrogen bomb with an estimated explosive force equivalent to three million tons of TNT. \nIf confirmed, it could be the only publicly known photograph of an atmospheric nuclear explosion taken from space. Anthropic employee Nitarshan Rajkumar shared the discovery on X Tuesday, saying he had asked the company's AI chatbot, Claude, to locate photographs of nuclear weapons tests taken from space... \n\nAI is increasingly being used to unlock what researchers call \"undiscovered public knowledge\" — existing information whose significance has gone unrecognized. \"Most of what's getting 'discovered' right now wasn't invisible because nobody cared; it was buried in datasets too noisy, fragmented, or massive for any human team to grind through in a lifetime,\" Jimmy Carter, co-founder of San Francisco-based AI startup Daemo AI, told The Post. In chemistry and environmental science, AI is accelerating research into next-generation battery materials and technologies that could remove harmful pollutants from water, according to chemical and environmental engineering professor Mika Sillanpää. \"AI models can synthesize these vast archives in hours — spotting hidden molecular interactions, catalytic pathways, and material properties that human researchers could never cross-reference manually,\" Sillanpää told The Post... \n\n\nDespite those breakthroughs, Carter said, much of the public's attention remains fixated on chatbots, deepfakes, and workplace anxieties rather than how it can expand our collective knowledge. \"The quieter, far more durable story is AI acting as a microscope and a research assistant for human knowledge,\" he said.\n \n\nThanks to long-time Slashdot reader necro81 for sharing the news.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -403,98 +488,13 @@
     "source_url": "https://slashdot.org/"
   },
   {
-    "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
-    "link": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Today Google announced it's adding new guardrails to Gemini as a result of \"extensive discussions with defenders and engagement with the U.S. government,\" reports TechCrunch:\n\n\nGoogle said it's taking steps to prevent its latest Gemini AI models from being used to \"break widely used cryptographic schemes\"... That includes updating the company's generative AI policy to \"make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.\" But the company isn't just changing its policies. Google also said it's updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to \"break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography....\" \n\nFor its part, Google said its new restrictions should only \"affect a limited number of very specific requests.\" For example, Gemini users should still be able \"to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.\" \n\n\"We know how important it is for developers and researchers to have uninterrupted access to Gemini,\" the company said. \"That's why we've taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.\" Google acknowledged that Gemini may offer some \"unnecessary refusals,\" but it said it will be \"continuously refining our safeguards to reduce false positives.\"\n\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 28, 2026 00:57",
-    "published_at": "2026-12-28T00:57:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370711",
-    "description": "While the current GCC AI policy blocks any \"legally significant\" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370711",
-    "date": "Dec 28, 2026 00:12",
-    "published_at": "2026-12-28T00:12:11Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Evidence Against Dark Matter Challenged, as Debate Rages On",
-    "link": "https://science.slashdot.org/story/26/12/27/2347241/evidence-against-dark-matter-challenged-as-debate-rages-on?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"The strongest evidence against dark matter just evaporated,\" says a new article at Big Think. \n\n\nThe cosmos just doesn't add up... By adding dark matter, all of these puzzles evaporate, and observations fall into line with what's predicted, from the fluctuations in the cosmic microwave background to observations of internal motions of galaxies and everything in between. Most scientists have moved on from asking if dark matter is real to asking the deeper questions about dark matter's nature. \n\nHowever, there are those who remain unconvinced about dark matter's existence, and they devote themselves toward pushing an alternative approach: where the laws of gravity are modified instead. One particular modification, MOND (MOdified Newtonian Dynamics), has been very successful at explaining the internal motions of galaxies, although additional modifications are needed to explain what occurs on larger cosmic scales. Recently, MOND supporters have pointed to the gravitational effects on the extreme outskirts of isolated galaxies as evidence for MOND and against dark matter: a bold assertion that would be profound if it were true. However, a new analysis has just demonstrated a fatal flaw with that work, causing what some have been promoting as the strongest evidence against dark matter to simply evaporate. Here's what the science is all about.\n\n \n\nIn short, \"For the past few years, dark matter contrarians, supporting the alternative MOND hypothesis, have pointed to isolated galaxies having apparently flat rotation curves out to more than 3 million light-years away as an observation that defies dark matter's predictions. Theoretically, isolated galaxies should have their rotation curves fall off at large distances. \n\n\"Does this disfavor dark matter? A new study shows that many of these galaxies aren't isolated at all. When only the correct ones are included, dark matter's predictions hold up.\" \n\n\nLast week the New York Times published a profile of dark matter skeptic, Stacy McGaugh, director of astronomy at Case Western Reserve University, and his belief that \"the triumphs of general relativity are not enough to dismiss the growing predictive power of MOND.\"\n\n\nThis month, he and dozens of colleagues published a 347-page report detailing its successes, failures and ambiguities. His view has come at a cost. Studying MOND is somewhat taboo among physicists; Dr. McGaugh is considered, at best, a well-meaning but misguided scientist and, at worst, \"a crackpot,\" he said. He has been accused of \"cheating\" by painting the existence of dark matter as debatable rather than as settled science.... \nDr. McGaugh has responded with his own cutting remarks about the ignorance of the scientific community. But he empathizes, too. \"The hardest thing I have ever done, really, is to admit that I was wrong to be so sure it had to be dark matter,\" he said. MOND was never meant to become the theme of his career. \n\"I wish it weren't,\" he said. \"Because people hate me.\"\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 23:49",
-    "published_at": "2026-12-27T23:49:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Home Assistant Gets an Official Cross-Platform Installer",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370714",
-    "description": "Home Assistant launches a free, open-source installer for Linux, Windows, and macOS, simplifying setup on Raspberry Pi, mini PCs, and Proxmox.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370714",
-    "date": "Dec 27, 2026 22:23",
-    "published_at": "2026-12-27T22:23:01Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
-    "link": "https://hardware.slashdot.org/story/26/12/27/2115238/tonga-bets-on-new-electricity-source-underwater-volcano-power?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "The Pacific Island nation of Tonga is considering an underwater power plant to harness heat from an undersea volcano. IEEE Spectrum reports:\n\nThe proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator [where it will heat pressurized CO2 that spins a turbine, generationg electricity] which travels to shore via an undersea cable... \n\nIn late 2027, [Seattle-based startup Endurance Energy] plans to install a 2-megawatt system 40 to 50 kilometers from Tonga's main island of Tongatapu, in the Tonga Volcanic Arc. If all goes well, the group will install up to six of these systems over the next few years with a total capacity of up to 12 MW — enough to cover around 80% of the peak electricity demand of the 74,000 inhabitants on Tongatapu. But first the company must work through an engineering setback: A September test of Endurance's largest pilot project, a 100-kilowatt system off the coast of Oregon, stopped producing power just seconds after it started due to multiple component failures... a software bug triggered the system's battery to shut down. Then, during a reboot, a small defect in the insulation of one cable let seawater in, shorting two wires. \n\nThe article notes that an undersea power plant \"comes with risks of its own, such as destruction by an undersea volcanic eruption.\" And even some experts doubt undersea power plants can be cost-competitive.\n\n\nStill, other groups have been exploring the idea of offshore geothermal. A 2023 assessment found geothermal potential along the United Kingdom Continental Shelf in the North Sea. And in 2024, the U.K.-based petroleum producer EnQuest found that its Magnus drilling platform in the same region could be reconfigured for geothermal.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 21:36",
-    "published_at": "2026-12-27T21:36:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "9to5Linux Weekly Roundup: December 27th, 2026",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370713",
-    "description": "9to5Linux Weekly Roundup for December 27th 2026, brings news about Linux 7.4, MX Linux 25.4, HandBrake 1.12, PorteuX 3.0, Darktable 5.8, SparkyLinux 8.5, GNU Linux-libre 7.4, Finnix 252, Mixxx 2.6, Kali Linux 2026.4, Mesa 26.3.3, Distrobox 2.0, DietPi 10.10, LibreOffice 26.8.4, qBittorrent 5.3.2, and more.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370713",
-    "date": "Dec 27, 2026 20:56",
-    "published_at": "2026-12-27T20:56:41Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s",
-    "link": "https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "\"The Windows 3.1 source code has been leaked,\" reports Tom's Hardware, \"and is available for anyone to download and pore over after grabbing it via archive.org.\" \n\nThe 647.2 megabyte file of the 1990s-era operating system is a CD image in a .zip container described as a \"raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.\"\n\nWe also noticed some jokes about the very public sex life of Donald Trump, and a swipe at [Microsoft developer/Valve cofounder] Gabe Newell for being \"sneaky....\" There are remarks about \"Magic sh*t\" in LIBINIT.ASM, and some blurb about being \"as sneaky as gaben\" in a clipboard routine in Write.\nProbably the most unhinged thing found so far is the LUNCH.N test data file for WinHelp. It is 158,000+ characters full of gibberish, jokes, and profanity. It includes rambling sections about Donald Trump sex scandals, suggests there is evidence showing Elvis is alive, and jokes about \"BillG's love child.\" Thus, this source code isn't just of interest to developers and retro enthusiasts; it is a social document, a raw capture of a geek's stream of consciousness encapsulating February 1992. \n\nIf you aren't of a certain age, you may be wondering why Windows 3.1 is on an IBM OS/2 CD image. It is there because Microsoft and IBM were partners at the time, with the latter licensing Windows code to provide that all-important app compatibility within OS/2. However, we don't know much about the source of this archive.org CD which seems to contain a largely unmodified Windows 3.1 source tree from March 1992, preserved in 1997. It clearly wasn't an ordinary OS/2 CD, but likely a developer copy.\n\n\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 27, 2026 20:36",
-    "published_at": "2026-12-27T20:36:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
     "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
-    "link": "https://www.phoronix.com/review/intel-jay-linux",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370715",
     "description": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
-    "guid": "https://www.phoronix.com/review/intel-jay-linux",
-    "date": "Dec 27, 2026 20:09",
-    "published_at": "2026-12-27T20:09:00Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
-    "link": "https://feed.itsfoss.com/link/24361/17577468/yourflix",
-    "description": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
-    "guid": "6b312530f97c850001997dce",
-    "date": "Dec 27, 2026 17:01",
-    "published_at": "2026-12-27T17:01:12Z",
-    "image": "https://itsfoss.com/content/images/2026/12/yourflix-home.jpg",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370715",
+    "date": "Dec 28, 2026 01:56",
+    "published_at": "2026-12-28T01:56:37Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
   }
 ]
