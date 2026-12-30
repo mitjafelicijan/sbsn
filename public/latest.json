@@ -1,5 +1,110 @@
 [
   {
+    "title": "This Open-Source KVM Hypervisor Does Shared Storage Better Than Proxmox",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370753",
+    "description": "See how ZSvirt handles shared SAN storage, thin provisioning, and snapshots better than native Proxmox shared LVM in my home lab testing.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370753",
+    "date": "Dec 30, 2026 03:58",
+    "published_at": "2026-12-30T03:58:49Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Leaked Audio Reveals Meta AI Chief's Stark Predictions About Humanity's Future",
+    "link": "https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "An anonymous reader quotes a report from The New York Times: In recent months, Mark Zuckerberg, the co-founder and chief executive of Meta, has repeatedly argued that the leading artificial intelligence labs should work to empower human workers rather than replace them (alternative source). But at a private event this past summer, Alexandr Wang, Meta's chief A.I. officer, discussed the impact of A.I. in very different terms. Speaking to a room filled with start-up founders, Mr. Wang, 29, said that in the coming years, technologies built by Meta and other tech giants would make entrepreneurs like them obsolete. \"It will become apparent to everyone in this room at some point that capitalism is a false aim, and that what we need to actually make society go well requires something that looks quite different from starting a company with an idealistic goal,\" he said during a retreat this summer for Silicon Valley start-up founders, according to a recording obtained and independently verified by The New York Times.\n \nDuring a wide-ranging, 45-minute discussion laced with profanity and a slur, Mr. Wang -- whom Mr. Zuckerberg handpicked last year to lead the Meta Superintelligence Labs -- repeatedly described A.I. as a technology that would replace human workers and potentially damage society. \"We will all recognize that obviously the A.I. is going to be better at making money than us,\" he told the gathered entrepreneurs. \"We're such retards. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans.\" Mr. Wang said he joined Meta because the company was among a small number of A.I. labs that would soon control the global economy. He had developed a \"sinking feeling,\" he said, that these tech giants would become a \"siphon\" that \"slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow.\"\n \nHe felt that he could either \"be left as a skeleton, as a dry bone, after that process is complete,\" or join one of the leading A.I. companies and \"be part of the most important event in the history of humanity.\" As he moved into Meta, Mr. Wang said, he aimed to \"completely disempower\" the people who oversaw the company's existing A.I. work, which he called a \"shit show,\" and replace them with a new team of researchers poached from companies like OpenAI and Google. [...] At the retreat, Mr. Wang focused many of his remarks on future economic shifts caused by A.I., which, he said, will generate so much wealth that governments will be transformed into welfare states. The people of the world, he added, will need new ways of making themselves relevant in a society dominated by A.I. Shortly after the Times published its report, Wang apologized on social media for his language, calling it \"totally dumb and wrong and that's on me.\"\n \n\"I also understand people might see these statements as confirming all of their worst opinions of me and AI,\" he continued. \"I was specifically asked to explore provocative scenarios about the future of AI in a small private setting and challenge the group's thinking. The NYTimes used excerpts that are clearly taken out of context. As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab. I remain incredibly optimistic about what AI can unlock for people around the world, and have spoken extensively about the positive effects on personal empowerment that products like Muse can have. Our main focus at Meta is about empowering individuals and the people who use our products every day.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 30, 2026 03:30",
+    "published_at": "2026-12-30T03:30:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware \u0026 Driver Fixes",
+    "link": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
+    "description": "The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw some significant work land for enhancing its ability to boot on modern hardware and fixing various driver issues...",
+    "guid": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
+    "date": "Dec 30, 2026 00:45",
+    "published_at": "2026-12-30T00:45:43Z",
+    "source": "phoronix.com",
+    "source_url": "https://www.phoronix.com/"
+  },
+  {
+    "title": "Labwc 0.20.4 Wayland Compositor Adds Cursor Auto-Hiding, New Fullscreen Controls",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370757",
+    "description": "Labwc 0.20.4 Wayland compositor adds automatic cursor hiding, new fullscreen actions, configurable drop indicators, and multiple stability fixes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370757",
+    "date": "Dec 30, 2026 00:29",
+    "published_at": "2026-12-30T00:29:10Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Best IRC Clients for Linux in 2026: Desktop, Terminal, and Web Picks",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370761",
+    "description": "Compare 15 IRC clients for Linux, from WeeChat and Halloy to web chat that needs no install. Pros, cons, and a comparison table. Updated October 2026.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370761",
+    "date": "Dec 29, 2026 23:04",
+    "published_at": "2026-12-29T23:04:33Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
+    "title": "Firefox, the Little Browser That Could, Now Drives an $800 Million Business",
+    "link": "https://news.slashdot.org/story/26/12/29/2136254/firefox-the-little-browser-that-could-now-drives-an-800-million-business?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that Firefox gained more than 8 million users thanks to browser \"choice screens\" mandated by the EU's Digital Markets Act. In environments where users don't get that kind of choice, \"we saw a lot of market declines,\" Enzor-DeMeo admitted. \"We saw a lot of kind of what I would call 'dark pattern' designs go up, right? So you upgrade from Windows 10 to 11, and suddenly, there's a little chat box that says 'runs best on Edge.' I lost a million users when that happened.\"\n \nThe report notes that Mozilla now has 205 million monthly active users and is targeting more than $800 million in revenue in 2027, up from $783 million in 2025. From the report: In the U.S., Mozilla's Firefox has only a 3% share. Oddly, in Europe, Firefox has 5%. Why the bump? Partly because Europe requires browser choice to be a competitive market. Under the Digital Markets Act, device makers are required to offer users a \"choice screen\" so that when users buy new devices, they have to affirmatively select the browser they want, rather than being pushed into the ones the manufacturers want.\n \n\"We've gained over 8 million users just from the DMA,\" Mozilla CEO Anthony Enzor-DeMeo told Fortune recently. (He just completed his first full year as CEO of Mozilla, having replaced Laura Chambers, who remains a board member.) \"What is bad is when people don't choose what happens to their data, that they are somewhat kind of opted into deceptive practices, and so what the DMA does, in my view, is really just remind people that you have a choice, like you can choose to do what you want,\" Enzor-DeMeo said.\n \n[...] Caring about what users actually want -- and giving them choices over it -- has turned out to be a decent business for Mozilla. The company has 205 million monthly active users. Last year its total revenue was $783 million. Next year, Enzor-DeMeo is aiming for over $800 million, from an employee headcount of under 1,000. \"We were in a listening mode for a while,\" he said. \"There was a lot of criticism over Gemini and Copilot kind of getting shoved down users' throats when they didn't want it, and so we built [AI] in a separate mode\" that users can use, control, ignore -- or switch off. \"I think, you know what, we're seeing it pay off.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 23:00",
+    "published_at": "2026-12-29T23:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Wyoming Governor Declares State of Emergency, Deploys National Guard After Cyberattacks",
+    "link": "https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Wyoming Gov. Mark Gordon declared a state of emergency and mobilized the National Guard following a series of AI-assisted cyberattacks on state government systems, including a \"very sophisticated\" attack on Christmas morning. Officials confirmed that hackers stole residents' personal information and disrupted the state's payroll system, delaying payments to vendors and contractors. ABC News reports: \"Since the first wave of attacks in early December, we can now confirm that some personal information has been taken,\" Gordon said at a news conference Monday. \"This is an ongoing investigation, still in the discovery phase, which means we do not yet have a full understanding of everything that has happened.\" Wyoming officials said a cyberattack on Dec. 20 hit the state's payroll system, prompting delays in payments to state vendors and contractors.\n \n[...] Jeff Clines, director of Wyoming's Enterprise Technology Services (ETS), said at Monday's news conference that his department has been working \"around the clock\" to contain the hacking incidents, restore affected services and fortify systems against future cyberattacks. He said the attacks on Dec. 25 and Dec. 20 targeted the state's web infrastructure and websites, and that hackers attempted to steal machine tools used to protect sensitive web traffic.\n \nGordon said he was mobilizing a small group of state National Guard members to support the response to the cybersecurity incidents. He said the federal Cybersecurity and Infrastructure Security Agency (CISA) is assisting the state's Department of Homeland Security in the investigation. \"We recommend staying alert for unusual activity across your accounts and being cautious of unexpected emails, text messages or phone calls asking for personal information,\" Gordon advised state residents. \"Unhappily, individual vigilance in this regard is now a sign of our times.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 22:00",
+    "published_at": "2026-12-29T22:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Congress Summons Five Tech CEOs To Testify on AI Safety",
+    "link": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei have agreed to testify before Congress on AI safety (alternative source) in one of the first hearings of the new Democratic-led Congress. On February 9, 2027, lawmakers are expected to grill the executives on their companies' growing dominance and willingness to support federal regulations, including mandatory third-party safety audits and AI \"kill switches.\" The New York Times reports: The committee's members have already introduced several bills aimed at bolstering the safety of A.I. models, securing technology supply chains and restraining the most powerful systems from launching cyberattacks.\n \n\"The American people want Congress to establish rules of the road for A.I., and we are ready to deliver strong, enforceable guardrails,\" Representative Frank Pallone, Democrat of New Jersey, who is the incoming chair of the committee, said in a statement. \"I'm hopeful these companies will be a productive part of that process.\"\n \nThe hearing is a first step in what is expected to be increased congressional scrutiny over A.I. amid growing concerns about the technology's ability to go rogue and enable hackers. Voters in the midterms overwhelmingly chose candidates -- many of them Democrats -- who said they supported more regulation of the technology.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 21:00",
+    "published_at": "2026-12-29T21:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Open-Source Linux Project Nearly Triples Battery Life On M4 Max MacBook Pro",
+    "link": "https://news.slashdot.org/story/26/12/29/1758206/open-source-linux-project-nearly-triples-battery-life-on-m4-max-macbook-pro?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
+    "description": "The open-source Aurora Silicon project has reduced power consumption by 32% to 64% on a 16-inch M4 Max MacBook Pro running Linux. \"Compared to the existing Aurora Silicon based off of Linux 7.4, light desktop usage time almost doubled from 18.1 to 32.7h, video playback time nearly tripled from 11.3 to 31.6h, and intensive scrolling with a page moving constantly at 120 FPS also yielded nearly a triple jump, from 6.4 to 17.5h,\" reports Tom's Hardware. From the report: The bulk of the improvements came from judicious adjustments that keep GPU usage at a bare minimum under many scenarios, though background task scheduling and hardware sleep states also got substantial work. This kind of improvement almost always comes with some performance catch, but the author at least tested 3D performance using glmark2 and recorded the same score of 4962 pre- and post-optimization. One measurement is not an extensive test, but it's good news nonetheless. The code changes mainly touch upon a significant number of hardware drivers, but interestingly, there are even fixes for the Mesa backend and Hyprland compositor.\n \nThe tests were performed on an M4 Max 16-inch MacBook Pro, but there's a fair chance that at least some of the patches could improve battery life on other M-series Macs as well. There's yet no word on if and when these patches will make it into mainline branches of the Linux kernel and associated software.\n\n\n\n\n\nRead more of this story at Slashdot.",
+    "guid": "",
+    "date": "Dec 29, 2026 20:00",
+    "published_at": "2026-12-29T20:00:00Z",
+    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+    "source": "slashdot.org",
+    "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Labwc 0.20.4 Wayland Compositor Released with New Options and Bug Fixes",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370758",
+    "description": "Labwc 0.20.4 wlroots-based window-stacking compositor for Waylan is now available for download with new abilities and several bug fixes.",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370758",
+    "date": "Dec 29, 2026 19:33",
+    "published_at": "2026-12-29T19:33:17Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Get Ready For AI In Your Brain",
     "link": "https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "Sam Altman and Elon Musk have long championed \"the merge,\" the idea that humans must integrate with AI to remain relevant as machine intelligence advances. Both have co-founded companies developing brain-computer interfaces (BCIs) that could allow people to interact with AI through thought alone, joining a growing number of Silicon Valley startups racing to make that vision a reality. An anonymous reader shares an article from Wired: BCIs work by translating brain signals into computer commands so that a user can move a computer cursor or robotic limb using just their thoughts. Raw brain signals are noisy and complex. Until recently, engineers used linear algebra and basic machine learning algorithms to isolate specific patterns and sort through the enormous amounts of brain data generated by commercial brain chips like the ones that Musk's Neuralink and other companies have developed. AI has changed this -- it is, those in the field say, the essential engine needed to make BCIs work.\n \nAs models get better at interpreting brain signals, the interfaces will get more natural and intuitive, something that should happen with increasing speed, given the dizzying pace at which AI is improving. This could help enhance the quality of life for people with severe physical disabilities, the current focus of Neuralink and other BCI companies. But Musk has said before that he expects brain implants to become widespread. \"It's like a Fitbit in your skull,\" he said in 2020, when he revealed his company's device.\n \nOf course, it's unlikely that even Musk's superfans will be signing up in droves to connect to Grok via elective brain surgery -- and many tech founders don't think so either. That's why a growing number of startups are racing to build headsets, headbands, hats, and earbuds to decode your brain signals instead. One of those, New York-based Synaptrix Labs, unveiled tech in September showing a person controlling a computer cursor with their thoughts -- no implant required. Its CEO and cofounder, Aryan Govil, tells me \"everyone will have a BCI\" in the not-so-distant future. Another company, Sabi, is creating a sensor-laden hat to translate internal thoughts into text prompts for AI chatbots.\n \nCurrently, wearable neurotech just isn't as good as implanted hardware. Electrical signals get weaker and distorted as they travel through the skull and skin, meaning that noninvasive sensors capture a much blurrier picture of brain activity than implants. Here's where AI comes in again. Developers of wearable interfaces are building large AI models with many, many hours of brain recordings to pick out useful signals from the noise. These datasets of neural recordings will need to be really large, and building them will take time. But the end state is a wearable capable of decoding neural signals -- essentially, a mind-reading gadget.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -158,17 +263,6 @@
     "source_url": "https://lxer.com/"
   },
   {
-    "title": " Open-source Linux project nearly triples battery life on M4 Max MacBook Pro ",
-    "link": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
-    "description": " Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package. ",
-    "guid": "KG9QATpBtK8o4pDiSKYqyb",
-    "date": "Dec 29, 2026 11:30",
-    "published_at": "2026-12-29T11:30:00Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/HjhMwnj3Fwy3sJNnJvkDRX-1920-80.jpg",
-    "source": "tomshardware.com",
-    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
-  },
-  {
     "title": "Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations",
     "link": "https://www.phoronix.com/news/Ur-Project-PGO-LTO",
     "description": "Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice performance gains achieved with Intel's former Clear Linux project, The Ur Project is also making extensive use of compiler optimization techniques as they recently outlined in a new blog post...",
@@ -285,6 +379,16 @@
     "source_url": "https://www.gamingonlinux.com/"
   },
   {
+    "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370729",
+    "description": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370729",
+    "date": "Dec 29, 2026 09:16",
+    "published_at": "2026-12-29T09:16:52Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6",
     "link": "https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6/",
     "description": "Linux on the PlayStation 5 has evolved with the ps5-linux project releasing version 2.6 bringing much enhanced support for different firmware versions.Read the full article on GamingOnLinux.",
@@ -326,6 +430,16 @@
     "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
     "source": "slashdot.org",
     "source_url": "https://slashdot.org/"
+  },
+  {
+    "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370740",
+    "description": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of \"low-hanging fruit\"…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370740",
+    "date": "Dec 29, 2026 06:18",
+    "published_at": "2026-12-29T06:18:54Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
   },
   {
     "title": "Rsync 3.5.3 Released With Security Fixes, SHA-3 Checksum Support",
@@ -380,6 +494,16 @@
     "source_url": "https://slashdot.org/"
   },
   {
+    "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370736",
+    "description": "Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370736",
+    "date": "Dec 28, 2026 23:54",
+    "published_at": "2026-12-28T23:54:18Z",
+    "source": "lxer.com",
+    "source_url": "https://lxer.com/"
+  },
+  {
     "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
     "link": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
     "description": "OpenAI has added live iPhone and iPad app previews to Codex Cloud, allowing users to describe an app in ChatGPT, test it, and request changes without ever touching a Mac. 9to5Mac reports: \"Add backflips to my iOS game\" is the prompt in OpenAI's demo. Codex edits Tricks.swift and adds a Flip button to a snowboarding game called Powderline. The player takes over, steers the snowboarder up a ramp, and taps Flip in midair. That's good for 500 points. If the button is a stretch for your thumb, you can ask Codex to move it and try the jump again.\n \nAccording to OpenAI's support document, the preview runs in a browser and supports a subset of Apple's SwiftUI. Opening the private link in your chat won't install the app on your iPhone. You'll still need a Mac running Xcode to build, sign, and install the native app. Apple added Codex to Xcode back in February.\n\n\n\n\n\nRead more of this story at Slashdot.",
@@ -412,241 +536,13 @@
     "source_url": "https://slashdot.org/"
   },
   {
-    "title": "Seagate Apologizes For Destroying YouTuber's Rare Cyberpunk SSD",
-    "link": "https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Seagate has apologized and offered to replace YouTuber Avrona's limited-edition Cyberpunk 2077 SSD after destroying it during a failed data recovery attempt. The company had promised to return the drive's custom RGB heatsink regardless of the outcome, but ultimately discarded both components, refused further compensation, and closed the support case. VideoCardz.com reports: Released in 2021, the Cyberpunk 2077 edition of the FireCuda 520 was limited to just 2,077 units. The 1TB PCIe 4.0 SSD featured a custom yellow heatsink with RGB lighting. Avrona originally paid over $300 for the drive, but obtaining another one today would reportedly cost around $1,000.\n \n[...] While Avrona welcomed Seagate's response, he questioned whether customers without a public platform would receive the same treatment. His original story received more than 21,000 upvotes on Reddit and attracted coverage from multiple hardware media outlets.\n \nThe YouTuber has outlined five issues with Seagate's handling of his case that he wants the company to address. According to Avrona, senior staff at Seagate are aware of the situation. Seagate's public statement confirms that a replacement drive is being arranged. However, the statement does not specify whether it will be another Cyberpunk 2077 edition with the original custom heatsink.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 28, 2026 21:00",
-    "published_at": "2026-12-28T21:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "OpenWrt and RISC-V at the core of Seeed Studio’s industrial smart goggles",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370719",
-    "description": "OpenWrt and a 64-bit RISC-V software environment underpin Seeed Studio’s reGoggles, a wearable platform currently under development for industrial AI applications. Its hardware includes a 12MP camera, three microphones, two speakers, and modular interfaces for additional cameras and sensors. The reGoggles A1011 implements a dual-chip architecture consisting of an Allwinner V881M3-WB2 application…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370719",
-    "date": "Dec 28, 2026 20:19",
-    "published_at": "2026-12-28T20:19:44Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-    "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
-    "description": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of \"low-hanging fruit\" that now calls into question the future of the staging area...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-Staging",
-    "date": "Dec 28, 2026 20:15",
-    "published_at": "2026-12-28T20:15:06Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "A pause for man-pages maintenance",
-    "link": "https://lwn.net/Articles/1116771/",
-    "description": "Alejandro Colomar, the maintainer of the Linux man pages (among other\nthings), has let it be known\nthat support for this work has dried up.\n\n\n\tI'm sorry, but I cannot sustain this work economically any more,\n\tand will temporarily and indefinitely stop working on both the\n\tLinux man-pages project and the shadow project.\n\n\nHopefully some new support will come along and that important work can\ncontinue.",
-    "guid": "https://lwn.net/Articles/1116771/",
-    "date": "Dec 28, 2026 20:09",
-    "published_at": "2026-12-28T20:09:02Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "Slashdot Asks: What Everyday Task Has Been Needlessly Complicated by Technology?",
-    "link": "https://ask.slashdot.org/story/26/12/28/1852215/slashdot-asks-what-everyday-task-has-been-needlessly-complicated-by-technology?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "A viral LinkedIn post seems to have struck a nerve with consumers increasingly frustrated by the number of smartphone apps, online accounts, and personal information required to perform everyday tasks that were once entirely analog. \"I don't want to 'download the app' to pay for parking,\" reads the post, shared by business executive Carl Pendragon. \"I don't want to 'create an account' to see a menu. I don't want to 'provide feedback' on a 30-second interaction. I just want to exist in the physical world without a digital leash.\"\n \n\"I YEARN for the simple, practical, logical days where not everything was a transaction paid with the currency of personal information,\" wrote one LinkedIn user.\n \n\"Surely there are more worthwhile applications for artificial intelligence than making it increasingly complicated to park a car or order lunch,\" added another. \"Progress ought to be measured by how much we improve the human condition, not simply by how much of it we digitize.\"\n \nWhat everyday task has been needlessly complicated by technology? Please take a moment to provide feedback on your experience....\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 28, 2026 20:00",
-    "published_at": "2026-12-28T20:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Optimize Zram Setup For High RAM Systems (\u003e8GB RAM)",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370720",
-    "description": "Due to recent AI development, memory hardware has become either scarce or expensive. In such a scenario we want to optimize our usage of what we actually have instead of replacing or upgrading. In this guide, we optimize our RAM capacity by upgrading the zram configuration on Fedora Linux systems by tuning it for better…",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370720",
-    "date": "Dec 28, 2026 19:12",
-    "published_at": "2026-12-28T19:12:48Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
-    "link": "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Singapore has charged cloud computing firm Megaspeed International with allegedly conspiring to illegally transfer 576 servers containing Nvidia's advanced AI chips to another Singaporean company. The servers were worth $161.8 million. The Associated Press reports: The Singapore case, which has been adjourned to Feb. 22, adds to mounting legal scrutiny of Megaspeed. The company also has been named in a U.S. criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies.\n \nU.S. prosecutors earlier this month accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers. Megaspeed has not been charged in the U.S. case.\n \nMegaspeed was previously led by Alice Huang, a businessperson whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November. U.S. officials have said they believe she was a Chinese intelligence asset. He was reinstated by the company's board less than two weeks later after intervention by U.S. President Donald Trump.\n \nThe Singapore case does not involve violations of U.S. export controls. Singapore police allege Megaspeed conspired with another Singapore company, Aperia International, to illegally transfer 576 servers containing Nvidia chips to Superphi Pte. Ltd. Aperia and its related company, Aperia Cloud Services (II) Pte. Ltd., were charged earlier this year with fraud by false representation concerning false declarations made during the purchase of the servers, the statement said. Superphi, also based in Singapore, was separately charged last month over its alleged illegal acquisition of the servers from Aperia in 2024.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 28, 2026 19:00",
-    "published_at": "2026-12-28T19:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
-    "link": "https://slashdot.org/story/26/12/28/1758224/ai-agents-complicate-the-lives-of-human-customer-support-staff?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "Personal AI agents designed to save consumers time by requesting refunds, managing subscriptions, and negotiating bills are creating new headaches for human customer service representatives, Bloomberg reports. While AI agents accounted for less than 1% of 5.7 million customer service interactions analyzed by Cresta, workers say the bots routinely struggle with identity verification, fabricate excuses, and repeatedly initiate chats when unsuccessful. Their persistence could also backfire on companies that deliberately make it difficult to cancel services, forcing them to absorb the cost of dealing with bots that never get frustrated enough to give up. From the report: This persistence is no small thing in the customer service industry, [says James Bednar, vice president of product and innovation at customer experience outsourcing firm TTEC Holdings Inc]. It's hardly a secret that some companies (though not TTEC clients, he insists) engineer friction into the process, making it deliberately difficult to cancel or change plans. And of course, many of them deploy their own frustratingly impenetrable AI systems to weed out customers' questions and complaints before they ever reach a human who can actually help them. But AI agents, Bednar says, \"will happily ride out all the friction.\" Now it's those companies who could wind up absorbing the cost of those time-sucking processes, as they pay human customer service agents to work through issues that never get resolved.\n \nAnother uncanny aspect of the job, call center workers say, is keeping up the act that they're talking to a human, even when it's clear they're not. According to Cresta's data, the vast majority of AI agents don't introduce themselves as such, and some won't cop to it even when asked. Many customer service representatives in large call centers get graded on their etiquette, and the standards are based on how they treat human customers. Straying too far from the carefully crafted guidelines can negatively impact those scores. \"There are times in which I want to be like, \"I know I'm talking to a bot. I know you're not so-and-so,' but you have to remain professional,\" [says Connor Dietrich, a TTEC \"fan support agent\"].\n \nAnd yet, companies are growing increasingly aware that all of those formalities are ultimately time wasted. \"If it reaches a scale where it becomes a significant portion of the volume, there has to be a different treatment,\" [says Mike Lytle, chief commercial officer of the Americas at TP, another global provider of customer support services]. Despite the challenges and peculiarities, there are real upsides to the arrival of AI agents in call centers. For one, they are endlessly, exceedingly polite. \"For a contact center agent that deals with frustrated customers on a regular basis, the AI agent might be a pleasant interlude in their day,\" Bednar says. Dietrich doesn't disagree: \"They always do say thank you.\"\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 28, 2026 18:00",
-    "published_at": "2026-12-28T18:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "9 Events That Defined 2026 for Ubuntu",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370722",
-    "description": "Ubuntu's Year 2026 in highlight: Fiddling with AI, battling DDoS attacks and shaky community flavors.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370722",
-    "date": "Dec 28, 2026 17:54",
-    "published_at": "2026-12-28T17:54:41Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Oracle To End Support For All But One Version of Solaris",
-    "link": "https://developers.slashdot.org/story/26/12/28/1532246/oracle-to-end-support-for-all-but-one-version-of-solaris?utm_source=rss1.0mainlinkanon\u0026utm_medium=feed",
-    "description": "An anonymous reader quotes a report from The Register: Oracle is days away from supporting only one version of its venerable Solaris operating system. [...] sometime next month users of Solaris versions 10 and 11.3 will only be able to access \"sustaining support\" which includes access to existing updates but doesn't include any new software. That will leave Oracle maintaining just Solaris 11.4, for which it continues to pump out SRUs -- albeit at the slower pace of two a quarter, instead of the previous monthly cadence. The 100th Solaris 11.4 SRU should land in the second half of 2027.\n \n[Gartner VP analyst Alessandro Galimberti] thinks some users will stick around. \"Customers looking at migrating off a Solaris estate, shouldn't drink the Kool-Aid of a single SaaS vendor or default blindly to the cloud,\" he said. \"Upfront migration incentives can be tempting, but the recurring cost of keeping apps aligned with the fast lifecycle imposed by most of those platforms can break the long-term business case.\" When Oracle bought Sun Microsystems for $7.4 billion in 2009, Larry Ellison's vision was to sell customers everything from the hardware to the applications running on it. The industry largely went the way of commodity x86 hardware and Linux, but Solaris gave many of its existing customers little reason to jump ship. Its backward compatibility and Solaris Zones virtualization technology meant businesses could keep running custom applications written decades earlier.\n \nIn 2017, Oracle scrapped plans for Solaris 12 and made deep cuts to its Solaris team, opting instead to deliver monthly updates. Extended support for Solaris 10 and 11.3 runs out in January 2027, but those willing to upgrade to Solaris 11.4 have another decade of support ahead of them. The Register notes that Oracle has committed to maintaining it through 2037. Meanwhile, work continues on illumos, the open-source successor to OpenSolaris.\n\n\n\n\n\nRead more of this story at Slashdot.",
-    "guid": "",
-    "date": "Dec 28, 2026 17:00",
-    "published_at": "2026-12-28T17:00:00Z",
-    "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-    "source": "slashdot.org",
-    "source_url": "https://slashdot.org/"
-  },
-  {
-    "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-    "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
-    "description": "Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6 Mac Mini while in this article are our first benchmarks of the Apple M6 on Linux.",
-    "guid": "https://www.phoronix.com/review/apple-m6-macos-linux",
-    "date": "Dec 28, 2026 16:51",
-    "published_at": "2026-12-28T16:51:43Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370727",
-    "description": "Reading about Linux and Kubernetes only takes you so far. iximiuz Labs gives you real machines to break and fix, and you have until December 31 to pay once and keep access. Highly recommended.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370727",
-    "date": "Dec 28, 2026 16:44",
-    "published_at": "2026-12-28T16:44:15Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "[$] File descriptors with strings attached",
-    "link": "https://lwn.net/Articles/1114754/",
-    "description": "A process that possesses a file descriptor can normally read from or write\nto it, depending on how the file was opened.  But holding a file descriptor\nalso enables a wide range of other actions, including reopening it with\ndifferent access modes, ioctl()\ncalls, rebinding sockets, and more.  When file descriptors are passed from\none process to another, the process that creates the descriptor may not\ntrust the recipient with all of those capabilities.  Josef Bacik has put\ntogether a proposed\nmechanism that allows the holder of a file descriptor to attach \"seals\"\nthat restrict the actions that can be performed on that descriptor.",
-    "guid": "https://lwn.net/Articles/1114754/",
-    "date": "Dec 28, 2026 16:15",
-    "published_at": "2026-12-28T16:15:06Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": " Unreleased Nintendo Switch 2 homebrew said to put PC games on the console ",
-    "link": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
-    "description": " Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers. ",
-    "guid": "o4d5UfJHzpMgXQZMwLUtb6",
-    "date": "Dec 28, 2026 15:35",
-    "published_at": "2026-12-28T15:35:12Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/7FPZ7Ej5NfEUrbJ6f3w59c-1920-80.jpg",
-    "source": "tomshardware.com",
-    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
-  },
-  {
-    "title": "OpenSSH 10.7 Is Out with Security Fixes, Post-Quantum Cryptography Enhancements",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370734",
-    "description": "OpenSSH 10.7 open-source implementation of the SSH protocol is now available for download with important security fixes, post-quantum cryptography enhancements, and more.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370734",
-    "date": "Dec 28, 2026 15:34",
-    "published_at": "2026-12-28T15:34:36Z",
-    "source": "lxer.com",
-    "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "OpenSSH 10.7 released",
-    "link": "https://lwn.net/Articles/1116736/",
-    "description": "OpenSSH\n10.7 has been released with \"an unprecedented number of bug\nfixes\".\n\n\n\tThis release also constitutes the OpenSSH project's initial\n\tresponse to the growing uncertainty about classical cryptography,\n\tespecially Finite Field cryptography and Elliptic Curve\n\tcryptography in 256-bit prime fields. Our focus is to facilitate\n\tthe move to post-quantum cryptography as quickly as possible, to\n\tprefer interim classical algorithms with increased security margin\n\tfor cases where this is not immediately practical and to accelerate\n\tdeprecation of classical algorithms, starting with those with the\n\tleast security margin.\n\n\nThe list of changes is long and includes some new cryptographic algorithms,\nalong with lots of fixes and general tightening of security.",
-    "guid": "https://lwn.net/Articles/1116736/",
-    "date": "Dec 28, 2026 15:12",
-    "published_at": "2026-12-28T15:12:20Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
-    "title": "I Made Kitty Terminal Behave Like Guake and Quake",
-    "link": "https://feed.itsfoss.com/link/24361/17577994/kitty-drop-down-terminal",
-    "description": "Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely. ",
-    "guid": "6b2c12b7f97c85000198b338",
-    "date": "Dec 28, 2026 14:56",
-    "published_at": "2026-12-28T14:56:00Z",
-    "image": "https://itsfoss.com/content/images/2026/12/kitty-drop-down.webp",
-    "source": "itsfoss.com",
-    "source_url": "https://itsfoss.com/"
-  },
-  {
-    "title": " Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo ",
-    "link": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
-    "description": " Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what. ",
-    "guid": "p8yPFU2H5KsbVBboHfhRpj",
-    "date": "Dec 28, 2026 14:50",
-    "published_at": "2026-12-28T14:50:00Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/Kb7ipLjAkMtvShGfbBHACf-1920-80.jpg",
-    "source": "tomshardware.com",
-    "source_url": "https://www.tomshardware.com/software/operating-systems/linux"
-  },
-  {
-    "title": "Security updates for Monday",
-    "link": "https://lwn.net/Articles/1116733/",
-    "description": "Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), Slackware (bind, floppy, lz4, nethack, and stunnel), SUSE (avahi, ca-certificates-mozilla, cosign, distribution, freerdp, glibc, grub2, ImageMagick, json-glib, kernel, kubernetes, kubernetes-old, kubernetes1.23, kubernetes1.24, ldb, samba, sssd, talloc, tevent, libimobiledevice, librelp, libsndfile, libsoup, open-vm-tools, perl-Net-SSLeay, perl-XML-LibXML, psqlODBC, python-tornado, samba, sssd, talloc, tevent, shadow, spamassassin, strongswan, valkey, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (anacron, php8.1, pillow, sudo, and vim).",
-    "guid": "https://lwn.net/Articles/1116733/",
-    "date": "Dec 28, 2026 14:12",
-    "published_at": "2026-12-28T14:12:43Z",
-    "source": "lwn.net",
-    "source_url": "https://lwn.net"
-  },
-  {
     "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
-    "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
-    "description": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...",
-    "guid": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
-    "date": "Dec 28, 2026 14:01",
-    "published_at": "2026-12-28T14:01:48Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
-    "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
-    "description": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy...",
-    "guid": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
-    "date": "Dec 28, 2026 13:24",
-    "published_at": "2026-12-28T13:24:40Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
-  },
-  {
-    "title": "Asahi Linux Gets Linux Booting on Apple M5 Macs",
-    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370703",
-    "description": "Asahi Linux reports early Apple M5 boot support, hardware-accelerated virtualization on M3 Macs, and improved MacBook trackpad handling.",
-    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370703",
-    "date": "Dec 28, 2026 13:19",
-    "published_at": "2026-12-28T13:19:08Z",
+    "link": "https://lxer.com/module/newswire/ext_link.php?rid=370733",
+    "description": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term…",
+    "guid": "https://lxer.com/module/newswire/ext_link.php?rid=370733",
+    "date": "Dec 28, 2026 21:29",
+    "published_at": "2026-12-28T21:29:40Z",
     "source": "lxer.com",
     "source_url": "https://lxer.com/"
-  },
-  {
-    "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
-    "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
-    "description": "A few days ago I wrote about a Microsoft engineer optimizing the Linux boot process for many-core systems. That yielded some nice speed-ups for the smp_init() time for the kernel function bringing up secondary CPU cores during the system boot process. Another recently merged patch is nearly halving that SMP init time, again thanks to Microsoft...",
-    "guid": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
-    "date": "Dec 28, 2026 13:05",
-    "published_at": "2026-12-28T13:05:59Z",
-    "source": "phoronix.com",
-    "source_url": "https://www.phoronix.com/"
   }
 ]
