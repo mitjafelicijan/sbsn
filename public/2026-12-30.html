@@ -434,6 +434,458 @@
             <div class="grid">
                 
                 <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370781" target="_blank">Kali Linux 2026.4 Released with GNOME 51, Kernel 7.2, and Fresh Security Tools</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 22:21 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Kali Linux 2026.4 is now available as the final release of the year from the OffSec team. Arrived right before the holidays, this solid update brings GNOME 51, an updated Linux kernel, Raspberry Pi improvements, and five brand-new security tools.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://it.slashdot.org/story/26/12/30/193202/26-year-old-linux-glibc-flaw-grants-hackers-root-access?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">26-Year-Old Linux glibc Flaw Grants Hackers Root Access</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 22:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>Security researchers at Wakefield used AI agents to discover a 26-year-old vulnerability in the GNU C Library (glibc) that allows unprivileged local users to gain root access without a password on most major Linux distributions, including Ubuntu, Debian, Fedora, RHEL, and Arch Linux. &#34;Alpine Linux (which uses the musl C standard library instead of glibc), minimal Ubuntu server/cloud images without language packs, and most standard container images that typically omit localization files are not affected,&#34; notes BleepingComputer. From the report: Tracked as CVE-2026-136270 and dubbed &#34;glib*hit,&#34; this high-severity vulnerability affects Linux devices with glibc (version 2.32 or newer, or with backported 2020 parser changes) and language translations installed. Wakefield security researchers Yigit Colakoglu, Toon Kling, Ozgun Kultekin, and Taha Biyikli found the issue last month using AI agents to test character-set handling and write a proof-of-concept exploit that hasn&#39;t been released yet.
+ 
+[...] The bug stems from the OUTPUT_CHARSET environment variable, which allows users to choose the text encoding for error messages when running privileged (setuid) programs such as su, sudo, passwd, and umount. Normally, text in computer memory ends with an invisible &#34;stop sign&#34; so the system knows where the message finishes, but when an attacker forces the program to translate its error message into UTF-7 (an obsolete, decades-old Unicode text encoding), the translator accidentally turns that stop sign into ordinary letters. This causes the program to keep reading past the end of the message into neighboring memory that contains commands planted by the attacker to gain full administrator access without a password.
+ 
+&#34;The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation,&#34; the CVE ID advisory explains. &#34;The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.&#34; Wakefield reported the issue on November 11, and glibc released an official patch on December 8 that blocks OUTPUT_CHARSET in secure execution mode. Administrators should update the glibc library immediately through their Linux distribution&#39;s package manager. 
+Thanks to ancient Slashdot reader Equuleus42 for sharing the findings.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/EndeavourOS-Triton" target="_blank">EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 21:08 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Before closing out the year, EndeavourOS is out with its new &#34;Triton&#34; release that brings a variety of improvements to this Arch Linux based distribution...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://yro.slashdot.org/story/26/12/30/1853253/snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Snap To Pay Up To $500 Million, Overhaul Platform In US Teen Safety Harm Settlement</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 20:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>An anonymous reader quotes a report from Reuters: Snap will pay up to $500 million to settle claims by a majority of US states that the Snapchat operator designed its social media platform to addict children and misled the public about its safety. Snap also agreed to a broader overhaul of its platform for users aged 13 to 17 over the next 10 years.
+ 
+Snap&#39;s shares rose 3.3% to $5.77 in late morning trading after news of the settlement with 33 states, four territories and Washington, DC. It came four months after Facebook and Instagram operator Meta Platforms reached a similar, larger settlement with most states. Court approval is required. Several states that sued Snap are not participating in the settlement and their litigation will continue.
+ 
+[...] As part of the agreement, there will be daily time limits on users under 18, restrictions on nighttime access, fewer notifications during school hours and greater parental control. Snap agreed to shorter time limits if rivals would agree to join the agreement. The Santa Monica, California-based company also agreed to improve age verification, and give parents access to information regarding their children&#39;s friendship lists and group chats. It did not admit wrongdoing in agreeing to settle.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/review/nvidia-nouveau-eoy2026" target="_blank">Open-Source Nouveau &#43; NVK Around 60% The Performance Of NVIDIA&#39;s Driver For 2026</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 18:45 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370770" target="_blank">TW-offline-installer-x86_64.iso and Unattended Tumbleweed installation on bare metal</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 18:15 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Booting directly from the USB stick and running an immediate local installation via the Agama 26 Web UI can sometimes result in a black, unresponsive screen. To avoid this dead end, switch the Agama 26 Web UI to terminal mode immediately after booting by pressing CTRL&#43;ALT&#43;F3. The console will display the DHCP IP address assigned to the target machine (for example, 192.168.0.24) along with the auto-generated root password for the Live environment. From a secondary workstation (such as 192.168.0.17), open a web browser, navigate to http://192.168.0.24, and log in using that generated password.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://yro.slashdot.org/story/26/12/30/0254205/china-expands-ban-on-bitcoin-mining-machines?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">China Expands Ban On Bitcoin Mining Machines</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 18:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>Despite banning cryptocurrency mining in 2021, China remains the world&#39;s third-largest Bitcoin mining hub, accounting for 11.7% of the global hashrate as of October. Now, the country is proposing to expand the ban to include manufacturing, importing, selling, storing, repairing, and modifying mining machines, as well as operating mining pools and running mining software. CoinDesk reports: The National Development and Reform Commission (NDRC), the state agency that sets China&#39;s industrial policy, opened public comment on Dec. 22 on a draft notice clarifying what counts as &#34;virtual currency mining.&#34; [...] The list opens with &#34;including but not limited to,&#34; which leaves regulators room to add more.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026/" target="_blank">Here&#39;s the most played SteamVR games of 2026</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 17:31 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1430750568id30494gol.webp">
+                    
+                    <p>With Valve&#39;s Best of 2026 page up (but not all of it finalised yet), we can see what was popular for VR gamers on Steam.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://feed.itsfoss.com/link/24361/17578837/local-ai-weekly-16" target="_blank">Local AI Weekly #16: Small Enough to Keep</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 16:39 | 
+                        Source: <a href="https://itsfoss.com/" target="_blank">itsfoss.com</a>
+                    </div>
+                    
+                    <img src="https://itsfoss.com/content/images/2026/12/local-ai-weekly-1.png">
+                    
+                    <p>A 27B model in a 6GB file. Speech-to-text in under 40MB. An image generator hiding inside a font. AI models are getting small enough to keep on your own disk.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/GNU-Hurd-Q3-2026" target="_blank">GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 16:39 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>While Q4 is drawing to a close tomorrow, the Q3 status report was published today for the GNU Hurd open-source project...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets" target="_blank">Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 16:19 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen/" target="_blank">SteamVR Base Stations will live on thanks to Bigscreen</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 16:17 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/2089873568id30493gol.webp">
+                    
+                    <p>With Valve and others moving away from Base Stations for VR tracking, replacements were going to get difficult - but Bigscreen announced they will sell them.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source/" target="_blank">Thick As Thieves from OtherSide Entertainment goes open source</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 16:06 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/192006400id30492gol.webp">
+                    
+                    <p>OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Math&#39;s &#39;Grand Unified Theory&#39; May Be Partly Solved</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 16:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>An anonymous reader quotes a report from Scientific American: An anonymous GitHub user who employed artificial intelligence has posted a claimed proof of an unprecedented swath of the Langlands program. This program is an expansive set of mathematical conjectures posed in the 1960s by mathematician Robert Langlands and is often referred to as the &#34;grand unified theory of mathematics.&#34; [...] The new proof claims to prove the connection for the case of all &#34;general linear groups,&#34; referring to a massive set of the conjectured links between the automorphic and number theory worlds.
+ 
+[...] The GitHub post includes a &#34;README&#34; file that contains a short (269-character) description of the math contents. Its fragmented style is unmistakably reminiscent of Levent Alpoge, the Anthropic mathematician who proved the Riemann hypothesis, math&#39;s most famous open problem, in November. There is already widespread speculation on social media that Alpoge is behind the proof.
+ 
+Above the description, epitaphlike, are inscribed the dates &#34;12/25/66-12/25/26.&#34; Langlands formulated the basis of his program while on a Christmas break from Princeton University, where he then worked, in 1966, exactly 60 years ago. Alpoge wrote lovingly about Langlands on the latter&#39;s birthday on X in 2025. &#34;We used to practice Turkish by chatting math in his (/ Einstein&#39;s) office,&#34; wrote Alpoge, who earned his Ph.D. in math at Princeton University, down the street from the Institute for Advanced Study, where Langlands has been affiliated since mid-1972. (Albert Einstein also worked at the institute from 1933 until his death in 1955.)
+ 
+As of this morning, an independent AI-assisted audit of the nearly 100-gigabyte, 18-million-line GitHub drop by Massachusetts Institute of Technology mathematician Andrew Sutherland had found no errors in the proof, but that assessment is ongoing. &#34;This is something that people saw as being really far in the future,&#34; says Hector Pasten, a mathematician at the Pontifical Catholic University of Chile and the country&#39;s National Center for Artificial Intelligence.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-Input" target="_blank">Old Input Keypads &amp; Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 15:53 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Linux 7.5 input subsystem updates include the removals of some old device drivers...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai/" target="_blank">Electronic Arts and Sony both now use user data to help train AI</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 15:39 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/629711050id30491gol.webp">
+                    
+                    <p>For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lwn.net/Articles/1107829/" target="_blank">[$] Paperless-ngx: a document-management system</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 14:55 | 
+                        Source: <a href="https://lwn.net" target="_blank">lwn.net</a>
+                    </div>
+                    
+                    <p>Has the paperless office come any closer to a reality since LWN last covered the topic ten years
+ago? The perfect solution hasn&#39;t arrived yet, but document-management system Paperless-ngx, which evolved from 
+its parent projects Paperless
+and Paperless-ng, has
+moved the ball forward. It offers a number of features for managing scanned
+documents, such as optical character recognition (OCR), tagging, full-text
+search, and automation based on events like document updates
+(workflows). Paperless-ngx lends itself well to ingesting documents in bulk with
+minimal user intervention.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lwn.net/Articles/1117028/" target="_blank">Three stable kernels for Wednesday</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 13:59 | 
+                        Source: <a href="https://lwn.net" target="_blank">lwn.net</a>
+                    </div>
+                    
+                    <p>Greg Kroah-Hartman has announced the release of the 6.12.124, 6.6.167, and 6.1.197 stable kernels. He has also explained
+why there was no -rc announcement ahead of their release:
+
+
+I was trying to take it a bit easy over the holiday break, but the
+constant &#34;why isn&#39;t this CVE fix in this older LTS kernel release yet&#34;
+emails finally wore me down.  These releases all contain a few handfuls
+of known kernel bugfixes that have all been in newer kernel releases
+(i.e. 6.18.y and newer) and so users of those kernels have benefited
+from those fixes.  But for those odd users who still rely on the older
+LTS releases for some reason, here&#39;s some releases for these issues that
+you are now free to upgrade to in order to feel better (you can just
+ignore the other few hundred unfixed CVEs in those trees for some reason
+just fine allowing yourself to stick to these old kernel trees, so hey,
+whatever makes you sleep better...)
+
+Anyway, that&#39;s why these are out, and yes, anyone still using these LTS
+kernels should update in order to get these fixes.  Normal -rc stable
+release cycles will resume next week when we start to dig out under the
+huge onslaught of the -rc1 merge window (I count over 2500 cc: stable
+patches so far in that release, with I&#39;m sure more to come...)
+
+
+</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lwn.net/Articles/1117027/" target="_blank">Security updates for Wednesday</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 13:50 | 
+                        Source: <a href="https://lwn.net" target="_blank">lwn.net</a>
+                    </div>
+                    
+                    <p>Security updates have been issued by Debian (exim4, ruby-mustache, and samba), Fedora (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval, and seamonkey), Gentoo (glibc), Mageia (aide, armagetron, graphicsmagick, imagemagick, oath-toolkit, openssl, plexus-utils, webkit2, and zoneminder), Slackware (glibc and openssh), SUSE (blosc2-devel, chromedriver, corepack24, cpp7, dcmtk, glibc, grub2, helm, kernel, kubernetes1.24, kubernetes1.27, kubernetes1.28, kyverno, minidlna, openssh, perl, perl-timedate, perl-yaml-tiny, python-opentelemetry-api, python-urllib3, python-urllib3_1, and python313-pydantic-settings), and Ubuntu (condor, cryptsetup, sqlite3, and ukui-control-center).</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370763" target="_blank">OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 13:03 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>OBS Studio 33.1 open-source video recording and live streaming software is now available for download with support for VST3 filters on audio sources and support for ASIO devices.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Signal&#39;s Meredith Whittaker Warns AI Could End Private Messaging Within Two Years</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 13:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>Signal Foundation President Meredith Whittaker warned in an interview with The Verge that Signal and other messaging apps could lose their ability to provide &#34;meaningful privacy&#34; within a year or two if tech companies continue integrating AI agents directly into operating systems. Whittaker said the underlying architecture &#34;looks a lot like malware,&#34; giving AI agents sweeping permissions to access private messages, store their contents, and transmit them to remote servers without ever having to break the encryption protecting them.
+ 
+When asked by Patel to explain the privacy risks posed by AI agents, Whittaker walked through a seemingly innocuous use case advertised on billboards in Times Square: having Meta&#39;s AI assistant, Muse, plan your birthday party. Whittaker said: So, to let it plan your birthday party, how does it do that? What does it need to be able to do that? Well, it needs to be able to drive your browser to search for a restaurant. It needs to be able to have access to your credit card to make that Resy reservation. Muse needs to be able to have access to your calendar to be like: what days would work for this party? It needs to know where you&#39;re located, and it needs, in this scenario, access to your Signal contacts and your Signal messages to text back and forth with your group chats in order to figure out what day might work for your friends, and everything else around planning.
+ 
+That access to your Signal is what we&#39;ve called breaking the blood-brain barrier of the operating system and application. Suddenly, the protection for Signal data is not our robust encryption, which is post-quantum protected and safe; it is whatever that agent decides to do with the data that they are pulling out of Signal. Maybe it&#39;s storing it in a database on your phone, sending it offsite to a server for LLM processing and inference, or possibly falling prey to a prompt injection that transfers that data into malicious hands.
+ 
+Ultimately, what we&#39;re talking about with these agents is a very dangerous technical architecture. It has extremely pervasive permissions, so root-level permissions for the Unix people, and it has the ability to reach into multiple data sources across the file system, use that data for whatever it wants, send it offsite, and do that without explicitly asking your permission. On AI agents resembling malware, Whittaker said: ... [A]n agent that stops to ask permission is not really an agent. There&#39;s a paradigmatic issue here, right? An agent that can&#39;t access any of your data because it&#39;s hyper-private is not a very useful agent. So the promise of an agent at its core is a promise that is ultimately turning over the keys to a technical system that, when you look at it from a software architecture perspective, looks a lot like malware, right? It burrows right into the heart of everything, has access to everything, and can sort of exfiltrate or do whatever it wants with what it has access to... Whittaker said Signal has already taken steps to block screenshots on iOS and Android to prevent AI assistants from accessing private conversations, though similar protections remain limited on macOS and some Samsung devices. She called on Apple, Google, and Microsoft to give developers the ability to explicitly prohibit both native and third-party AI agents from accessing sensitive application data.
+ 
+&#34;We have a very simple request, and it&#39;s that we need a robust opt-out that Signal developers can flip to say no AI access,&#34; Whittaker said, acknowledging that it may require &#34;re-architecting the way operating systems work&#34; to enforce such restrictions. Asked whether tech companies would voluntarily implement these protections without regulation, she responded: &#34;I think if the financial sector, or other sectors, begin to push hard enough, perhaps. But it&#39;s going to be a fight again because that is their data collection platform.&#34;
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts" target="_blank">Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 11:56 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, &#34;I really like these patches, so I&#39;m merging it asap.&#34; I like them too as another nice performance win for Linux 7.5...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Niri-26.12-Released" target="_blank">Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 11:37 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370764" target="_blank">Top 10 distros of 2026</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 11:16 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Wrapping up the year, Distro of the Week rates all the distros it has reviewed in 2026 and comes up with its top 10 distros of the year . . . with perhaps one glaring error.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan" target="_blank">NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 11:11 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/stonegate-is-an-immersive-first-person-sword-and-sorcery-rpg-in-the-spirit-of-the-early-2000s-classics/" target="_blank">Stonegate is an immersive, first-person sword-and-sorcery RPG in the spirit of the early 2000s classics</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 11:00 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/718689310id30489gol.webp">
+                    
+                    <p>Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-Ceph" target="_blank">Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 10:57 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/peel-apart-the-entire-planet-in-the-upcoming-co-op-incremental-peel-the-earth/" target="_blank">Peel apart the entire planet in the upcoming co-op incremental Peel the Earth</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 10:52 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1461390742id30488gol.webp">
+                    
+                    <p>Peel the Earth is an amusing sounding co-op incremental game, where you&#39;re tasked with stripping away the land from the entire planet.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.gamingonlinux.com/2026/12/the-rebels-is-a-free-pocket-sized-colony-builder-about-the-american-revolutionary-war/" target="_blank">The Rebels is a free pocket-sized colony builder about the American Revolutionary War</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 10:31 | 
+                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
+                    </div>
+                    
+                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/432510185id30487gol.webp">
+                    
+                    <p>Made originally for the Godot Wild Jam #100, The Rebels looks like a great addition to your library if you like strategy colony sims and it&#39;s free.Read the full article on GamingOnLinux.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://feed.itsfoss.com/link/24361/17578671/linux-distros-2026" target="_blank">9 Linux Distros That Made It Big in 2026</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 09:14 | 
+                        Source: <a href="https://itsfoss.com/" target="_blank">itsfoss.com</a>
+                    </div>
+                    
+                    <img src="https://itsfoss.com/content/images/2026/12/2026-linux-distros.png">
+                    
+                    <p>2026 was almost the year of Linux on the desktop. Here are the distros that got the most eyeballs.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">SpaceX Plans &#39;Lunarlink&#39; Satellite Network Around Moon</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 08:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>SpaceX is seeking U.S. approval for a constellation of 605 satellites called Lunarlink that would provide connectivity on the lunar surface and in the space between Earth and the moon. The company compared using Lunarlink on the moon to using its Starlink satellite internet service on Earth. Reuters reports: The proposed Lunarlink communications network would include 288 satellites orbiting the moon to serve the surface and 317 in the space between the Earth and the moon, for crews on Starship and other spacecraft, according to an application filed with the Federal Communications Commission on Monday. The filing did not disclose the projected cost of the network or how it would be financed. SpaceX said Lunarlink would reduce the cost of lunar operations in the next few years.
+ 
+The service is designed to complement Starlink, the lucrative satellite internet business that has become one of SpaceX&#39;s main revenue drivers. The application, which needs FCC approval, does not say when the satellites would be launched. SpaceX said each satellite would be designed to last up to five years.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370721" target="_blank">Introducing Hacktron Supply Chain</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 07:42 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>See which new CVEs are exploitable in your code, with evidence by file and line, and fix them with a pull request from Hacktron.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370750" target="_blank">Linux 7.5 Speeding Up IOremap, vmalloc &amp; vmap With Contiguous Memory</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 05:52 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked…</p>
+                </article>
+                
+                <article>
                     <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370753" target="_blank">This Open-Source KVM Hypervisor Does Shared Storage Better Than Proxmox</a></h2>
                     <div class="meta">
                         Dec 30, 2026 03:58 | 
@@ -465,6 +917,16 @@ He felt that he could either &#34;be left as a skeleton, as a dry bone, after th
 
 
 Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370754" target="_blank">NTFS3 Driver Sees Fixes &amp; New Improvements With Linux 7.5</a></h2>
+                    <div class="meta">
+                        Dec 30, 2026 02:17 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software…</p>
                 </article>
                 
                 <article>
@@ -544,6 +1006,16 @@ Read more of this story at Slashdot.</p>
                 </article>
                 
                 <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370759" target="_blank">NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026</a></h2>
+                    <div class="meta">
+                        Dec 29, 2026 21:02 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end look with the newest driver options with all testing atop CachyOS Linux.</p>
+                </article>
+                
+                <article>
                     <h2><a href="https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Congress Summons Five Tech CEOs To Testify on AI Safety</a></h2>
                     <div class="meta">
                         Dec 29, 2026 21:00 | 
@@ -620,6 +1092,16 @@ Read more of this story at Slashdot.</p>
                 </article>
                 
                 <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370752" target="_blank">Zlib Modernization Off To A &#34;Good Start&#34; In Linux 7.5, More Coming In Linux 7.6</a></h2>
+                    <div class="meta">
+                        Dec 29, 2026 18:10 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib&#39;s DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn&#39;t been updated in many years but thankfully there&#39;s a new maintainer stepping into the role for getting the code updated. The initial updates to Zlib have been merged for Linux 7.5 with more expected to follow in…</p>
+                </article>
+                
+                <article>
                     <h2><a href="https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Anthropic Removes Claude Feature That Silently Scanned Your Devices</a></h2>
                     <div class="meta">
                         Dec 29, 2026 18:00 | 
@@ -689,471 +1171,6 @@ Meanwhile, Chinese lenders are preparing to adopt post-quantum cryptography (PQC
 
 
 Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370747" target="_blank">Asahi Linux Progress Report</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 15:06 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>The Asahi Linux project has published its year-end progress report alongside Linux 7.4, bringing early M5 boot support, M3 KVM virtualization, and major trackpad and audio fixes.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/review/linux-graphics-eoy2026" target="_blank">NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 15:00 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end look with the newest driver options with all testing atop CachyOS Linux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lwn.net/Articles/1113887/" target="_blank">[$] In-place memory conversion for confidential VMs</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 14:20 | 
-                        Source: <a href="https://lwn.net" target="_blank">lwn.net</a>
-                    </div>
-                    
-                    <p>Confidential computing—the use of hardware to keep virtual-machine (VM)
-memory private from the host—was a popular topic at KVM Forum 2026, accounting for about a
-fifth of the talks. This article covers two back-to-back presentations on
-in-place conversion of memory pages (between private and shared) for
-confidential VMs, the mechanisms for tracking this state, and the kernel and
-QEMU work that remains.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lwn.net/Articles/1116900/" target="_blank">Security updates for Tuesday</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 14:10 | 
-                        Source: <a href="https://lwn.net" target="_blank">lwn.net</a>
-                    </div>
-                    
-                    <p>Security updates have been issued by Debian (condor, imagemagick, mariadb, pound, and xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and wide-dhcpv6), Mageia (libnfs and sudo), Red Hat (container-tools:rhel8 and gvisor-tap-vsock), SUSE (cockpit, cockpit-machines, cosign, distribution, freerdp, frr, google-extension-manager, google-guest-agent, json-glib, kernel, libmodulemd, librelp, libsndfile, libssh, netpbm, openssh, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-tornado6, samba, strongswan, tomcat10, Trento and related packages, and xdg-desktop-portal), and Ubuntu (charls, curl, jpeg-xl, and rsyslog).</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026" target="_blank">13 Best FOSS Linux Apps I Came Across in 2026</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 14:09 | 
-                        Source: <a href="https://itsfoss.com/" target="_blank">itsfoss.com</a>
-                    </div>
-                    
-                    <img src="https://itsfoss.com/content/images/2026/12/opensource-linux-apps-i-discovered-in-2026-1.png">
-                    
-                    <p>From a new email client to new office suite, here are the FOSS apps for Linux desktop we discovered in 2026.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/ludusavi-can-now-automatically-back-up-your-saves-when-you-quit-a-game-plus-better-wine-support/" target="_blank">Ludusavi can now automatically back up your saves when you quit a game, plus better Wine support</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 13:19 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1938280878id30486gol.webp">
-                    
-                    <p>Ludusavi is a free and open source backup tool for PC game saves, and with the latest main release it&#39;s now quite a lot smarter and even more useful.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-NTFS3" target="_blank">NTFS3 Driver Sees Fixes &amp; New Improvements With Linux 7.5</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 13:13 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software...</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz/" target="_blank">Torpedia is a new submarine colony management game from RocketWerkz</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 12:52 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1744074361id30485gol.webp">
-                    
-                    <p>RocketWerkz are making some pretty interesting stuff including GRUNTZ, Kitten Space Agency and now Torpedia being the latest.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow/" target="_blank">Grow and automate a farm in the upcoming incremental The Farm Must Grow</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 12:40 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/119558408id30484gol.webp">
-                    
-                    <p>The developer said to think of The Farm Must Grow a bit like Factorio meets Cookie Clicker, and they have sold me on it already.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370731" target="_blank">OpenSSH 10.7 Released With an Unprecedented Number of Bug Fixes</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 12:10 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>OpenSSH 10.7 is out with new cryptographic defaults, expanded post-quantum support, and an unprecedented number of bug fixes.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/news/Ur-Project-PGO-LTO" target="_blank">Ur Project Achieving Up To 54% Faster Performance With -O3, PGO &#43; LTO Optimizations</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 11:22 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice performance gains achieved with Intel&#39;s former Clear Linux project, The Ur Project is also making extensive use of compiler optimization techniques as they recently outlined in a new blog post...</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5" target="_blank">Zlib Modernization Off To A &#34;Good Start&#34; In Linux 7.5, More Coming In Linux 7.6</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 11:11 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib&#39;s DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn&#39;t been updated in many years but thankfully there&#39;s a new maintainer stepping into the role for getting the code updated. The initial updates to Zlib have been merged for Linux 7.5 with more expected to follow in Linux 7.6...</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">PlayStation&#39;s Updated Privacy Policy Allows AI Training With No Apparent Opt-Out</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 11:00 | 
-                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
-                    </div>
-                    
-                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
-                    
-                    <p>Sony has updated its PlayStation privacy policy to allow it to train AI models on players&#39; personal information without offering a dedicated opt-out. &#34;The rules took effect in late September, yet many users were only emailed nearly three months later,&#34; notes Notebookcheck. To make matters worse, the policy leaves out which data it may use for training and states that continuing to use PlayStation services counts as accepting the updated terms. From the report: Those changes also merge PlayStation&#39;s older region-specific privacy policies into a single global document, keeping extra country-specific details only where local laws require them. Until now, none of those versions mentioned AI. Archived copies reviewed by Inven Global show that Sony&#39;s previous US policy from March 2026 only covered developing and optimizing user interfaces or game performance, and earlier UK and Japanese editions used similar wording. At the time of writing, PlayStation&#39;s Kazakhstan page still hosted an older Version 9.3 policy with the same language under a separate Development section. Version 10 folds that passage into the Services section and expands it to include AI and machine learning.
- 
-The updated wording does not specify which player data can be used for training. Instead, it only refers to personal information, a category that on PlayStation covers voice and text messages (including their content), recorded support calls, user-generated content, gameplay recordings, in-game actions, and error screenshots or videos. Consoles can also save offline session data locally and upload it the next time they connect to the internet.
- 
-Players who want to keep their data out of AI training do not have a dedicated opt-out. PlayStation&#39;s privacy settings only let users limit personalized ads and purchase recommendations, certain device data, marketing emails, social and content sharing, and voice data for Chat Transcription. Outside of those controls, Sony says it only processes personal information when it has a lawful basis depending on the user&#39;s country, alongside extra privacy rights in the policy&#39;s regional sections.
-
-
-
-
-
-Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2" target="_blank">Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 10:58 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>A big surprise this year was Con Kolivas returning to Linux kernel development in maintaining his various out-of-tree patches. He revived his &#34;-ck&#34; patchset and his work on the MuQSS scheduler that evolved from his former Brain F*** Scheduler initiative. Out for the holidays is an updated -ck patchset with the latest MuQSS scheduler improvements...</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap" target="_blank">Linux 7.5 Speeding Up IOremap, vmalloc &amp; vmap With Contiguous Memory</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 10:45 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked...</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370728" target="_blank">I Priced My Home Lab in the Cloud and Got a $94,000 Reality Check</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 10:44 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>I calculated my home lab cost compared to AWS cloud infrastructure and got a $94,000 annual reality check. Here&#39;s how the numbers stack up.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate/" target="_blank">JSAUX revealed the Steam Machine Chargeplate</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 10:32 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/74168615id30483gol.webp">
-                    
-                    <p>Based on a design from the community (with full approval) JSAUX recently revealed the upcoming Steam Machine Chargeplate.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world/" target="_blank">PESTBOUND looks like Project Zomboid with a destructible voxel world</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:54 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/48464605id30482gol.webp">
-                    
-                    <p>PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I&#39;m super keen for this one.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/openmw-0-52-0-lets-morrowind-modders-create-new-skills-weather-and-schools-of-magic/" target="_blank">OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:44 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/795405831id30481gol.webp">
-                    
-                    <p>OpenMW 0.52.0 is out now for the incredible open source Morrowind game engine remake, bringing even more advanced modding features.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods/" target="_blank">Brotato workshop gets disabled due to the rise of malicious mods</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:34 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1762714634id30480gol.webp">
-                    
-                    <p>Oh dear, modding games is getting increasingly risky due to people adding malicious code - with the Brotato developers suspending Steam Workshop for now.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11/" target="_blank">GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:26 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp">
-                    
-                    <p>GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370729" target="_blank">The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:16 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy…</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6/" target="_blank">Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:16 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/286690971id30478gol.webp">
-                    
-                    <p>Linux on the PlayStation 5 has evolved with the ps5-linux project releasing version 2.6 bringing much enhanced support for different firmware versions.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.gamingonlinux.com/2026/12/open-source-infinity-engine-remake-gemrb-0-9-6-brings-faster-smarter-pathfinding/" target="_blank">Open source Infinity Engine remake GemRB 0.9.6 brings faster, smarter pathfinding</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 09:08 | 
-                        Source: <a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a>
-                    </div>
-                    
-                    <img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/462693874id30477gol.webp">
-                    
-                    <p>GemRB 0.9.6 has released for the Infinity Engine remake to run classic RPGs like Baldur&#39;s Gate, Planescape: Torment and more.Read the full article on GamingOnLinux.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370738" target="_blank">Gitea 29 Released With Over 150 Security Fixes, Merge Queues</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 07:44 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>Gitea 29 is out with over 150 security fixes, merge queues, immutable releases, automated project boards, and improved code reviews.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Scientists Discover Cosmic &#39;Giant Ring&#39; That May Be Too Big To Exist</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 07:00 | 
-                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
-                    </div>
-                    
-                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
-                    
-                    <p>Astronomers have discovered a massive cosmic structure dubbed the &#34;Giant Ring&#34; that appears to surround the previously discovered Big Ring and extend from the Giant Arc. The finding could have &#34;profound implications for cosmology&#34; and &#34;may then indicate a potential challenge to the assumption of homogeneity,&#34; said study authors Alexia M. Lopez and Roger G. Clowes of Lancashire University. &#34;The huge size and intriguing ring-like morphology become hard to explain within our standard cosmological model.&#34; From a report: [The authors] report evidence for the Giant Ring, published in Monthly Notices of the Royal Astronomical Society. Their analysis identifies a ring-shaped arrangement of galaxies and quasar absorption systems at a cosmic distance corresponding to a redshift of approximately 0.8. [...] The researchers identified the Giant Ring as a prediction before any visual inspection of the data, which strengthens the statistical case for taking the result seriously.
- 
-[...] The finding&#39;s real weight lies in what it asks cosmologists to explain. The standard cosmological model rests partly on the cosmological principle: the assumption that, at sufficiently large scales, matter is distributed uniformly across the universe. Lopez and Clowes argue the Giant Ring&#39;s scale and geometry are difficult to account for within that framework. They present this as a possible implication of the finding, not a settled rejection of the model. [...]
- 
-If the structure is confirmed, it will add weight to an ongoing debate about whether the cosmological principle holds at the largest observable scales. A confirmed Giant Ring would increase pressure on an already active debate about whether the cosmological principle holds at the largest observable scales. That question remains open, and the Giant Ring is now part of the evidence demanding an answer.
-
-
-
-
-
-Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370740" target="_blank">Linux Staging Area&#39;s Future Unknown With Running Out Of Low-Hanging Fruit</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 06:18 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>The Linux kernel&#39;s staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of &#34;low-hanging fruit&#34;…</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370741" target="_blank">Rsync 3.5.3 Released With Security Fixes, SHA-3 Checksum Support</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 04:51 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>Rsync 3.5.3 fixes two daemon security vulnerabilities, addresses multiple data loss bugs, and adds SHA-256 and SHA-3 transfer checksums.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 03:30 | 
-                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
-                    </div>
-                    
-                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
-                    
-                    <p>An anonymous reader quotes a report from Ars Technica: Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher&#39;s properties brings up a lightly branded &#34;503 Service Unavailable&#34; message from the site&#39;s Fastly content delivery network saying &#34;Backend is unhealthy.&#34; (This is the CDN telling visitors that its connectivity health check to Springer-Nature&#39;s origin server or servers is failing, which is what would happen if the origin is offline.)
- 
-A statement on the company&#39;s LinkedIn page is slightly more forthcoming. &#34;Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident,&#34; it reads. &#34;The team has proactively suspended some systems for security reasons while they investigate.&#34; By &#34;some systems,&#34; they apparently mean anything involving serving web pages. The suspension has not only taken down the journal content, but also the systems that researchers use to submit papers and handle their peer review, which will presumably create a considerable hiccup in the publishing pipeline. (The site that provides the press with embargoed early access to publications is also down.) There&#39;s no word on when service might be restored. An automated response from Nature&#39;s press office indicated staff wouldn&#39;t return until January 4.
-
-
-
-
-
-Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370742" target="_blank">Classic Linux app CoverGloobus is back as a GNOME extension</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 03:17 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>Remember CoverGloobus, the themeable music widget that put album art, player controls and track info on your Linux desktop back in the early 2010s? Well, it’s back – kinda. Platter revives CoverGloobus as a GNOME Shell extension, complete with 82 classic themes bundled inside (including a couple that I made back in 2009 – not that I was asked if it was okay to redistribute them, tsk). The…</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-USB" target="_blank">USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The &#34;Gadget Driver Mess&#34;</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 01:47 | 
-                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
-                    </div>
-                    
-                    <p>Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Claude Desktop Quietly Ran Hidden System Checks On Users&#39; PCs</a></h2>
-                    <div class="meta">
-                        Dec 29, 2026 00:00 | 
-                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
-                    </div>
-                    
-                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
-                    
-                    <p>Anthropic&#39;s Addy Osmani, who works on Claude Code, has confirmed that the company quietly shipped a device inspection module called &#34;Umber Finch&#34; to some Claude Desktop users to help &#34;catch account farms and people who resell access to Claude.&#34; Osmani said the module doesn&#39;t read users&#39; Claude conversations and has since been disabled, adding that the company would disclose more about how it works if it moves beyond the testing phase. Neowin reports: In an analysis of Umber Finch conducted by X user WildVariable01, the module performed 153 system queries and generated a report containing 136 fields. It collects tons of information about your system, including location and language settings, unique device identifiers, computer hardware information, network and proxy information, user activity, Windows system and security status, virtual machine and cloud server environments, client and runtime environment, and Claude Code CLI information.
- 
-The Umber Finch module was uncovered using LiteLoaderCC, a tool created by a Chinese user (likely WildVariable01) who faced multiple account bans by Anthropic. The tool allows users to run plugins like Anti-Check, which detects things like Umber Finch and tells you what is being sent off to Anthropic.
-
-
-
-
-
-Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370736" target="_blank">Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon</a></h2>
-                    <div class="meta">
-                        Dec 28, 2026 23:54 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6…</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Codex Cloud Lets You Preview iPhone Apps Without a Mac</a></h2>
-                    <div class="meta">
-                        Dec 28, 2026 23:00 | 
-                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
-                    </div>
-                    
-                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
-                    
-                    <p>OpenAI has added live iPhone and iPad app previews to Codex Cloud, allowing users to describe an app in ChatGPT, test it, and request changes without ever touching a Mac. 9to5Mac reports: &#34;Add backflips to my iOS game&#34; is the prompt in OpenAI&#39;s demo. Codex edits Tricks.swift and adds a Flip button to a snowboarding game called Powderline. The player takes over, steers the snowboarder up a ramp, and taps Flip in midair. That&#39;s good for 500 points. If the button is a stretch for your thumb, you can ask Codex to move it and try the jump again.
- 
-According to OpenAI&#39;s support document, the preview runs in a browser and supports a subset of Apple&#39;s SwiftUI. Opening the private link in your chat won&#39;t install the app on your iPhone. You&#39;ll still need a Mac running Xcode to build, sign, and install the native app. Apple added Codex to Xcode back in February.
-
-
-
-
-
-Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370737" target="_blank">Slackware-Based Salix 2026.12 Released with Linux Kernel 6.18 LTS, Xfce 4.20</a></h2>
-                    <div class="meta">
-                        Dec 28, 2026 22:38 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>Salix 2026.12 distribution is now available for download as a major release that comes with Xfce 4.20, Linux kernel 6.18 LTS, GRUB bootloader, and a more streamlined installation.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Microsoft CEO Admits He&#39;s Not Convinced AI Is Improving People&#39;s Lives</a></h2>
-                    <div class="meta">
-                        Dec 28, 2026 22:00 | 
-                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
-                    </div>
-                    
-                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
-                    
-                    <p>An anonymous reader quotes a report from Windows Central: Microsoft CEO Satya Nadella has published an article that questions whether the ongoing AI revolution is actually improving the lives of every day people. Using an elaborate Renaissance analogy, Nadella admits he&#39;s not sure that the ongoing advancements in AI technology is going to leave people better off. &#34;I&#39;ve been reading Ada Palmer&#39;s Inventing the Renaissance: The Myth of a Golden Age,&#34; Nadella opens with. &#34;It has me reflecting on how the age of AI will be remembered and, more importantly, how it is being lived.&#34;
- 
-He continues: &#34;I&#39;ll admit now that my own account of this AI moment changes by the day. While often the scaling laws feel like they&#39;re handing us superpowers, I sometimes catch myself wondering whether any of this will actually leave people better off.&#34; AI is becoming more capable with every passing day, but Nadella says that doesn&#39;t automatically mean people today are benefitting from it. &#34;Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.&#34; Nadella argued that realizing AI&#39;s benefits will require rethinking how work gets done and measuring progress against &#34;the real challenges facing people and planet.&#34;
- 
-He cautioned against the belief that &#34;pouring fortunes into more capable models alone will produce better societies,&#34; urging companies to treat AI models and agents as &#34;insider risks&#34; with limited permissions, audit trails, and emergency shutoff mechanisms.
- 
-&#34;We can&#39;t outsource responsibility for what intelligence does on our behalf,&#34; Nadella wrote, calling for greater international cooperation and institutions that learn from AI incidents. &#34;We can&#39;t govern by prophecy or panic.&#34;
-
-
-
-
-
-Read more of this story at Slashdot.</p>
-                </article>
-                
-                <article>
-                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370733" target="_blank">OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports</a></h2>
-                    <div class="meta">
-                        Dec 28, 2026 21:29 | 
-                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
-                    </div>
-                    
-                    <p>OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term…</p>
                 </article>
                 
             </div>
