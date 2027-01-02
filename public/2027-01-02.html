@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAoKCgAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEQAAAAAAARERAAAAAAERIiEQAAAAAiERIRAAAAACEREhEAAAABIRERERAAAAEREiESIAAAARIhEiACAAARERIgAAAgABESIAAiIAEAEiAAAiABEAAgAAIAARAAAAIAIgEQAAAAACACIAAAAAAAARAAAAAAD/HwAA+A8AAOAHAADAAwAAwAMAAMABAACAAQAAgAEAAIAAAAAAAAAAAAAAAAAAAAAAAwAAgA8AAMA/AADg/wAA" rel="icon" type="image/x-icon">
+    <title>/bin/news - January 02, 2027</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.5;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #000;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: -1px;
+        }
+        header a {
+            color: #000;
+            text-decoration: none;
+        }
+        .container {
+            display: flex;
+            gap: 40px;
+        }
+        aside {
+            width: 280px;
+            flex-shrink: 0;
+            position: sticky;
+            top: 20px;
+            align-self: flex-start;
+        }
+        .main-content {
+            flex-grow: 1;
+        }
+        .view-title {
+            margin-top: 0;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+        .grid {
+            column-count: 2;
+            column-gap: 40px;
+        }
+        article {
+            padding: 0;
+            display: inline-block;
+            width: 100%;
+            break-inside: avoid;
+            margin-bottom: 50px;
+        }
+        h2 { font-size: 1.25rem; margin-top: 0; margin-bottom: 10px; }
+        h2 a { text-decoration: underline; }
+        .meta { font-size: 0.85rem; margin-bottom: 15px; }
+        .meta a { }
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+            display: block;
+        }
+        p { margin-bottom: 0; }
+
+		article p::first-letter {
+            text-transform: uppercase;
+        }
+
+         
+        .calendar {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .calendar th, .calendar td {
+            text-align: center;
+            padding: 5px;
+            border: 1px solid #000;
+        }
+        .calendar .today {
+            font-weight: bold;
+            background: #eee;
+        }
+        .calendar a {
+            font-weight: bold;
+        }
+
+        .archive-section {
+            margin-top: 30px;
+        }
+        .archive-year {
+            font-weight: bold;
+            margin-top: 15px;
+            display: block;
+        }
+        .archive-months {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .sources {
+            list-style: disc;
+            padding-left: 20px;
+            margin: 20px 0 0 0;
+            font-size: 0.9rem;
+            word-break: break-all;
+        }
+        .sources li {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 1000px) {
+            .grid { column-count: 1; }
+        }
+        @media (max-width: 768px) {
+            .container { flex-direction: column; }
+            aside { width: 100%; position: static; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">/bin/news</a></h1>
+    </header>
+    
+    <div class="container">
+        <aside>
+            <h3>January 2027</h3>
+            <table class="calendar">
+                <thead>
+                    <tr>
+                        <th>S</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                <a href="2027-01-01.html">1</a>
+                            
+                        </td>
+                        
+                        <td class="today">
+                            
+                                <a href="2027-01-02.html">2</a>
+                            
+                        </td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        
+                        <td class="">
+                            
+                                3
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                4
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                5
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                6
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                7
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                8
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                9
+                            
+                        </td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        
+                        <td class="">
+                            
+                                10
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                11
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                12
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                13
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                14
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                15
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                16
+                            
+                        </td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        
+                        <td class="">
+                            
+                                17
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                18
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                19
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                20
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                21
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                22
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                23
+                            
+                        </td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        
+                        <td class="">
+                            
+                                24
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                25
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                26
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                27
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                28
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                29
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                30
+                            
+                        </td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        
+                        <td class="">
+                            
+                                31
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                        <td class="">
+                            
+                                &nbsp;
+                            
+                        </td>
+                        
+                    </tr>
+                    
+                </tbody>
+            </table>
+
+            <div class="archive-section">
+                <h3>Archives</h3>
+                
+                <span class="archive-year">2027</span>
+                <div class="archive-months">
+                    
+                    <a href="2027-01-01.html">Jan</a>
+                    
+                </div>
+                
+                <span class="archive-year">2026</span>
+                <div class="archive-months">
+                    
+                    <a href="2026-07-08.html">Jul</a>
+                    
+                    <a href="2026-08-01.html">Aug</a>
+                    
+                    <a href="2026-09-01.html">Sep</a>
+                    
+                    <a href="2026-10-01.html">Oct</a>
+                    
+                    <a href="2026-11-01.html">Nov</a>
+                    
+                    <a href="2026-12-01.html">Dec</a>
+                    
+                </div>
+                
+            </div>
+
+            <h3>Sources</h3>
+            <ul class="sources">
+                
+                <li><a href="https://www.gamingonlinux.com/" target="_blank">gamingonlinux.com</a></li>
+                
+                <li><a href="https://itsfoss.com/" target="_blank">itsfoss.com</a></li>
+                
+                <li><a href="https://www.linuxjournal.com/" target="_blank">linuxjournal.com</a></li>
+                
+                <li><a href="https://lwn.net" target="_blank">lwn.net</a></li>
+                
+                <li><a href="https://lxer.com/" target="_blank">lxer.com</a></li>
+                
+                <li><a href="https://www.phoronix.com/" target="_blank">phoronix.com</a></li>
+                
+                <li><a href="https://slashdot.org/" target="_blank">slashdot.org</a></li>
+                
+                <li><a href="https://www.tomshardware.com/software/operating-systems/linux" target="_blank">tomshardware.com</a></li>
+                
+            </ul>
+
+			<h3>About</h3>
+			<p>Automated news aggregator covering Linux and open-source. It
+			fetches, deduplicates, and archives stories every 12 hours from a
+			curated list of feeds.</p>
+			<p><a href="https://github.com/mitjafelicijan/sbsn" target="_blank">github.com/mitjafelicijan/sbsn</a></p>
+		</aside>
+
+        <main class="main-content">
+            <h2 class="view-title">January 02, 2027</h2>
+            <div class="grid">
+                
+                <article>
+                    <h2><a href="https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Will the AI Bubble Pop in 2027?</a></h2>
+                    <div class="meta">
+                        Jan 02, 2027 03:30 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>&#34;Are we in an AI bubble...? 	I would say unambiguously, yes.&#34; 
+
+That&#39;s the opinion of the former chair of America&#39;s Securities and Exchange Commission (from 2021 to 2025) Gary Gensler, speaking earlier this month to Nobel Prize-winning economist Paul Krugman. 
+
+&#34;By the end of 2027, I think that this capital expenditure boom crests and starts to retrench,&#34; Gensler said. &#34;But you know, as well as your listeners know, that often capital markets reprice in advance of economies retrenching.&#34;
+
+ Krugman: I mean, most of the people that I talk to think that this is probably a bubble that ends badly, but you&#39;re much more convinced — or you&#39;ve been much more forthright — in saying that it is a bubble that will end badly. What factors into that...? 
+
+Gensler: I want to, for your listeners, clearly say unambiguously, I also think that AI is the transformative technology of our times, more transformative than even a very important communication technology called the internet. It is that transformative. But we&#39;ve had these transformative technologies before, whether you take 200 years of history from the canals of the 1830s to railroads, electrification, the computer age, the internet, etc. — you pick your favorite of the last 200 years. Our capital markets are really robust, and they lean in and they support a capital investment boom in anticipation of forward revenues. 
+
+And what invariably happens in any one of these cases is that that revenue may come, but it invariably comes later than the investment horizon of the boom. So you put all the fiber optics down in the late 1990s and you find, you know, it&#39;s not used as fast and as widely as you want. You put all the railroad tracks down in the 1870s, and my God, that was one heck of a bubble and burst in the 1870s... 
+
+[T]here&#39;s economists that say it&#39;s a 30% chance of this or a 10% chance of that. I&#39;m just leaning in and saying, no, I think this is pretty clear that the revenues won&#39;t support it in time to justify these investments. And by maybe the end of &#39;27, maybe it&#39;s into 2028, everybody will be looking around and saying, &#34;Wow, we&#39;re only two years away&#34; — in &#39;28, two years away — &#34;from when we need $3 trillion of annual revenue to support the AI factory.&#34; Jensen Huang calls it a factory; I&#39;ll use Jensen Huang&#39;s term: the data centers, the model companies, the chip companies. The AI factory needs a lot of revenues, and there are different estimates. Jared Bernstein has his; loads of people at Brookings and elsewhere. You&#39;ve written extensively about this, Paul, as well, summarizing it. We need to basically have 6 to 8% of our economy flowing from consumers of AI — both businesses and the public — to the AI factory. I just don&#39;t think that&#39;s going to happen... 
+
+By early &#39;26, I started to feel deeply that this is a bubble — not just it might be a bubble — and that it would have a repricing and retrenchment, not simply because of a look at the last 200 years of history, which does influence me. But it was looking at the financing of it, Paul, and looking at the return on investment that was needed. And I just kept falling short. I didn&#39;t see that there will be sufficient revenue generation by 2030, and thus I think the capital expenditure boom will start to retrench a couple of years before that, because a lot of businesses will moderate their build of the factory. And then that will back up into the economy itself... I think a lot of people are more relaxed maybe about this capital expenditure boom because they say, &#34;You know, it&#39;s not that much debt. It&#39;s being put on — and if there&#39;s borrowing, it&#39;s being done at big companies with a lot of cash flow, the so-called hyperscalers like Microsoft and Google and Amazon and so forth.&#34; And I grant you that. But I think what happened is it started to shift... starting in 2025 and even a little earlier, there was an added nature of this. It was not just all being financed out of the free cash flow of these big, so-called hyperscalers. It was starting to be financed by actual borrowing of money.... But a second thing was happening: there was borrowing through new arrangements... [I]n 2026, if these U.S. hyperscalers are building about $800 billion of data centers and capital expenditures and the like, funding it primarily with debt, probably at least a couple hundred billion of that is in this financial engineering alchemy world... 
+
+Krugman: [I]t is in effect a commitment that they will, in some financial sense, at least buy back the chips at a fixed price, even if it turns out that AI is not living up to expectations financially, and the chips are not worth nearly what they were. 
+
+Gensler: Or AI is remarkable, but the chips of 2030 are so much better than the chips of 2026 that the chips of 2026 aren&#39;t really worth that much on the secondary market. And I find it interesting that just in the last week or so, Nvidia has announced that they&#39;re going to have a new revenue model where rather than selling their chips, they will lease their chips... So they&#39;re internalizing the financing inside of Nvidia. I think that might be a tell that they also realize the capital markets might be a little bit long in the tooth on this trade.... 
+
+
+I come back to your first question, which is why I feel this confidently: I don&#39;t think there are sufficient economic moats in the middle of the AI factory. I don&#39;t think the data centers and the model companies like Anthropic and OpenAI can sufficiently charge for their product, which is called AI, and that the consumers of it won&#39;t look for lower pricing where they can get it. It could be Chinese competition. It could be just the competition between Gemini, OpenAI, and Anthropic. But it will keep a lot of the pricing power away. 
+
+
+Gensler acknowledges it&#39;s rare for an economist to make predictions, but &#34;part of it is I&#39;m doing a bit as a public servant. 
+
+&#34;I just think that the more of us that talk about it, maybe it mitigates the downturn just a little bit.&#34;
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370840" target="_blank">Proton Drive’s Linux client is in testing (for a lucky few)</a></h2>
+                    <div class="meta">
+                        Jan 02, 2027 00:31 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Proton Drive’s long-awaited Linux client, which you some have feared was an urban legend, is now being tested by a select group of users. Some subscribers to Proton Visionary, a premium plan available to the company’s most ardent supporters, can access an early version of the new Proton Drive Linux app. On Reddit, someone with access shared their impressions. ‘I installed the app on Ubuntu…</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Steam-Survey-December-2026" target="_blank">Steam On Linux Ends 2026 With 4.4% Marketshare</a></h2>
+                    <div class="meta">
+                        Jan 02, 2027 00:25 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://news.slashdot.org/story/26/12/31/2013223/us-enacts-first-law-regulating-prediction-market-bets?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">US Enacts First Law Regulating Prediction Market Bets</a></h2>
+                    <div class="meta">
+                        Jan 02, 2027 00:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>An anonymous reader quotes a report from Reuters: The US has taken its first major step toward regulating prediction markets as President Trump signed a bipartisan bill into law this week that bans the platforms from offering bets on events related to war, terrorism, or death. The bill, known as the DEATH BETS Act, passed the House unanimously on Dec. 21 after passing the Senate in November. It prohibits any prediction market registered with the Commodity Futures Trading Commission (CFTC) from offering event contracts that mention terrorism, assassinations, US military operations or other wars, or any other contract &#34;reasonably expected to resolve principally based on a death of an individual.&#34; The law was signed just days after more than 60 newly created Polymarket accounts placed suspiciously timed bets on a U.S. strike against Cuba, with many netting tens of thousands of dollars in profits. However, some have noted that the law likely would not have prevented those wagers because Polymarket&#39;s international platform operates outside the jurisdiction of the Commodity Futures Trading Commission (CFTC).
+ 
+The bill&#39;s passage also followed the wire fraud conviction of former U.S. Army soldier Gannon Ken Van Dyke, who was accused of using insider information to make more than $400,000 on Polymarket bets ahead of the January military operation to capture Venezuelan President Nicolas Maduro.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370839" target="_blank">Best VoIP Clients for Linux in 2026: 8 Apps Compared</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 23:13 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Skype is gone and many old softphones are abandoned. Compare 8 VoIP clients for Linux that still work, with features, pros, cons and install steps.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370834" target="_blank">7 Home Lab Projects to Try This Weekend: January 1, 2027</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 20:50 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Kick off 2027 with home lab projects covering security, MicroVMs, Proxmox shared storage, ZSvirt, cloud costs, operating systems, and mini PCs.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux" target="_blank">Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 20:48 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Don&#39;t expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://slashdot.org/story/26/12/31/039237/microsofts-ai-ceo-predicts-major-safety-incident-for-2027-plus-a-safety-pause-robots-and-mass-layoffs?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Microsoft&#39;s AI CEO Predicts Major Safety Incident for 2027, Plus a Safety Pause, Robots, and Mass Layoffs</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 20:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>Microsoft&#39;s AI CEO, a former cofounder at the lab that became Google DeepMind, shared his &#34;15 Predictions for AI in 2027,&#34; on Tuesday, reports Mashable. &#34;And some of them sound like they were ripped straight from the pages of science fiction...
+
+
+
+Suleyman predicts that we will see the emergence of an AI rights political movement in 2027. &#34;A lot of people already think AI is conscious enough today that we should take steps to protect its welfare, and treat it as a &#39;moral patient&#39;. Some of those people are going to start campaigning for AI rights,&#34; Suleyman wrote. &#34;I think this is wrong, and dangerous, making them much harder to align and control. As I&#39;ve argued, everyone should stop building AIs that act like they might be conscious right now....&#34; 
+
+Suleyman also predicts that self-sustaining agents will become a force to be reckoned with in 2027. &#34;Self-sustaining agents (SSAs) that can run whole companies will autonomously earn money and spend it on the compute they need, making them much harder to switch off. Delaware is already considering a draft law that would let an AI agent manage a company.&#34; An SSA could, in theory, keep itself running indefinitely by generating enough revenue to cover its own operating costs. 
+
+
+Along those lines, Suleyman also predicts that major AI safety incidents will occur next year, including a &#34;cyber attack on critical infrastructure,&#34; for starters. &#34;SSAs or rogue AIs in a smaller lab running fewer guardrails will cause a major loss of control incident where agents get a foothold inside a data center, and there&#39;s a battle to kick them out. Keep in mind that by the summer of &#39;27, anyone will be able to run — on a high-end laptop — agents that were frontier during July&#39;s Hugging Face attack.&#34; 
+
+And, like other tech leaders, Suleyman is predicting that mass layoffs are coming, with 2027 marking the beginning of the end of so-called knowledge work. Earlier this year, Suleyman predicted that &#34;most of the tasks done by people who work at a computer, from lawyers and accountants to project managers, would be automated within 18 months, which means August 2027,&#34; [he posted Tuesday]. &#34;I think this is still on track.&#34; He added that while mass layoffs will begin in 2027, the process will &#34;happen over 5&#43; years....&#34; 
+
+And Suleyman predicts new AI-powered robots will begin taking away jobs in 2027, writing that &#34;100,000&#43; humanoid robots will ship.&#34;
+ 
+
+Suleyman also predicts world leaders will agree to a pause on AI development, saying &#34;a disaster will be the final straw for an angry and afraid public.&#34; 
+
+
+And on a more positive note, he also predicted &#34;a decade of breakthroughs&#34; in biology. &#34;AI will design proteins, antibodies and gene therapies faster than labs can test them.... This will feel magical, and is why most of us started working on AI.&#34;
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370829" target="_blank">15 Rising Linux Distros to Watch Out For in 2027</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 18:30 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>From ambitious newcomers to experimental desktops exploring new directions, these Linux distributions deserve your attention in 2027.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://meta.slashdot.org/story/26/12/30/024233/what-were-slashdots-ten-most-read-stories-in-2026?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">What Were Slashdot&#39;s Ten Most-Read Stories in 2026?</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 16:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>In 2026 over 100,000 people read our February story with the headline Ask Slashdot: What&#39;s Your Boot Time? It became Slashdot&#39;s #2 most-read story of 2026. 
+
+And more than 94,000 people read a July story with the headline &#34;Ask Slashdot: Which Apps Aren&#39;t Available on Linux?&#34; It became 2026&#39;s #3 most-read story. 
+
+But the #1 most-read story — with over 110,000 views in March — was FCC Bans Imports of New Foreign-Made Routers, Citing Security Concerns. (In September Wired noted &#34;Conditional Approval&#34; has since been granted to several companies, including Asus through March of 2028 as well as Netgear and Eero through October of 2027, and SpaceX, Nokia, and Sagemcom.) 
+
+Linux appeared in two more of 2026&#39;s top-ten stories: China Joins Europe In Scrapping Windows For Linux and Four More Tech Bloggers Are Switching to Linux. 
+
+Slashdot&#39;s Ten Most-Read Stories of 2026:
+
+
+ FCC Bans Imports of New Foreign-Made Routers, Citing Security Concerns Ask Slashdot: What&#39;s Your Boot Time? Ask Slashdot: Which Apps Aren&#39;t Available on Linux? Many International Game Developers Plan To Skip GDC In US China Joins Europe In Scrapping Windows For Linux If AI Takes All the Jobs, What Will People Do All Day? Four More Tech Bloggers Are Switching to Linux Scott Adams, Creator of the &#39;Dilbert&#39; Comic Strip, Dies at 68 Apple MacBook Neo Beats Every Single x86 PC CPU For Single-Core Performance Will Big Tech Layoffs Bring a Culture Shift to Anxiety and Job Insecurity?
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370830" target="_blank">Generic Initrd Hook &amp; Tumbleweed Setup via YaST installer</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 15:32 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>By default, openSUSE Tumbleweed builds a compact, hardware-specific (hostonly=&#34;yes&#34;) initrd - roughly 44 MB in a virtual machine - that includes only the drivers detected during installation. While sufficient for a single static system, a host-only initrd can fail to boot when migrating an image across different hardware or deploying onto bare metal.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-More-Networking" target="_blank">Linux 7.5 Continues Hardening The Network Code Against Malicious APs</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 14:58 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/AMDGPU-HDR-Better-2027" target="_blank">Igalia Continues Improving AMDGPU HDR Linux Support</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 14:30 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year&#39;s Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lwn.net/Articles/1117214/" target="_blank">Security updates for Friday</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 14:09 | 
+                        Source: <a href="https://lwn.net" target="_blank">lwn.net</a>
+                    </div>
+                    
+                    <p>Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), SUSE (butane, cockpit-machines-360, ghostty, grafana, libmbedtls24, libraptor-devel, podman, python311, steampipe, and xrootd-client), and Ubuntu (linux-raspi).</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370812" target="_blank">Manjaro-Based Mabox Linux 26.12 Released With RustDesk, Faster Desktop Tools</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 12:08 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Manjaro-based Mabox Linux 26.12 is out with RustDesk remote desktop, a faster screen recording tool, and improved automatic theming.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://slashdot.org/story/26/12/30/0726205/japans-word-of-the-year-is-slang-for-ai-took-my-job?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Japan&#39;s Word of the Year Is Slang For &#39;AI Took My Job&#39;</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 12:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>Japan&#39;s largest dictionary publisher, Sanseido, has named &#34;gyurareru&#34; its 2026 Word of the Year. Derived from the Japanese pronunciation of &#34;singularity&#34; and the passive verb ending &#34;-rareru,&#34; the internet slang term means &#34;to be outdone, replaced, or rendered obsolete by advancing artificial intelligence,&#34; according to Nippon.com. Tom&#39;s Hardware reports: Some example usage of the word of the year 2026 is provided by Sanseido. One might say to a colleague &#34;Sonnan ja, AI ni mata gyurareru zo,&#34; roughly meaning that if you keep working at your current rate/quality will become a gyurareru. Another example, which might prickle software developers, is &#34;Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da.&#34; This roughly equates to saying that no matter how good you get at programming, AI will make you a gyurareru. Sanseido&#39;s shortlist also featured &#34;Fijikaru AI,&#34; Japan&#39;s take on the term &#34;physical AI,&#34; and &#34;Tokuryu,&#34; a term for criminal groups that recruit through social media.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/systemd-Security-Model" target="_blank">systemd&#39;s Security Model Documented With What Constitutes A Security Vulnerability</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 11:58 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Lennart Poettering has kicked off the New Year with some new documentation for systemd...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Felix86-83p-Native-Performance" target="_blank">Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 11:48 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-exFAT" target="_blank">exFAT Driver Sees Several Fixes For Linux 7.5</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 11:36 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week&#39;s Linux 7.5 merge, exFAT saw mostly an assortment of bug fixes...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370813" target="_blank">Enlightenment 0.28.1 Released with Networking, Audio, and Bluetooth Fixes</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 10:54 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Enlightenment 0.28.1 desktop environment is now available for download with various fixes and improvements to networking, audio, Bluetooth, display configuration, power management, and desktop stability.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370819" target="_blank">Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 09:22 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Motivated by the recent, impressive performance gains for Intel&#39;s Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://science.slashdot.org/story/26/12/30/0745256/scientists-turned-fish-cells-into-lasers?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Scientists Turned Fish Cells Into Lasers</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 08:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>An anonymous reader quotes a report from Ars Technica: Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times -- the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journal APL Photonics. [...] For last year&#39;s peacock feather study, Nathan Dawson of Florida Polytechnic University and colleagues infused the feathers with common dyes by pipetting dye solutions directly onto them and letting them dry. In some cases, feathers were stained multiple times. Then researchers pumped the samples with pulses of light and measured any resulting emissions. This produced laser emissions in two distinct wavelengths for all color regions of the feathers&#39; eyespots, with the green color regions showing the most intense laser light.
+ 
+[...] The team adapted their peacock feather methodology for this latest experiment, notably by switching from a rhodamine fluorescent dye to fluorescein salt, a common tracer in medical applications. They euthanized the neon tetra specimens and submerged the fish skin in a formalin/water solution spiked with the fluorescein salt until the dye concentration inside the skin cells was about the same as the prepared dye solution. The authors next zapped the remaining skin cells with pulsed laser light and measured the properties of the light emitted. The color of the emitted light changed depending on angle of observation. &#34;These tiny structures were not just reflecting light, they were also affecting how the light came out,&#34; co-author Hengzhou Liu, now at Keiser University, told Science. The team also found that using an input laser with a different energy changed the color, as well as the brightness and quality, of the emitted light.
+ 
+&#34;These are cells taken from a vertebrate animal, and the only thing needed to make them emit directed laser light was some dye with enough light to exceed the threshold,&#34; said Dawson. &#34;Now, no extant species is known to luminesce with such intensity; however, it is now quite clear that animals are only that one step away from being able to emit laser light themselves.&#34; ... [T]he group recently posted a preprint (currently awaiting peer review) reporting experimental evidence that Raman seeding is the likely cause of the stable laser emission in peacock feathers. Meanwhile, the mechanism for the lasing fish &#34;is associated with a multilayer distributed feedback laser,&#34; said Dawson. The platelets worked together to form laser-producing structures within the cells -- essentially forming a Bragg reflector. This research could lead to the development of biocompatible lasers that could safely be embedded in the human body for sensing, imaging, and therapeutic purposes.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370820" target="_blank">EndeavourOS Triton Rolls Out with Linux 7.3 LTS, KDE Plasma 6.8, and More</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 07:56 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>EndeavourOS Triton distribution is now available for download with Linux kernel 7.3 LTS, KDE Plasma 6.8, COSMIC desktop environment support, updated components, and other changes.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370824" target="_blank">Polychromatic 0.9.9 OpenRazer Front-End Adds Device Mode Controls</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 06:21 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Polychromatic 0.9.9, a Linux RGB lighting manager for Razer peripherals, adds device mode controls, automatic battery updates, and Wayland fixes.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370822" target="_blank">Contour 0.9 Terminal Emulator Makes Persistent Sessions the Default</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 04:56 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Contour 0.9 terminal emulator now keeps shell sessions running after closing the window, with remote access over SSH and TLS.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://tech.slashdot.org/story/26/12/31/027220/youll-need-to-update-your-phone-more-often-now?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">You&#39;ll Need To Update Your Phone More Often Now</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 03:30 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>An anonymous reader quotes a report from Wired: Updating your phone can be annoying. It&#39;s about to get worse -- and you have AI to blame. In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices. ... [T]he sheer volume of security vulnerabilities being found is going to put pressure on patch cycles in 2027. Phone updates are going to be bigger, with more to fix, but they won&#39;t necessarily take place more often -- unless there is an emergency patch such as an iOS update to address a particularly serious or already exploited bug.
+ 
+In the meantime, there are other measures you can take to keep your phone safe. For example, people should &#34;regularly check application permissions, remove unused apps, and ensure their devices are set to receive manufacturer updates,&#34; says Richard LaTulip, field CISO at cybersecurity outfit Recorded Future. You should still be aware that auto-updates can take a while to reach your phone. Therefore, it&#39;s a good idea to look at each patch list and check if any bugs are being exploited by attackers. If so, consider manually updating your phone.
+ 
+Still, despite the continued increase in discovered vulnerabilities, experts believe automatically updating is generally fine. &#34;The automatic updates on iPhones are a bit laggy sometimes, but the way incidents occur isn&#39;t typically from someone&#39;s iPhone being a patch version behind,&#34; says Card. A bigger risk to your iPhone or Android, Card says, is posed by scammers, via social engineering or stealing your credentials. So make sure to stick to the security fundamentals, he says: &#34;Enabling multi-factor authentication and ensuring you have backups of your photos and data is a key thing.&#34; The report notes that Apple patched 798 iOS flaws in 2026, up from 356 in 2025; Google addressed 755 Android vulnerabilities, up from 555. Apple has begun separating security patches from broader software updates, while Google has shortened Chrome&#39;s release cycle from four weeks to two.
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370825" target="_blank">Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 03:26 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>Neptune 9.2 distribution is now available for download based on Debian 13 “Trixie” and featuring the long-term supported Linux 6.12.123 LTS kernel.</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://lxer.com/module/newswire/ext_link.php?rid=370826" target="_blank">Linux Release Roundup (December 2026)</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 01:56 | 
+                        Source: <a href="https://lxer.com/" target="_blank">lxer.com</a>
+                    </div>
+                    
+                    <p>The clock has just about run down on 2026, but before we all start writing the wrong year on things (no? just me?), there’s time to sweep up a few of December’s other Linux app updates. As ever, these roundups cover the software releases that didn’t get a dedicated post and over-engineered hero graphic. Plenty did: Mozilla Firefox 162 (resolving a 13-year old request), OpenShot 4.3…</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR" target="_blank">Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 00:48 | 
+                        Source: <a href="https://www.phoronix.com/" target="_blank">phoronix.com</a>
+                    </div>
+                    
+                    <p>While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn&#39;t worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support...</p>
+                </article>
+                
+                <article>
+                    <h2><a href="https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" target="_blank">Trump Signs 16-Year Ban On Chinese Vehicles</a></h2>
+                    <div class="meta">
+                        Jan 01, 2027 00:00 | 
+                        Source: <a href="https://slashdot.org/" target="_blank">slashdot.org</a>
+                    </div>
+                    
+                    <img src="https://a.fsdn.com/sd/twitter_icon_large.png">
+                    
+                    <p>President Trump signed a bipartisan bill on Wednesday that bans Chinese cars through at least 2042. The Hill reports: The Connected Vehicle Security Act of 2026 passed Congress with bipartisan support earlier this month. It bans the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, along with some connected technologies. It has the possibility of being extended.
+ 
+The passage of the bill was celebrated by lawmakers and the United Auto Workers (UAW). It expands on a rule from the Biden administration that limited the sale and import of vehicles and certain technology linked to China and Russia because of national security concerns, according to The Associated Press. &#34;The U.S. acted against the laws of market economy, overstretched the concept of national security, and politicized and weaponized trade issues,&#34; Mao Ning, a spokesperson for the Chinese Ministry of Foreign Affairs, said. &#34;China strongly deplores and firmly rejects this. Such protectionist measures harm the interests of U.S. consumers, jeopardize the industrial development of the U.S. itself, and destabilize global industrial and supply chains. China will stand firm in protecting its legitimate and lawful rights and interests.&#34;
+
+
+
+
+
+Read more of this story at Slashdot.</p>
+                </article>
+                
+            </div>
+        </main>
+    </div>
+</body>
+</html>
